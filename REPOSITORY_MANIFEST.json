@@ -7,9 +7,21 @@
       "bytes": 316,
       "sha256": "af00b44a58480b70214d78a4b4482c747b8a6139ad54c079fc00c91d3f9266e4"
     },
+    ".gitattributes": {
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
     ".gitignore": {
       "bytes": 246,
       "sha256": "91961e345d391865b7c9cf56b051049b6adb7502dc407030d2a950298a7e375a"
+    },
+    "GEMINI_SETUP.md": {
+      "bytes": 11326,
+      "sha256": "9f4d478b6cbac48f00cb9919e407ab9f3e85fc176a340a58521269e3c119e2ca"
+    },
+    "README.md": {
+      "bytes": 5002,
+      "sha256": "dad35692ea8384183fdd0922974df8c6c51f7713f34321b4ad7fc1eade813b6b"
     },
     "backend/__init__.py": {
       "bytes": 72,
@@ -131,9 +143,9 @@
       "bytes": 4445,
       "sha256": "de2aeea9a89ed9b80ad81f2a32ede6168509a648f11d73b78fee412f5ee8cede"
     },
-    "GEMINI_SETUP.md": {
-      "bytes": 11326,
-      "sha256": "9f4d478b6cbac48f00cb9919e407ab9f3e85fc176a340a58521269e3c119e2ca"
+    "model_dev/LabelLens_Project2_Training.ipynb": {
+      "bytes": 1419019,
+      "sha256": "58e37a88ed9ec4a1beed821030fa5df6994ba8d1ecfd14a45cfa031527737625"
     },
     "model_dev/__init__.py": {
       "bytes": 76,
@@ -182,10 +194,6 @@
     "model_dev/held_training_review_20261117.json": {
       "bytes": 75912,
       "sha256": "615647171bfa679449a5129933ca17ed6c7d349b063f5b361dcfc5af0341a967"
-    },
-    "model_dev/LabelLens_Project2_Training.ipynb": {
-      "bytes": 1419019,
-      "sha256": "58e37a88ed9ec4a1beed821030fa5df6994ba8d1ecfd14a45cfa031527737625"
     },
     "model_dev/prepare_examples.py": {
       "bytes": 3515,
@@ -263,17 +271,9 @@
       "bytes": 3850,
       "sha256": "b1b38b4f432693045982d7d407333e550aac2299121a443ce575f9e40fa447a6"
     },
-    "README.md": {
-      "bytes": 5002,
-      "sha256": "dad35692ea8384183fdd0922974df8c6c51f7713f34321b4ad7fc1eade813b6b"
-    },
     "reports/LabelLens_Project2_Report.pdf": {
       "bytes": 2872046,
       "sha256": "6ae00cf272f0e32c9a1666f901b29e19a693e992627b47366a8725037c320e26"
-    },
-    "REPOSITORY_MANIFEST.json": {
-      "bytes": 37821,
-      "sha256": "fba02f4f3afb13a205c7ae0d464f2f0b0aa2e56b37abfc6837e7ff6761bbd9dc"
     },
     "requirements-training.txt": {
       "bytes": 113,
