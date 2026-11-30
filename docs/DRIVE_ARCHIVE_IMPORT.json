@@ -1,0 +1,516 @@
+{
+  "archives": [
+    {
+      "name": "LabelLens_Project2_Existing_Gemini.zip",
+      "bytes": 10668438,
+      "sha256": "3453efff18dce6b51e66dccbe6f9c92b07eed78aabe16a6a1fd516725ba635b5",
+      "entries": [
+        {
+          "archive_path": "LabelLens_Project2/.dockerignore",
+          "bytes": 89,
+          "sha256": "8890a15d5745ec0c7155935c90717808721bd9e3d7e950ed796ccbcd4f7859c4",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/.gcloudignore",
+          "bytes": 185,
+          "sha256": "5ea19c09990106bb04a2444a94a1f2750b39033c570a097be652dd58694e5b04",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/.gitignore",
+          "bytes": 185,
+          "sha256": "45aaa52c098137564f10bfaffd08a571d237356ee76601040c8f390a8a2cd736",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/.gitignore",
+          "bytes": 66,
+          "sha256": "0ee7e935cab1b8b5a24822a814ce4e09b000812d58a7d8844d4f9984d6616176",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/build.gradle",
+          "bytes": 986,
+          "sha256": "af95a6558bd376a984e1bb69a3067bded0f1ca2610c388fac19d45ee359b3cb3",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/androidTest/java/edu/cs663/labellens/project2/ModelPipelineTest.java",
+          "bytes": 8938,
+          "sha256": "cbaa87a18608ae834193b8232ebd70ae5cb146c86706ac7657bc6c7c10a1bdfe",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/AndroidManifest.xml",
+          "bytes": 1509,
+          "sha256": "47137ada94ddd9d7b2851784923111ee714a0c26605bd446d284e9618792417c",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/assets/best.tflite",
+          "bytes": 12180344,
+          "sha256": "aefab54aafa58abfab3383ec2ba26f77879973c03e4ec18d50698db1e94bfbd9",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/assets/README.md",
+          "bytes": 336,
+          "sha256": "9bbac8a5429432ca0f53555cf930dc2236b09dfe3f1963d369891facd5e93eb8",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/java/edu/cs663/labellens/project2/MainActivity.java",
+          "bytes": 16583,
+          "sha256": "ae28b99f525ea96660518c28a75fe442a70b61367daecdb80005728015142a61",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/java/edu/cs663/labellens/project2/pipeline/GeminiGateway.java",
+          "bytes": 4431,
+          "sha256": "8e5a81f4a9e165959a459d3b7a5d8f4f02aaf062e042d2fdc5c220c43d2ee56d",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/java/edu/cs663/labellens/project2/pipeline/GeometryCorrection.java",
+          "bytes": 8408,
+          "sha256": "7f0fe322ec0fe8649bb23971104e3077562d31cee3abee9adcfda28c70111221",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/java/edu/cs663/labellens/project2/pipeline/LabelDetector.java",
+          "bytes": 697,
+          "sha256": "8bb46bb402ea4d0b692290245a962e98565283619ada9ac06135dad44bd0d194",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/java/edu/cs663/labellens/project2/pipeline/OcrImagePreparation.java",
+          "bytes": 2839,
+          "sha256": "001026d8f3e464ed89d91e4940f72770f6a7dc24552a7fbb09526a82eabe24a7",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/java/edu/cs663/labellens/project2/pipeline/ScanPipeline.java",
+          "bytes": 13297,
+          "sha256": "3fe58b008ccc4b6b356fd9fa8f39c91628badc788ba159446adfbe4257ed82b0",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/java/edu/cs663/labellens/project2/pipeline/ScanStore.java",
+          "bytes": 1999,
+          "sha256": "0dd097b272e1e5f589893936ffb64c72e44f620c2b23d6b7c6ca044ba2af5f69",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/java/edu/cs663/labellens/project2/pipeline/YoloLabelDetector.java",
+          "bytes": 6131,
+          "sha256": "5c9518e615b42d1b61ec61038787b5f904d135cbce8b85b4d7528614bdf88165",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/res/drawable/panel.xml",
+          "bytes": 348,
+          "sha256": "6b2a6ec9c95c293130939b259cf40c9e9e38b246c9609c9be92a0e4f6b69e8f7",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/res/layout/activity_main.xml",
+          "bytes": 8987,
+          "sha256": "fe226de695eb7affb4651da84f7c1199a0dbeabc1747287f9ccbc3b2beef4d3d",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/res/values/styles.xml",
+          "bytes": 465,
+          "sha256": "98b0c566ebd842e0b1e20d8ce5cabd917ff820a30a23bfc9905cab83053cc2cf",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/app/src/main/res/xml/file_paths.xml",
+          "bytes": 217,
+          "sha256": "c9fc3fe5979bbcc1e491052d341a680a42eb3d9d7414ce3ef1e73122aae678df",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/build.gradle",
+          "bytes": 74,
+          "sha256": "6844d442e0ae87ec0b784c8afe5598878784c4fa41aced1e9389a9b3bfb25666",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/gradle/wrapper/gradle-wrapper.jar",
+          "bytes": 46175,
+          "sha256": "b3a875ddc1f044746e1b1a55f645584505f4a10438c1afea9f15e92a7c42ec13",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/gradle/wrapper/gradle-wrapper.properties",
+          "bytes": 252,
+          "sha256": "f855a38f15e05a8375ddb6ea469f2be1c1daec015ce8cc2ad23800e5dc7259e5",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/gradle.properties",
+          "bytes": 76,
+          "sha256": "4d4c82226865844bdc85391d907a383da4a35d3a3f5348985d5ec3997ab932fe",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/gradlew",
+          "bytes": 8618,
+          "sha256": "fb68debc1b1acf8ec55dc0d5e5495e1dedd0bd6b61f304bee61613eeb2bd9b92",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/gradlew.bat",
+          "bytes": 2803,
+          "sha256": "9ca26d733ada3a45f27b2151288f54e75c9f95b287d1f82ef942ec5cc2d4f006",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/README.md",
+          "bytes": 1515,
+          "sha256": "7ee0e8b5010248cd3d54fd6dcc8cf40a81ac4702fb554af5984f2dac92b592e3",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/android/LabelLensProject2/settings.gradle",
+          "bytes": 289,
+          "sha256": "e6572b4675a9cf28937823ac6bfd0f228e939b66230b7049a72e30c14e999bf0",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/.env.example",
+          "bytes": 576,
+          "sha256": "01b7c37a4d51131d4eaf0bda65306bcb7186bff37a4d36c0343b8622144d7e88",
+          "repository_path": "archive/drive_gemini_snapshot/backend/.env.example"
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/.env.existing-qa.example",
+          "bytes": 576,
+          "sha256": "01b7c37a4d51131d4eaf0bda65306bcb7186bff37a4d36c0343b8622144d7e88",
+          "repository_path": "archive/drive_gemini_snapshot/backend/.env.existing-qa.example"
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/.env.product-extraction.example",
+          "bytes": 441,
+          "sha256": "6965e37a7aa32e817e4da6dc2a2792a98f91c14a76e46392e1e2124df171b553",
+          "repository_path": "archive/drive_gemini_snapshot/backend/.env.product-extraction.example"
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/__init__.py",
+          "bytes": 72,
+          "sha256": "6735d2df7f11c55c33d57b7934624ea222ad69a8c14d985ee9d51ca4d3e6c7d0",
+          "repository_path": "archive/drive_gemini_snapshot/backend/__init__.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/app.py",
+          "bytes": 10351,
+          "sha256": "035447beabcaf186deafba59c77697d74f84c15881818a537e85766281700f06",
+          "repository_path": "archive/drive_gemini_snapshot/backend/app.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/contracts.py",
+          "bytes": 3644,
+          "sha256": "d7dd7d0462d35f7ed589556e4e2017074107eae160b921ed947b2e0601c59886",
+          "repository_path": "archive/drive_gemini_snapshot/backend/contracts.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/Dockerfile",
+          "bytes": 269,
+          "sha256": "a1be506392a12112f01157f19bca2fe9420f4cb9980334e6bbbea59dae4a5ed6",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/qa.py",
+          "bytes": 4311,
+          "sha256": "c2997dcf501c52d8a1fb4cc7c9601c8af6fdd6afc711927102c3c20e8f807786",
+          "repository_path": "archive/drive_gemini_snapshot/backend/qa.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/backend/requirements.txt",
+          "bytes": 93,
+          "sha256": "04d3568828fedd1e48c8be6f8d04e8a757a3f475574c69b1ca2777b24ea1b721",
+          "repository_path": "archive/drive_gemini_snapshot/backend/requirements.txt"
+        },
+        {
+          "archive_path": "LabelLens_Project2/Dockerfile",
+          "bytes": 269,
+          "sha256": "a1be506392a12112f01157f19bca2fe9420f4cb9980334e6bbbea59dae4a5ed6",
+          "repository_path": null
+        },
+        {
+          "archive_path": "LabelLens_Project2/docs/CLOUD_STATUS_20261111.md",
+          "bytes": 3766,
+          "sha256": "e5acf15ffb214978eed164a4f8232a93eec447455afbc31133c207dc01b8f482",
+          "repository_path": "archive/drive_gemini_snapshot/docs/CLOUD_STATUS_20261111.md"
+        },
+        {
+          "archive_path": "LabelLens_Project2/docs/PRODUCT_EXTRACTION_FUTURE.md",
+          "bytes": 9167,
+          "sha256": "ee253577d42f4dcf3b178e7e8b2436c8802b56913eeaa298c8f9c8caf9894fb9",
+          "repository_path": "archive/drive_gemini_snapshot/docs/PRODUCT_EXTRACTION_FUTURE.md"
+        },
+        {
+          "archive_path": "LabelLens_Project2/GEMINI_SETUP.md",
+          "bytes": 10572,
+          "sha256": "150520b65406d66e9d20e3c5fa86d80c8a5c2ef428f0ea2d716eb790131884c9",
+          "repository_path": "archive/drive_gemini_snapshot/GEMINI_SETUP.md"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/__init__.py",
+          "bytes": 76,
+          "sha256": "9cf00eab1f6e70b9bf296bb5c1b66372274ae37e164bdce0c2bb24aaf91d744c",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/__init__.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/ask_existing_qa.py",
+          "bytes": 1739,
+          "sha256": "9dd358a3f9ecc2c38950dd9d47e0dd525fa891504544dafc95762b15a234a21b",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/ask_existing_qa.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/evaluate_existing_qa.py",
+          "bytes": 6432,
+          "sha256": "6946f7c667f9dbac93ee966db5f9501903ce839b79d1c1103cfa4504f5bd0987",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/evaluate_existing_qa.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/evaluate_gemini.py",
+          "bytes": 5394,
+          "sha256": "3362254fa0cc66cc1883548e96c02b0c59d898921f906b821e69c31a3a807f13",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/evaluate_gemini.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/export_sft.py",
+          "bytes": 3937,
+          "sha256": "5e6bd3683176e32328d5d4f0e50fd77ab26e8e72d843fc782ced92cd33150b30",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/export_sft.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/prepare_examples.py",
+          "bytes": 2478,
+          "sha256": "c6e0c98b677c00eeee970c1a8d981d23b3d972ce5632b21580d41efefab23454",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/prepare_examples.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/prepare_existing_qa.py",
+          "bytes": 5268,
+          "sha256": "5453baee375f774c08a6564a9f4cc250cf8a1cadc4ba2cbbccc726ab982bc4bd",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/prepare_existing_qa.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/reviewed_example_format.json",
+          "bytes": 667,
+          "sha256": "fb3683050a2c16234a19c15c2f215409b5745e4a27a417a90099a34b757c7ef2",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/reviewed_example_format.json"
+        },
+        {
+          "archive_path": "LabelLens_Project2/model_dev/tune_gemini.py",
+          "bytes": 1763,
+          "sha256": "17ff3dabc37cfb8b7ae374f7ad01e789f25770f0a87246bbb752f69a45330b81",
+          "repository_path": "archive/drive_gemini_snapshot/model_dev/tune_gemini.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/README.md",
+          "bytes": 6403,
+          "sha256": "72808c5fd42c704b891971990c4af0d66d3ac2eb72062272d473b76b0c8bfe04",
+          "repository_path": "archive/drive_gemini_snapshot/README.md"
+        },
+        {
+          "archive_path": "LabelLens_Project2/scripts/package_existing_qa.py",
+          "bytes": 3556,
+          "sha256": "59670a24169127d7db3976b3bc126da1c1a8cf076eddf22b6e59a4835f3e08e3",
+          "repository_path": "archive/drive_gemini_snapshot/scripts/package_existing_qa.py"
+        },
+        {
+          "archive_path": "LabelLens_Project2/tests/test_existing_qa.py",
+          "bytes": 8055,
+          "sha256": "7fa87f8c07c34e943d6e7c2fd31ac502d0e710b3ca52c5f554fe3562ae0834b1",
+          "repository_path": "archive/drive_gemini_snapshot/tests/test_existing_qa.py"
+        }
+      ]
+    },
+    {
+      "name": "LabelLens_Detector_Training_Results.zip",
+      "bytes": 149133638,
+      "sha256": "67c9b1f8058984896384454430b7af9d5bcbb89692bf3754336934566468074f",
+      "entries": [
+        {
+          "archive_path": "args.yaml",
+          "bytes": 1787,
+          "sha256": "0cda76e074a2367e053f40dde89e9159a7e7eaf0c1ddd91e978fc4765316ef1f",
+          "repository_path": "runs/yolo_original_training_20261109/args.yaml"
+        },
+        {
+          "archive_path": "labels.jpg",
+          "bytes": 179641,
+          "sha256": "59c9cf2a0e77cf1ea09fdaf7a9b332099756a331b45b1929f351468f5e0a1d60",
+          "repository_path": null
+        },
+        {
+          "archive_path": "train_batch0.jpg",
+          "bytes": 258412,
+          "sha256": "2049923ae44a039749753bb28f80fdfc171714fba7029f8302c4297c45c4d1cf",
+          "repository_path": null
+        },
+        {
+          "archive_path": "train_batch1.jpg",
+          "bytes": 278735,
+          "sha256": "e80d3d2d3fe7095f3d84192566d66b77df171eb177f78efcff404486d8b061b9",
+          "repository_path": null
+        },
+        {
+          "archive_path": "train_batch2.jpg",
+          "bytes": 352880,
+          "sha256": "56bd18d76c8b9fde68927f112452595a7b060097c47df456fd3090505dc5ec5b",
+          "repository_path": null
+        },
+        {
+          "archive_path": "results.csv",
+          "bytes": 6644,
+          "sha256": "f57cc6376465a2caf9d49ea47e0c0c1fe3e84aede7f46132838de53c1845ff35",
+          "repository_path": "runs/yolo_original_training_20261109/results.csv"
+        },
+        {
+          "archive_path": "val_batch0_labels.jpg",
+          "bytes": 454938,
+          "sha256": "2e46f6351366ef6f3a125b5fdfd90e7c4cc9c85841fa2ba0e6782fd83dcf0d56",
+          "repository_path": null
+        },
+        {
+          "archive_path": "val_batch0_pred.jpg",
+          "bytes": 491506,
+          "sha256": "99a3224bef68fd1b7c30f9f53ae1eb13a2cdf3407fbf3af071f3712dda6b2292",
+          "repository_path": null
+        },
+        {
+          "archive_path": "val_batch1_labels.jpg",
+          "bytes": 487984,
+          "sha256": "451245cbcaeb4d2013708fbfee69b46f04632426000af27f4739d02f514b3a68",
+          "repository_path": null
+        },
+        {
+          "archive_path": "val_batch1_pred.jpg",
+          "bytes": 520075,
+          "sha256": "7956fc2cd4b8ccea668ef8afd26edf82e2284fe33151e1dddd04ed17dae8119c",
+          "repository_path": null
+        },
+        {
+          "archive_path": "val_batch2_labels.jpg",
+          "bytes": 414107,
+          "sha256": "6f9d544d5f25130626ecdb0fd72ea125ece2fd0526c7881c1378b1edef01ffcd",
+          "repository_path": null
+        },
+        {
+          "archive_path": "val_batch2_pred.jpg",
+          "bytes": 434909,
+          "sha256": "f6fc69db8035734b4e84c0b0eb6f99478043e086c8f672907be1b2c6e5e6d5cd",
+          "repository_path": null
+        },
+        {
+          "archive_path": "BoxPR_curve.png",
+          "bytes": 84816,
+          "sha256": "39fd13d65d7a110a4943985a25b33bf5d327e4b3e8d279c8bdb0d22a15f69070",
+          "repository_path": "runs/yolo_original_training_20261109/BoxPR_curve.png"
+        },
+        {
+          "archive_path": "BoxF1_curve.png",
+          "bytes": 117576,
+          "sha256": "22ba75b4eb5776840fd124274eac2b81ab446b8b7de117ef29c08f0442ee691c",
+          "repository_path": "runs/yolo_original_training_20261109/BoxF1_curve.png"
+        },
+        {
+          "archive_path": "BoxP_curve.png",
+          "bytes": 112570,
+          "sha256": "2dec87c96178d0bcf5cd5c73dcfdb54a75f22854a800c588642d06fa275cc394",
+          "repository_path": "runs/yolo_original_training_20261109/BoxP_curve.png"
+        },
+        {
+          "archive_path": "BoxR_curve.png",
+          "bytes": 112038,
+          "sha256": "0ca6f0968a34f6e1b3e966a870c7385507f8fa9212f9d68a60011cfa12681aed",
+          "repository_path": "runs/yolo_original_training_20261109/BoxR_curve.png"
+        },
+        {
+          "archive_path": "confusion_matrix_normalized.png",
+          "bytes": 107971,
+          "sha256": "69e1796fb551c582426ed9d9c53895abb63b3c4e67cd3bd9c3c7017e03ad354d",
+          "repository_path": "runs/yolo_original_training_20261109/confusion_matrix_normalized.png"
+        },
+        {
+          "archive_path": "confusion_matrix.png",
+          "bytes": 109744,
+          "sha256": "935199ae396c5bebe368d37b4047caed08595a748e113df6fc231ab400e9e1b5",
+          "repository_path": "runs/yolo_original_training_20261109/confusion_matrix.png"
+        },
+        {
+          "archive_path": "results.png",
+          "bytes": 316701,
+          "sha256": "d47fe4742cc073acdfc477c29ff3598deda1ec4efa29d28c318adc85c391e8bf",
+          "repository_path": "runs/yolo_original_training_20261109/results.png"
+        },
+        {
+          "archive_path": "labellens_provenance.json",
+          "bytes": 740,
+          "sha256": "699855840f971d0972e2dd5454b38de4d859ab9ba15b871f93b43c544f1d6022",
+          "repository_path": "runs/yolo_original_training_20261109/labellens_provenance.json"
+        },
+        {
+          "archive_path": "environment.txt",
+          "bytes": 14236,
+          "sha256": "a4b92d4f227269a19a065e41dcb9c69d9982aca36243b896ffd8fd2b6d094d2f",
+          "repository_path": "runs/yolo_original_training_20261109/environment.txt"
+        },
+        {
+          "archive_path": "weights/last.pt",
+          "bytes": 6224490,
+          "sha256": "8f49a7d8bba7290e9dee76f0a88581b9d481dda8f0e93cbd27093cf3dc31157e",
+          "repository_path": null
+        },
+        {
+          "archive_path": "weights/best.pt",
+          "bytes": 6224490,
+          "sha256": "aa8a290c00eee1aa1f2d4405b63f8504d00bd677fdce0d0da35d8756d0f970a8",
+          "repository_path": null
+        },
+        {
+          "archive_path": "weights/epoch0.pt",
+          "bytes": 24464615,
+          "sha256": "e3bc5dc8d3f8a59adab50879524c564f5a9bf3ae30af20b59eec9e21580feaff",
+          "repository_path": null
+        },
+        {
+          "archive_path": "weights/epoch10.pt",
+          "bytes": 24465959,
+          "sha256": "8fc82ca2b67bee82ddd852d34363c121d476ce3b47fdf39537e0754b3ebc182e",
+          "repository_path": null
+        },
+        {
+          "archive_path": "weights/epoch20.pt",
+          "bytes": 24467239,
+          "sha256": "019481c7dec83f8ddb89b5a9bef4b28887e1c9e1c6fb7284167584e0d87988a8",
+          "repository_path": null
+        },
+        {
+          "archive_path": "weights/epoch30.pt",
+          "bytes": 24468519,
+          "sha256": "ae453ce8b2bb54934656da6cd1a67dd83c204c546bd6280c16a4bf59b991e182",
+          "repository_path": null
+        },
+        {
+          "archive_path": "weights/epoch40.pt",
+          "bytes": 24469799,
+          "sha256": "280321114cca549e03361d2c507ebee1eb292f998434cff31dfa6e10bb1b881d",
+          "repository_path": null
+        },
+        {
+          "archive_path": "weights/epoch50.pt",
+          "bytes": 24471079,
+          "sha256": "5a248c92cabefd61c2c6af69e3f549bbf2b1fcaa7a8efdd9b41d414ec15663ae",
+          "repository_path": null
+        }
+      ]
+    }
+  ]
+}

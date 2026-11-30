@@ -1,0 +1,14 @@
+{
+  "starting_model": "yolov8n.pt",
+  "starting_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "dataset_source_sha256": "0c452db139896e69896b1e1ef18bb22b04559f178f54783bb61028e10c74e332",
+  "data_yaml": "path: \"/content/LabelLensTraining/data/baseline\"\ntrain: train_real.txt\nval: valid_real.txt\ntest: test_real.txt\nnc: 1\nnames:\n  0: product_name\n",
+  "best_checkpoint": "/content/drive/MyDrive/LabelLens_Project2/detector_20261109_221929_824895/weights/best.pt",
+  "best_sha256": "aa8a290c00eee1aa1f2d4405b63f8504d00bd677fdce0d0da35d8756d0f970a8",
+  "split_images_real": {
+    "train": 268,
+    "valid": 62,
+    "test": 53
+  },
+  "scope": "product_name region detection; not OCR/identity accuracy"
+}

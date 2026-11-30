@@ -17,3 +17,5 @@ local_runs/
 runs/**/dataset/
 runs/**/raw_outputs/
 .DS_Store
+
+!**/.env*.example

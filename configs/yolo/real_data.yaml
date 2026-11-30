@@ -1,0 +1,7 @@
+path: "/content/LabelLensTraining/data/baseline"
+train: train_real.txt
+val: valid_real.txt
+test: test_real.txt
+nc: 1
+names:
+  0: product_name

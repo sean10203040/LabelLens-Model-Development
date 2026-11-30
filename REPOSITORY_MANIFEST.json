@@ -1,7 +1,7 @@
 {
   "assembled": "2026-11-30",
   "drive_project_folder": "https://drive.google.com/drive/u/1/folders/1aDG-5gREDsrugp5lgaCS4MANB8DqN6J3",
-  "source": "Current local project plus locally recovered original detector notebook. Drive archive downloads blocked; no unverified archive extraction.",
+  "source": "Current local project, recovered detector notebook, and both original student Drive archives. See docs/DRIVE_ARCHIVE_IMPORT.json for exact imports and excluded artifacts.",
   "files": {
     ".env.example": {
       "bytes": 316,
@@ -12,16 +12,108 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     ".gitignore": {
-      "bytes": 246,
-      "sha256": "91961e345d391865b7c9cf56b051049b6adb7502dc407030d2a950298a7e375a"
+      "bytes": 267,
+      "sha256": "de0b5523020f5a090acebe5f4293e53790a7a76cb0564a31827ee48330f13e5b"
     },
     "GEMINI_SETUP.md": {
       "bytes": 11326,
       "sha256": "9f4d478b6cbac48f00cb9919e407ab9f3e85fc176a340a58521269e3c119e2ca"
     },
     "README.md": {
-      "bytes": 5002,
-      "sha256": "dad35692ea8384183fdd0922974df8c6c51f7713f34321b4ad7fc1eade813b6b"
+      "bytes": 5827,
+      "sha256": "c4df422f791956721f40166b30647c5f92dec2d13039921dd94c53522aca287f"
+    },
+    "archive/drive_gemini_snapshot/GEMINI_SETUP.md": {
+      "bytes": 10572,
+      "sha256": "150520b65406d66e9d20e3c5fa86d80c8a5c2ef428f0ea2d716eb790131884c9"
+    },
+    "archive/drive_gemini_snapshot/README.md": {
+      "bytes": 6403,
+      "sha256": "72808c5fd42c704b891971990c4af0d66d3ac2eb72062272d473b76b0c8bfe04"
+    },
+    "archive/drive_gemini_snapshot/backend/.env.example": {
+      "bytes": 576,
+      "sha256": "01b7c37a4d51131d4eaf0bda65306bcb7186bff37a4d36c0343b8622144d7e88"
+    },
+    "archive/drive_gemini_snapshot/backend/.env.existing-qa.example": {
+      "bytes": 576,
+      "sha256": "01b7c37a4d51131d4eaf0bda65306bcb7186bff37a4d36c0343b8622144d7e88"
+    },
+    "archive/drive_gemini_snapshot/backend/.env.product-extraction.example": {
+      "bytes": 441,
+      "sha256": "6965e37a7aa32e817e4da6dc2a2792a98f91c14a76e46392e1e2124df171b553"
+    },
+    "archive/drive_gemini_snapshot/backend/__init__.py": {
+      "bytes": 72,
+      "sha256": "6735d2df7f11c55c33d57b7934624ea222ad69a8c14d985ee9d51ca4d3e6c7d0"
+    },
+    "archive/drive_gemini_snapshot/backend/app.py": {
+      "bytes": 10351,
+      "sha256": "035447beabcaf186deafba59c77697d74f84c15881818a537e85766281700f06"
+    },
+    "archive/drive_gemini_snapshot/backend/contracts.py": {
+      "bytes": 3644,
+      "sha256": "d7dd7d0462d35f7ed589556e4e2017074107eae160b921ed947b2e0601c59886"
+    },
+    "archive/drive_gemini_snapshot/backend/qa.py": {
+      "bytes": 4311,
+      "sha256": "c2997dcf501c52d8a1fb4cc7c9601c8af6fdd6afc711927102c3c20e8f807786"
+    },
+    "archive/drive_gemini_snapshot/backend/requirements.txt": {
+      "bytes": 93,
+      "sha256": "04d3568828fedd1e48c8be6f8d04e8a757a3f475574c69b1ca2777b24ea1b721"
+    },
+    "archive/drive_gemini_snapshot/docs/CLOUD_STATUS_20261111.md": {
+      "bytes": 3766,
+      "sha256": "e5acf15ffb214978eed164a4f8232a93eec447455afbc31133c207dc01b8f482"
+    },
+    "archive/drive_gemini_snapshot/docs/PRODUCT_EXTRACTION_FUTURE.md": {
+      "bytes": 9167,
+      "sha256": "ee253577d42f4dcf3b178e7e8b2436c8802b56913eeaa298c8f9c8caf9894fb9"
+    },
+    "archive/drive_gemini_snapshot/model_dev/__init__.py": {
+      "bytes": 76,
+      "sha256": "9cf00eab1f6e70b9bf296bb5c1b66372274ae37e164bdce0c2bb24aaf91d744c"
+    },
+    "archive/drive_gemini_snapshot/model_dev/ask_existing_qa.py": {
+      "bytes": 1739,
+      "sha256": "9dd358a3f9ecc2c38950dd9d47e0dd525fa891504544dafc95762b15a234a21b"
+    },
+    "archive/drive_gemini_snapshot/model_dev/evaluate_existing_qa.py": {
+      "bytes": 6432,
+      "sha256": "6946f7c667f9dbac93ee966db5f9501903ce839b79d1c1103cfa4504f5bd0987"
+    },
+    "archive/drive_gemini_snapshot/model_dev/evaluate_gemini.py": {
+      "bytes": 5394,
+      "sha256": "3362254fa0cc66cc1883548e96c02b0c59d898921f906b821e69c31a3a807f13"
+    },
+    "archive/drive_gemini_snapshot/model_dev/export_sft.py": {
+      "bytes": 3937,
+      "sha256": "5e6bd3683176e32328d5d4f0e50fd77ab26e8e72d843fc782ced92cd33150b30"
+    },
+    "archive/drive_gemini_snapshot/model_dev/prepare_examples.py": {
+      "bytes": 2478,
+      "sha256": "c6e0c98b677c00eeee970c1a8d981d23b3d972ce5632b21580d41efefab23454"
+    },
+    "archive/drive_gemini_snapshot/model_dev/prepare_existing_qa.py": {
+      "bytes": 5268,
+      "sha256": "5453baee375f774c08a6564a9f4cc250cf8a1cadc4ba2cbbccc726ab982bc4bd"
+    },
+    "archive/drive_gemini_snapshot/model_dev/reviewed_example_format.json": {
+      "bytes": 667,
+      "sha256": "fb3683050a2c16234a19c15c2f215409b5745e4a27a417a90099a34b757c7ef2"
+    },
+    "archive/drive_gemini_snapshot/model_dev/tune_gemini.py": {
+      "bytes": 1763,
+      "sha256": "17ff3dabc37cfb8b7ae374f7ad01e789f25770f0a87246bbb752f69a45330b81"
+    },
+    "archive/drive_gemini_snapshot/scripts/package_existing_qa.py": {
+      "bytes": 3556,
+      "sha256": "59670a24169127d7db3976b3bc126da1c1a8cf076eddf22b6e59a4835f3e08e3"
+    },
+    "archive/drive_gemini_snapshot/tests/test_existing_qa.py": {
+      "bytes": 8055,
+      "sha256": "7fa87f8c07c34e943d6e7c2fd31ac502d0e710b3ca52c5f554fe3562ae0834b1"
     },
     "backend/__init__.py": {
       "bytes": 72,
@@ -59,6 +151,10 @@
       "bytes": 93,
       "sha256": "04d3568828fedd1e48c8be6f8d04e8a757a3f475574c69b1ca2777b24ea1b721"
     },
+    "configs/yolo/real_data.yaml": {
+      "bytes": 149,
+      "sha256": "9e1208ed9c4a5f0592962d27c1f92105573316c91226f9e7722c293ffbb7bc70"
+    },
     "docs/ACCESSIBILITY.md": {
       "bytes": 5514,
       "sha256": "3ab59c884d4ebb0d266743f0b1d10ddb40177aab2d59e214f35125f8e28954c1"
@@ -72,8 +168,12 @@
       "sha256": "e5acf15ffb214978eed164a4f8232a93eec447455afbc31133c207dc01b8f482"
     },
     "docs/DATA_AND_ARTIFACTS.md": {
-      "bytes": 4385,
-      "sha256": "7814695860d4d3a12fb5bb04923c0859563eff141295efc6b56540043f0f9263"
+      "bytes": 4842,
+      "sha256": "0fffa3682087a571be93fb6f3d026be7809bd3ba2ea67ea79f64ea241d850ee4"
+    },
+    "docs/DRIVE_ARCHIVE_IMPORT.json": {
+      "bytes": 23126,
+      "sha256": "c471c92a412d8a5f070a045a5e4bd77446afd0d655c34b8d08a40450d4087383"
     },
     "docs/GEMINI_IMPROVEMENTS.md": {
       "bytes": 5576,
@@ -272,8 +372,8 @@
       "sha256": "b1b38b4f432693045982d7d407333e550aac2299121a443ce575f9e40fa447a6"
     },
     "reports/LabelLens_Project2_Report.pdf": {
-      "bytes": 2872046,
-      "sha256": "6ae00cf272f0e32c9a1666f901b29e19a693e992627b47366a8725037c320e26"
+      "bytes": 2872229,
+      "sha256": "3a41123868ff065bb5b5d3939f1810739a65843ff6d5e62dacc1686798875caf"
     },
     "requirements-training.txt": {
       "bytes": 113,
@@ -610,6 +710,50 @@
     "runs/yolo_notebook_evidence_20261129/validation_console.txt": {
       "bytes": 1824,
       "sha256": "d0d6d6d11ff4eb602cf421a2dd1a545d2ddef45933d7982b2e6f8259891b68f5"
+    },
+    "runs/yolo_original_training_20261109/BoxF1_curve.png": {
+      "bytes": 117576,
+      "sha256": "22ba75b4eb5776840fd124274eac2b81ab446b8b7de117ef29c08f0442ee691c"
+    },
+    "runs/yolo_original_training_20261109/BoxPR_curve.png": {
+      "bytes": 84816,
+      "sha256": "39fd13d65d7a110a4943985a25b33bf5d327e4b3e8d279c8bdb0d22a15f69070"
+    },
+    "runs/yolo_original_training_20261109/BoxP_curve.png": {
+      "bytes": 112570,
+      "sha256": "2dec87c96178d0bcf5cd5c73dcfdb54a75f22854a800c588642d06fa275cc394"
+    },
+    "runs/yolo_original_training_20261109/BoxR_curve.png": {
+      "bytes": 112038,
+      "sha256": "0ca6f0968a34f6e1b3e966a870c7385507f8fa9212f9d68a60011cfa12681aed"
+    },
+    "runs/yolo_original_training_20261109/args.yaml": {
+      "bytes": 1787,
+      "sha256": "0cda76e074a2367e053f40dde89e9159a7e7eaf0c1ddd91e978fc4765316ef1f"
+    },
+    "runs/yolo_original_training_20261109/confusion_matrix.png": {
+      "bytes": 109744,
+      "sha256": "935199ae396c5bebe368d37b4047caed08595a748e113df6fc231ab400e9e1b5"
+    },
+    "runs/yolo_original_training_20261109/confusion_matrix_normalized.png": {
+      "bytes": 107971,
+      "sha256": "69e1796fb551c582426ed9d9c53895abb63b3c4e67cd3bd9c3c7017e03ad354d"
+    },
+    "runs/yolo_original_training_20261109/environment.txt": {
+      "bytes": 14236,
+      "sha256": "a4b92d4f227269a19a065e41dcb9c69d9982aca36243b896ffd8fd2b6d094d2f"
+    },
+    "runs/yolo_original_training_20261109/labellens_provenance.json": {
+      "bytes": 740,
+      "sha256": "699855840f971d0972e2dd5454b38de4d859ab9ba15b871f93b43c544f1d6022"
+    },
+    "runs/yolo_original_training_20261109/results.csv": {
+      "bytes": 6644,
+      "sha256": "f57cc6376465a2caf9d49ea47e0c0c1fe3e84aede7f46132838de53c1845ff35"
+    },
+    "runs/yolo_original_training_20261109/results.png": {
+      "bytes": 316701,
+      "sha256": "d47fe4742cc073acdfc477c29ff3598deda1ec4efa29d28c318adc85c391e8bf"
     },
     "runs/yolo_tflite_legacy_test_20261130/artifact_hashes.json": {
       "bytes": 18556,

@@ -23,7 +23,8 @@ Drive links retain their existing permissions; the instructor needs authorized a
 | `model_dev/benchmark_ocr.py` | P1/P2/P3 OCR scoring; real phone benchmark remains unmeasured |
 | `model_dev/*review*.json`, `held_training_fixes_*.json` | Annotation review provenance and applied fixes |
 | `backend/` | Shared response contracts, prompts, and gateway modules imported by evaluators and tests |
-| `runs/` | Compact saved plans, job configurations, manifests, predictions, metrics, and figures |
+| `runs/` | Saved plans, job configurations, manifests, predictions, metrics, and figures; original detector CSV/config/provenance included |
+| `archive/drive_gemini_snapshot/` | Original Gemini code/configuration snapshot recovered from student Drive; historical, separate from the current scripts |
 | `tests/` | Automated contract, preparation, scoring, and evaluator checks |
 | `docs/` | Detailed experiment, data review, deployment, and OCR protocol notes |
 | `docs/REPRODUCING.md` | Setup, historical configurations, and exact commands |
@@ -62,3 +63,9 @@ Read [REPRODUCING.md](docs/REPRODUCING.md) and [DATA_AND_ARTIFACTS.md](docs/DATA
 Historical local/GCS paths are preserved in provenance files. Restore external inputs to the documented run layout, or pass the relevant CLI paths. Selected metadata/figures are committed, while large images and raw tensors are omitted; original full-run hash manifests therefore describe source artifacts, including some files obtained separately.
 
 The required narrated demonstration of the real camera app, fresh-product testing, physical-phone timing, and the P1/P2/P3 OCR measurements are separate from the archived model evaluation. No new results for those are claimed by creating this repository.
+
+## Recovered original Drive evidence
+
+Both supplied archives were audited and incorporated. See [the import receipt](docs/DRIVE_ARCHIVE_IMPORT.json). The original detector archive adds the 52-row full-precision training CSV, exact configuration, environment listing, provenance, and original plots. Its `best.pt` hash matches the recorded provenance. The archived app export matches the current app TFLite hash. Neither check independently proves checkpoint-to-export lineage.
+
+The included report now records the recovered original training evidence and the repository 2 URL. Model evaluation scores are unchanged.
