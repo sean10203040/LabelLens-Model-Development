@@ -19,3 +19,6 @@ runs/**/raw_outputs/
 .DS_Store
 
 !**/.env*.example
+
+!artifacts/best.pt
+!artifacts/best.tflite

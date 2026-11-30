@@ -7,7 +7,7 @@ Repository 2 for model training, Gemini fine-tuning, data preparation, and evalu
 - **Original student Drive project folder:** https://drive.google.com/drive/u/1/folders/1aDG-5gREDsrugp5lgaCS4MANB8DqN6J3
 - **Detector dataset folder:** https://drive.google.com/drive/u/1/folders/1ALEb1gnrclOmfTMLrXr44kWtCZAZMRHp
 
-Drive links retain their existing permissions; the instructor needs authorized access to restricted files. Code and compact saved results are included here. Dataset photos and model weights are distributed separately through the project Drive, rather than committed to Git.
+Drive links retain their existing permissions; the instructor needs authorized access to restricted files. Code and compact saved results are included here. Dataset photos are distributed separately through the project Drive. The supplied best checkpoint and the exact evaluated LiteRT export are included in `artifacts/`.
 
 ## Contents
 
@@ -25,6 +25,7 @@ Drive links retain their existing permissions; the instructor needs authorized a
 | `backend/` | Shared response contracts, prompts, and gateway modules imported by evaluators and tests |
 | `runs/` | Saved plans, job configurations, manifests, predictions, metrics, and figures; original detector CSV/config/provenance included |
 | `archive/drive_gemini_snapshot/` | Original Gemini code/configuration snapshot recovered from student Drive; historical, separate from the current scripts |
+| `artifacts/` | Verified original `best.pt` checkpoint and exact evaluated app `best.tflite` export |
 | `tests/` | Automated contract, preparation, scoring, and evaluator checks |
 | `docs/` | Detailed experiment, data review, deployment, and OCR protocol notes |
 | `docs/REPRODUCING.md` | Setup, historical configurations, and exact commands |
@@ -69,3 +70,5 @@ The required narrated demonstration of the real camera app, fresh-product testin
 Both supplied archives were audited and incorporated. See [the import receipt](docs/DRIVE_ARCHIVE_IMPORT.json). The original detector archive adds the 52-row full-precision training CSV, exact configuration, environment listing, provenance, and original plots. Its `best.pt` hash matches the recorded provenance. The archived app export matches the current app TFLite hash. Neither check independently proves checkpoint-to-export lineage.
 
 The included report now records the recovered original training evidence and the repository 2 URL. Model evaluation scores are unchanged.
+
+The additional Drive notebook download has identical source cells to the included training notebook; both copies are preserved. See [supplied-model verification](docs/SUPPLIED_MODELS_VERIFICATION.json) for model checksums and notebook provenance.

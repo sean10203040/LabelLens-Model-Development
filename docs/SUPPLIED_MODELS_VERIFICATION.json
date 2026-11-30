@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "download_name": "best (1).pt",
+      "repository_path": "artifacts/best.pt",
+      "bytes": 6224490,
+      "sha256": "aa8a290c00eee1aa1f2d4405b63f8504d00bd677fdce0d0da35d8756d0f970a8"
+    },
+    {
+      "download_name": "best.tflite",
+      "repository_path": "artifacts/best.tflite",
+      "bytes": 12180344,
+      "sha256": "aefab54aafa58abfab3383ec2ba26f77879973c03e4ec18d50698db1e94bfbd9"
+    },
+    {
+      "download_name": "LabelLens_Project2_Training (1).ipynb",
+      "repository_path": "archive/drive_detector_snapshot/LabelLens_Project2_Training.ipynb",
+      "bytes": 1398070,
+      "sha256": "b9cfe2306bd9645a08ea07eb3a254bd8a699e3844f6b89fe44c8f9b7ee2ffa34"
+    }
+  ],
+  "notebook_source_cells_equal": true,
+  "notebook_note": "Both notebooks have identical source cells; serialized metadata/output content differs. Original local evidence notebook remains at model_dev/, newly downloaded copy preserved under archive/.",
+  "checkpoint_matches_training_provenance": true,
+  "tflite_matches_app_and_evaluated_export": true
+}

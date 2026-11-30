@@ -12,16 +12,20 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     ".gitignore": {
-      "bytes": 267,
-      "sha256": "de0b5523020f5a090acebe5f4293e53790a7a76cb0564a31827ee48330f13e5b"
+      "bytes": 313,
+      "sha256": "0d2d8ea6c4cb3e7953b1d85e4f76655966a4e5ed2fe7a9daa0af83df3e5608a5"
     },
     "GEMINI_SETUP.md": {
       "bytes": 11326,
       "sha256": "9f4d478b6cbac48f00cb9919e407ab9f3e85fc176a340a58521269e3c119e2ca"
     },
     "README.md": {
-      "bytes": 5827,
-      "sha256": "c4df422f791956721f40166b30647c5f92dec2d13039921dd94c53522aca287f"
+      "bytes": 6230,
+      "sha256": "c14cd9c18a8ae7c47804b1222287a0592e81c89ea46846d316dfc012eb62ecc1"
+    },
+    "archive/drive_detector_snapshot/LabelLens_Project2_Training.ipynb": {
+      "bytes": 1398070,
+      "sha256": "b9cfe2306bd9645a08ea07eb3a254bd8a699e3844f6b89fe44c8f9b7ee2ffa34"
     },
     "archive/drive_gemini_snapshot/GEMINI_SETUP.md": {
       "bytes": 10572,
@@ -115,6 +119,14 @@
       "bytes": 8055,
       "sha256": "7fa87f8c07c34e943d6e7c2fd31ac502d0e710b3ca52c5f554fe3562ae0834b1"
     },
+    "artifacts/best.pt": {
+      "bytes": 6224490,
+      "sha256": "aa8a290c00eee1aa1f2d4405b63f8504d00bd677fdce0d0da35d8756d0f970a8"
+    },
+    "artifacts/best.tflite": {
+      "bytes": 12180344,
+      "sha256": "aefab54aafa58abfab3383ec2ba26f77879973c03e4ec18d50698db1e94bfbd9"
+    },
     "backend/__init__.py": {
       "bytes": 72,
       "sha256": "6735d2df7f11c55c33d57b7934624ea222ad69a8c14d985ee9d51ca4d3e6c7d0"
@@ -168,8 +180,8 @@
       "sha256": "e5acf15ffb214978eed164a4f8232a93eec447455afbc31133c207dc01b8f482"
     },
     "docs/DATA_AND_ARTIFACTS.md": {
-      "bytes": 4842,
-      "sha256": "0fffa3682087a571be93fb6f3d026be7809bd3ba2ea67ea79f64ea241d850ee4"
+      "bytes": 5053,
+      "sha256": "307e0ecb422a7ba3f17ff2d0fb4e487f0411345f232a1f15c9287e074080ab47"
     },
     "docs/DRIVE_ARCHIVE_IMPORT.json": {
       "bytes": 23126,
@@ -236,8 +248,12 @@
       "sha256": "880b57961e3c7b0a0ee3ab420102b72db6bf30573bfb4351aa79a95924fdfc63"
     },
     "docs/REPRODUCING.md": {
-      "bytes": 6007,
-      "sha256": "e9555b3afba8d9cd87dfba66a2bc0bf00ddc3bffff4f3d97cf4a938ff50e6042"
+      "bytes": 6010,
+      "sha256": "63b8ef5659d63e0c468571a01482a3e61b3e9cb6e2a5570530037df87c6d3fc4"
+    },
+    "docs/SUPPLIED_MODELS_VERIFICATION.json": {
+      "bytes": 1091,
+      "sha256": "82ddc64ce33af2ee64041db8fbc77bd0c38e0b3c24564d748645aca91c7201b2"
     },
     "docs/UI_CHANGES.md": {
       "bytes": 4445,

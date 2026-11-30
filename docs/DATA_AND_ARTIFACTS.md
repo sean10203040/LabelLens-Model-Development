@@ -8,7 +8,7 @@ Observed files: `LabelLens_Project2_Existing_Gemini.zip`, `LabelLens_Project2_Tr
 
 Detector dataset folder: https://drive.google.com/drive/u/1/folders/1ALEb1gnrclOmfTMLrXr44kWtCZAZMRHp . Contains `train`, `valid`, `test`, and `data.yaml`. Drive ZIP download names include a timestamp; the folder name and contents matter more than the generated ZIP filename.
 
-Both original ZIP files were downloaded manually by the user and inspected during repository assembly. Original Gemini source/configuration files are preserved under `archive/drive_gemini_snapshot/`; the current top-level scripts contain the newer project work. Original detector `args.yaml`, full-precision `results.csv`, environment listing, provenance, and seven plots are under `runs/yolo_original_training_20261109/`. The archive import receipt records every member hash and identifies imported files. Large weights and photo montage files remain external; no archive code or checkpoint pickle was executed. Existing sharing permissions were not changed.
+Both original ZIP files were downloaded manually by the user and inspected during repository assembly. Original Gemini source/configuration files are preserved under `archive/drive_gemini_snapshot/`; the current top-level scripts contain the newer project work. Original detector `args.yaml`, full-precision `results.csv`, environment listing, provenance, and seven plots are under `runs/yolo_original_training_20261109/`. The archive import receipt records every member hash and identifies imported files. Intermediate epoch weights and photo montage files remain external; no archive code or checkpoint pickle was executed. Existing sharing permissions were not changed.
 
 ## Detector dataset audit
 
@@ -18,7 +18,7 @@ November 30 ZIP SHA-256: `ca6fa275939d2b3838da3f15bb7531d6e949187fcd9da43bfc0a26
 
 Original notebook source ZIP SHA-256: `0c452db139896e69896b1e1ef18bb22b04559f178f54783bb61028e10c74e332`. ZIP hashes differ. Structure/counts match; an original per-file manifest is unavailable, so full identity with the historical release is not established.
 
-Exact supplied app export: 12,180,344 bytes; SHA-256 `aefab54aafa58abfab3383ec2ba26f77879973c03e4ec18d50698db1e94bfbd9`. It matches repository 1's app asset. The newly recovered original `weights/best.pt` checksum matches its saved training provenance (`aa8a290c00eee1aa1f2d4405b63f8504d00bd677fdce0d0da35d8756d0f970a8`). A cryptographic link proving that this checkpoint produced the current LiteRT export remains unavailable. Input float32 NCHW `[1,3,320,320]`; output `[1,5,2100]`. Download weights separately into ignored `models/`.
+Exact supplied app export: 12,180,344 bytes; SHA-256 `aefab54aafa58abfab3383ec2ba26f77879973c03e4ec18d50698db1e94bfbd9`. It matches repository 1's app asset. The newly recovered original `weights/best.pt` checksum matches its saved training provenance (`aa8a290c00eee1aa1f2d4405b63f8504d00bd677fdce0d0da35d8756d0f970a8`). A cryptographic link proving that this checkpoint produced the current LiteRT export remains unavailable. Input float32 NCHW `[1,3,320,320]`; output `[1,5,2100]`. The supplied best checkpoint and evaluated export are included at `artifacts/best.pt` and `artifacts/best.tflite`; intermediate checkpoints remain on Drive.
 
 ## Gemini datasets and annotations
 
@@ -30,6 +30,6 @@ Structured targets include product name, brand, net size, and date, plus evidenc
 
 ## Saved artifact policy
 
-The repository contains code, the original local detector notebook with saved outputs, small run metadata, original predictions, metrics, plots, and the report. Large source images and raw detector tensors are external. Existing full-run `artifact_hashes.json` files may reference omitted files; they remain original provenance receipts. `REPOSITORY_MANIFEST.json` lists exactly the files assembled in this repository with checksums and source information.
+The repository contains code, the original local detector notebook with saved outputs, small run metadata, original predictions, metrics, plots, and the report. Large source images, intermediate checkpoint weights, and raw detector tensors are external. Selected best model files are included under `artifacts/`. Existing full-run `artifact_hashes.json` files may reference omitted files; they remain original provenance receipts. `REPOSITORY_MANIFEST.json` lists exactly the files assembled in this repository with checksums and source information.
 
 No service-account keys, live application tokens, private credential files, Android local settings, or virtual environments belong in this repository. `.env.example` is a placeholder template only.

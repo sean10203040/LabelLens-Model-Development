@@ -13,7 +13,7 @@ To collect an existing saved run without retraining, use `model_dev/collect_yolo
 For the separately evaluated exported app detector, obtain the dataset ZIP and exact model identified in `DATA_AND_ARTIFACTS.md`, then use a new output directory:
 
 ```powershell
-python -m model_dev.evaluate_yolo_tflite --archive "external_data/dataset.zip" --model "models/best.tflite" --output "local_runs/yolo_export_check"
+python -m model_dev.evaluate_yolo_tflite --archive "external_data/dataset.zip" --model "artifacts/best.tflite" --output "local_runs/yolo_export_check"
 ```
 
 The evaluator audits splits and freezes a protocol before inference. Its model checksum guard identifies the current app export. App metrics use confidence 0.25, NMS IoU 0.45, maximum 20 predictions, and matching IoU 0.50. COCO AP retains scores from 0.001 with maximum 100 predictions and averages IoUs 0.50:0.05:0.95. The legacy test has already been consumed; do not tune its threshold and then present it as a new held-out result. The saved PR arrays and figures avoid repeated inference just to plot the run.
