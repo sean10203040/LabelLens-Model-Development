@@ -1,0 +1,52 @@
+{
+  "frozen_at_utc": "2026-11-30T20:31:38.392269+00:00",
+  "archive_sha256": "ca6fa275939d2b3838da3f15bb7531d6e949187fcd9da43bfc0a2649015acf02",
+  "model": "C:\\Users\\seanf\\OneDrive\\Documents\\ChatGPT\\Project  2 Cs663\\app\\src\\main\\assets\\best.tflite",
+  "model_sha256": "aefab54aafa58abfab3383ec2ba26f77879973c03e4ec18d50698db1e94bfbd9",
+  "model_bytes": 12180344,
+  "script_sha256": "38728023c278781fc667139b11e59b7aedf87e696bee466f659e798ad025ca45",
+  "test_images": 53,
+  "legacy_test": true,
+  "input": "FP32 RGB NCHW [1,3,320,320], 114 letterbox padding, normalized /255",
+  "preprocessing": "Stored image-pixel coordinates; Pillow bilinear resize; Android positive half-up rounding and exact integer padding/scaling. Not bit-identical Android Canvas rendering.",
+  "app_operating_point": {
+    "score_threshold": 0.25,
+    "nms_iou": 0.45,
+    "max_detections": 20,
+    "match_iou": 0.5
+  },
+  "ap_operating_point": {
+    "score_floor": 0.001,
+    "nms_iou": 0.45,
+    "max_detections": 100,
+    "iou_thresholds": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "recall_points": 101,
+    "scorer": "pycocotools COCOeval"
+  },
+  "independence_limit": "Legacy split with possible prior historical exposure; exact image/pixel disjointness does not establish product-family independence.",
+  "runtime": {
+    "python": "3.12.14",
+    "system": "Windows-11-10.0.26200-SP0",
+    "ai_edge_litert": "2.4.1",
+    "pycocotools": "2.0.11",
+    "numpy": "2.5.5",
+    "threads": 2
+  },
+  "device_timing": false,
+  "training_performed": false,
+  "references": [
+    "https://github.com/cocodataset/cocoapi/blob/master/PythonAPI/pycocotools/cocoeval.py",
+    "https://developers.google.com/edge/litert"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "records": "runs\\gemini_product_v4_reviewed287_e2_20261117\\validation_inputs\\examples.jsonl",
+  "records_sha256": "545847ae7c7521978ebecf5100776f9a3a4b26635cd91eab82b1265b36910f04",
+  "examples": 155,
+  "policy": "v4",
+  "variants": [
+    [
+      "base",
+      "base",
+      "gemini-3.5-flash"
+    ],
+    [
+      "tuned287",
+      "tuned",
+      "projects/1056598944825/locations/us/endpoints/1005182326205841408"
+    ],
+    [
+      "tuned399",
+      "tuned",
+      "projects/1056598944825/locations/us/endpoints/2142341232116891648"
+    ]
+  ],
+  "final_test_invoked": false,
+  "reference_policy": "Frozen original references; known wording/visibility issues remain. Strict scores measure reference compatibility, not independently verified semantic accuracy.",
+  "app_deployed": false,
+  "max_model_requests": 465
+}

@@ -1,0 +1,12 @@
+{
+  "diagnostic": "Replayed 138 valid first responses without additional inference and made one targeted recheck for each of 17 previously rejected responses. Not a new independent accuracy evaluation.",
+  "valid_first_responses_unchanged": 138,
+  "previously_rejected": 17,
+  "rechecked": 17,
+  "all_flagged_fields_rechecked_without_pruning": 17,
+  "partial_responses_with_fields_withheld": 0,
+  "withheld_fields": 0,
+  "additional_model_calls": 17,
+  "final_test_invoked": false,
+  "reference_labels_changed": false
+}

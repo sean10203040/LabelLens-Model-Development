@@ -1,0 +1,41 @@
+{
+  "project": "spatial-thinker-512218-b0",
+  "location": "us",
+  "base_model": "gemini-3.5-flash",
+  "adapter_size": 4,
+  "learning_rate_multiplier": 1.0,
+  "export_last_checkpoint_only": false,
+  "validation_uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261115-v4-reviewed-candidate/validation/validation.jsonl",
+  "validation_examples": 155,
+  "validation_label_policy": "Frozen v3 references unchanged; paired v4 prompt evaluation is a separate experiment. Previously flagged reference decisions remain unresolved. Do not call wording-policy changes model improvement.",
+  "final_test_policy": "Not read, staged or uploaded",
+  "display_name": "LabelLens-product-v4-reviewed399-e2-20261117-r1",
+  "epochs": 2,
+  "train_uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/train.jsonl",
+  "training_examples": 399,
+  "held_training_examples_excluded": 1,
+  "policy_version": "labellens-evidence-v4-candidate",
+  "gcs_prefix": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate",
+  "dataset_local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset",
+  "training_approval": {
+    "approved_by": "user",
+    "source": "ok can we start another training with the 399 images for 2 epochs to try and improve the fine tuning",
+    "scope": "Upload the corrected 399 training examples and start one separate two-epoch Gemini tuning run; reuse existing separate validation set.",
+    "review_audit_sha256": "3cb1da59b402e7d1fd11061c51a8cbd8e3b019e6c6785912e0c249bb4ed8f630",
+    "candidate_files_sha256": {
+      "examples.jsonl": "dbbf9291255bc88c5c73407597059932622c0dbfcbc4f6c9f904d8e09ce071e8",
+      "train.jsonl": "05167fa044993baae22a47f3107cd7e33fca02c885f002c899b3cc155793d475"
+    }
+  },
+  "paid_training_authorized": true,
+  "training_upload_authorized": true,
+  "uploaded": true,
+  "submitted": true,
+  "credit_balance_verified": false,
+  "validation_reused": true,
+  "previous_job": "projects/1056598944825/locations/us/tuningJobs/2465141353357508608",
+  "note": "New run from the same foundation model for comparison. Previously flagged validation reference-policy issues remain; do not interpret policy differences as accuracy gains.",
+  "uploaded_objects": 400,
+  "job_name": "projects/1056598944825/locations/us/tuningJobs/4968016846268661760",
+  "state": "JOB_STATE_PENDING"
+}

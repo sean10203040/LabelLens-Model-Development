@@ -1,0 +1,9 @@
+{
+  "status": "awaiting_real_phone_comparison_exports",
+  "input_directory": "data\\incoming\\ocr_benchmark_exports",
+  "next_command": ".\\.venv\\Scripts\\python.exe -m model_dev.benchmark_ocr --input data/incoming/ocr_benchmark_exports --split validation --output runs/ocr_benchmark_20261118/validation_01",
+  "scoring_ready": true,
+  "real_ocr_results_computed": false,
+  "final_test_used": false,
+  "note": "No scan exports found locally and no Android device attached. Synthetic unit fixtures are never project evaluation results."
+}

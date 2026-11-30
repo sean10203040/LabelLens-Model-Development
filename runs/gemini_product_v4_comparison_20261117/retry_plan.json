@@ -1,0 +1,6 @@
+{
+  "policy": "At most two additional attempts, sequentially with two-second spacing, only for temporary service/transport failures; identical image bytes, prompt and generation settings. Never retry a contract rejection or a wrong answer. Preserve all first predictions and log every additional attempt. Report first-attempt and recovered metrics separately.",
+  "max_additional_attempts_per_service_failure": 2,
+  "model_error_retries": 0,
+  "scope": "All three variants equally; no test-set calls or app changes."
+}

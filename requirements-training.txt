@@ -1,0 +1,2 @@
+# Optional YOLO/Colab environment; use the notebook for its recorded export dependencies.
+ultralytics==8.4.171

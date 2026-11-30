@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Matched region",
+    "image": "dataset/test/images/phone_IMG_3494.jpg",
+    "counts": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "title": "Another matched region",
+    "image": "dataset/test/images/product_065.png",
+    "counts": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "title": "Missed region",
+    "image": "dataset/test/images/product_128.png",
+    "counts": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "title": "False positive or loose box",
+    "image": "dataset/test/images/dataset2_curved_013_source085.png",
+    "counts": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 1
+    }
+  }
+]

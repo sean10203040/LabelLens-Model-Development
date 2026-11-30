@@ -1,0 +1,74 @@
+{
+  "frozen_at_utc": "2026-11-30T00:36:01.617483+00:00",
+  "project": "spatial-thinker-512218-b0",
+  "models": {
+    "base": "gemini-3.5-flash",
+    "tuned287": "projects/1056598944825/locations/us/endpoints/1005182326205841408",
+    "tuned399": "projects/1056598944825/locations/us/endpoints/2142341232116891648"
+  },
+  "selected_before_test": "tuned399",
+  "selection_basis": "Existing deployed selection and November 17 paired validation; no selection based on this test.",
+  "prompt_version": "labellens-evidence-v4-candidate",
+  "instruction_sha256": "e35db44756b292aeb34aeea30b704a2d6e8ffd14a0b0138aee5455eae14980df",
+  "generation_settings": {
+    "temperature": 0,
+    "max_output_tokens": 1600,
+    "media_resolution": "MEDIA_RESOLUTION_HIGH",
+    "thinking_config": {
+      "thinking_level": "MINIMAL"
+    }
+  },
+  "records_sha256": {
+    "test": "a9d3647177793c3418e902e282868115a9f1b94efd43ebb9b42a2988912ab67d",
+    "ocr_stress": "a806edae5f1f00fe0631bcac1789a6acfb1d31c0ec315547674a7c911bc4337b"
+  },
+  "counts": {
+    "test": {
+      "cases": 86,
+      "images_available": 79,
+      "families": 12,
+      "conditions": {
+        "native": 86
+      }
+    },
+    "ocr_stress": {
+      "cases": 30,
+      "images_available": 30,
+      "families": 11,
+      "conditions": {
+        "ocr_conflict": 16,
+        "ocr_withheld": 14
+      }
+    }
+  },
+  "overlap_counts": {
+    "train_vs_held_out": {
+      "product_family": 0,
+      "image_sha256": 0,
+      "source_photo_sha256": 0
+    },
+    "validation_vs_held_out": {
+      "product_family": 0,
+      "image_sha256": 0,
+      "source_photo_sha256": 0
+    }
+  },
+  "source_archive": "C:\\Users\\seanf\\OneDrive\\Desktop\\CS663 Project 2\\Dataset\\LabelLens Dataset — November 13, 2026-20261113T230228Z-1-001.zip",
+  "source_archive_sha256": "3006bf9f281c56955f410e1f9ab759f764019f55291c585da1759774fd8290e8",
+  "processing": "One direct model response; common strict JSON/evidence validator; no image recheck or field recovery.",
+  "scoring": "Case and whitespace normalized exact match, original frozen references. Invalid and no-crop cases fail accuracy.",
+  "primary_cohort": "86 archived held-out cases including seven detector misses; 79 available crops reported separately.",
+  "secondary_cohort": "30 OCR stress requests reusing held-out photos; never pooled as independent new test photos.",
+  "reference_review": "Archived references retained; no independent human adjudication is claimed. Validation sensitivity excludes previously flagged cases without changing labels.",
+  "retries": "At most two retries for HTTP 429/500/502/503/504 or connection/timeouts, identical input. No retries for incorrect answers or contract rejection.",
+  "max_workers": 3,
+  "planned_initial_model_calls": 327,
+  "max_calls_with_transient_retries": 981,
+  "code_sha256": {
+    "model_dev\\evaluate_product_final.py": "cbee96c1b0dc40edc3981797cfb70bee0331ac4aa2e2bac443a6323be3d86666",
+    "backend\\contracts.py": "f55be85c8127ab616382be737181fc9de0a2e6b55bce72adc17dc9359524de05",
+    "backend\\product_tools.py": "3c2849c25301a5a93293567254aa3276f9d7b41480fd0ff0c99ea2b31ddc302f",
+    "model_dev\\product_policy_v4.py": "30f4e4339cda353cfd4a367bbca4e8c9e8aa815bf1a3febffe687dc71d74efa0"
+  },
+  "app_or_training_changes": false
+}

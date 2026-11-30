@@ -1,0 +1,26 @@
+{
+  "old_examples": 400,
+  "new_examples": 287,
+  "old_text_characters": 995486,
+  "new_text_characters": 1163215,
+  "old_actual_billable_tokens": 699130,
+  "estimated_one_epoch_tokens": 613864,
+  "estimation_method": "4 characters/text token plus old run residual overhead per image/example; approximate only",
+  "epochs": 1,
+  "images": 287,
+  "gcs_prefix_planned_only": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261115-v4-reviewed-candidate",
+  "training_usd_per_1000_tokens": 0.01,
+  "estimated_training_usd": 6.14,
+  "planning_training_usd_range": [
+    6,
+    9
+  ],
+  "range_is_not_a_price_cap": true,
+  "price_source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+  "excluded_costs": [
+    "validation and inference",
+    "Cloud Storage",
+    "any other epochs or experiments"
+  ],
+  "cloud_credits_applied": false
+}

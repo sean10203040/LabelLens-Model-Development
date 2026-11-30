@@ -1,0 +1,16 @@
+{
+  "examples": 155,
+  "families": 18,
+  "tuned_only_all_fields_correct": 5,
+  "base_only_all_fields_correct": 2,
+  "same_all_field_outcome": 148,
+  "all_field_delta_percentage_points": 1.935483870967742,
+  "invalid_base_to_valid_tuned": 10,
+  "valid_base_to_invalid_tuned": 0,
+  "both_valid_tuned_only_exact": 3,
+  "both_valid_base_only_exact": 2,
+  "descriptive_group_bootstrap_95_percent_interval_pp": [
+    -0.9259259259259258,
+    5.031446540880504
+  ]
+}

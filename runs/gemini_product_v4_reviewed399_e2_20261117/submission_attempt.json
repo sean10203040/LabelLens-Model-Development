@@ -1,0 +1,8 @@
+{
+  "display_name": "LabelLens-product-v4-reviewed399-e2-20261117-r1",
+  "epochs": 2,
+  "train_uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/train.jsonl",
+  "validation_uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261115-v4-reviewed-candidate/validation/validation.jsonl",
+  "export_intermediate_checkpoints": true,
+  "note": "One submission attempt; inspect cloud job list before any retry"
+}

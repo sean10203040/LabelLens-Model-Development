@@ -1,0 +1,104 @@
+Exporting your trained model. Training will NOT run.
+Ultralytics 8.4.171 🚀 Python-3.13.16 torch-2.14.1+cu130 CPU (Intel Xeon CPU @ 2.00GHz)
+💡 ProTip: Export to OpenVINO format for best performance on Intel hardware. Learn more at https://docs.ultralytics.com/integrations/openvino
+Model summary (fused): 72 layers, 3,005,843 parameters, 0 gradients, 2.0 GFLOPs
+
+PyTorch: starting from '/content/labellens_android_export/best.pt' with input shape (1, 3, 320, 320) BCHW and output shape(s) (1, 5, 2100) (5.9 MB)
+requirements: Ultralytics requirements ['litert-torch>=0.9.0', 'ai-edge-litert>=2.1.4'] not found, attempting AutoUpdate...
+Using Python 3.13.16 environment at: /usr
+Resolved 86 packages in 1.32s
+Prepared 16 packages in 3.96s
+Uninstalled 4 packages in 56ms
+Installed 16 packages in 87ms
+ + ai-edge-litert==2.3.0
+ + ai-edge-quantizer==0.10.1
+ - anyio==4.16.0
+ + anyio==4.14.2
+ + backports-strenum==1.3.1
+ + fire==0.7.1
+ - immutabledict==4.3.1
+ + immutabledict==4.2.1
+ + jaxtyping==0.3.11
+ + litert-converter==0.5.0
+ + litert-lm-builder==0.19.1
+ + litert-torch==0.10.0
+ + ordered-set==4.1.0
+ + tomli==2.5.0
+ - torchao==0.10.0
+ + torchao==0.18.0
+ - typing-extensions==4.16.0
+ + typing-extensions==4.12.2
+ + wadler-lindig==0.1.8
+ + xdsl==0.28.0
+
+requirements: AutoUpdate success ✅ 6.2s
+WARNING ⚠️ requirements: Restart runtime or rerun command for updates to take effect
+
+
+/usr/local/lib/python3.13/dist-packages/torchao/quantization/quant_api.py:1558: SyntaxWarning: invalid escape sequence '\.'
+  * regex for parameter names, must start with `re:`, e.g. `re:language\.layers\..+\.q_proj.weight`.
+W1109 22:45:42.521000 1238 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+
+LiteRT: starting export with litert_torch 0.10.0...
+
+(00:00) [START] LiteRT-Torch Convert
+
+(00:00) [START] LiteRT-Torch Convert > Torch Export: serving_default
+
+(00:02) [START] LiteRT-Torch Convert > Torch Export: serving_default > ExportedProgram Run Decompositions
+
+(00:04) [ DONE] LiteRT-Torch Convert > Torch Export: serving_default > ExportedProgram Run Decompositions (+00:01)
+
+(00:04) [ DONE] LiteRT-Torch Convert > Torch Export: serving_default (+00:04)
+
+(00:04) [START] LiteRT-Torch Convert > Run FX Passes
+
+(00:04) [START] LiteRT-Torch Convert > Run FX Passes > ExportedProgram Run Decompositions
+
+(00:06) [ DONE] LiteRT-Torch Convert > Run FX Passes > ExportedProgram Run Decompositions (+00:02)
+
+(00:06) [ DONE] LiteRT-Torch Convert > Run FX Passes (+00:02)
+
+(00:06) [START] LiteRT-Torch Convert > Lower to MLIR: serving_default
+
+(00:06) [START] LiteRT-Torch Convert > Lower to MLIR: serving_default > ExportedProgram Run Decompositions
+
+(00:10) [ DONE] LiteRT-Torch Convert > Lower to MLIR: serving_default > ExportedProgram Run Decompositions (+00:04)
+
+(00:10) [START] LiteRT-Torch Convert > Lower to MLIR: serving_default > ExportedProgram Run Decompositions
+
+(00:10) [ DONE] LiteRT-Torch Convert > Lower to MLIR: serving_default > ExportedProgram Run Decompositions (+00:00)
+
+(00:10) [START] LiteRT-Torch Convert > Lower to MLIR: serving_default > Create MLIR Module
+
+(00:14) [ DONE] LiteRT-Torch Convert > Lower to MLIR: serving_default > Create MLIR Module (+00:03)
+
+(00:14) [ DONE] LiteRT-Torch Convert > Lower to MLIR: serving_default (+00:07)
+
+(00:14) [START] LiteRT-Torch Convert > Merge MLIR Modules
+
+(00:14) [ DONE] LiteRT-Torch Convert > Merge MLIR Modules (+00:00)
+
+(00:14) [START] LiteRT-Torch Convert > Run LiteRT Converter Passes
+
+(00:14) [ DONE] LiteRT-Torch Convert > Run LiteRT Converter Passes (+00:00)
+
+(00:14) [ DONE] LiteRT-Torch Convert (+00:14)
+
+(00:00) [START] Write Model to /content/labellens_android_export/best.tflite
+
+(00:00) [ DONE] Write Model to /content/labellens_android_export/best.tflite (+00:00)
+
+LiteRT: export success ✅ 24.2s, saved as '/content/labellens_android_export/best.tflite' (11.6 MB)
+
+Export complete (24.6s)
+Results saved to /content/labellens_android_export/best.tflite
+Predict:         yolo predict task=detect model=/content/labellens_android_export/best.tflite imgsz=320 
+Validate:        yolo val task=detect model=/content/labellens_android_export/best.tflite imgsz=320 data=/content/LabelLensTraining/data/baseline/real_data.yaml  
+Visualize:       https://netron.app
+Created: best.tflite
+Size: 12.2 MB
+
+<IPython.core.display.Javascript object>
+<IPython.core.display.Javascript object>

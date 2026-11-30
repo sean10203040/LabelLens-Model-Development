@@ -1,0 +1,17 @@
+{
+  "base_model": "gemini-3.5-flash",
+  "project": "spatial-thinker-512218-b0",
+  "location": "us",
+  "epochs": 1,
+  "adapter_size": 4,
+  "learning_rate_multiplier": 1.0,
+  "training_examples": 287,
+  "held_examples_excluded": 113,
+  "train_file_sha256": "391d5fa132fc8440e781ce71f0ffa06f2da5444502a6312295fb527bcf6b42cf",
+  "planned_train_uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261115-v4-reviewed-candidate/train.jsonl",
+  "validation_policy": "Keep 155 existing validation families and references separate. Any candidate-policy evaluation must be labeled v4 and compared with the same inputs/prompt on both models; earlier reference-review flags remain open. Do not claim label-policy changes as model gains.",
+  "final_test_policy": "Do not stage/upload/use final test data",
+  "training_label_approval_file": "model_dev/training_review_20261115_approval.json",
+  "paid_training_authorized": false,
+  "submitted": false
+}

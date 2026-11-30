@@ -1,0 +1,6 @@
+# Local evaluation of the exported model; never needed in the Android APK.
+ai-edge-litert==2.4.1
+pycocotools>=2.0.10,<3
+numpy>=1.26
+Pillow>=10
+matplotlib>=3.8

@@ -1,0 +1,60 @@
+{
+  "archive": "C:\\Users\\seanf\\Downloads\\dataset-20261130T202323Z-1-001.zip",
+  "archive_sha256": "ca6fa275939d2b3838da3f15bb7531d6e949187fcd9da43bfc0a2649015acf02",
+  "scope": "Current Drive folder release; matches notebook counts but the re-created ZIP hash differs from the historical ZIP. Historical per-file manifest unavailable.",
+  "splits": {
+    "train": {
+      "images": 316,
+      "matched_labels": 316,
+      "orphan_labels": 0,
+      "instances": 324,
+      "background_images": 18
+    },
+    "valid": {
+      "images": 62,
+      "matched_labels": 62,
+      "orphan_labels": 12,
+      "instances": 65,
+      "background_images": 2
+    },
+    "test": {
+      "images": 53,
+      "matched_labels": 53,
+      "orphan_labels": 0,
+      "instances": 64,
+      "background_images": 1
+    }
+  },
+  "orphans": [
+    "dataset/valid/labels/grocery_aug_048.txt",
+    "dataset/valid/labels/grocery_aug_051.txt",
+    "dataset/valid/labels/grocery_aug_052.txt",
+    "dataset/valid/labels/grocery_aug_057.txt",
+    "dataset/valid/labels/grocery_aug_059.txt",
+    "dataset/valid/labels/grocery_aug_055.txt",
+    "dataset/valid/labels/grocery_aug_050.txt",
+    "dataset/valid/labels/grocery_aug_053.txt",
+    "dataset/valid/labels/grocery_aug_049.txt",
+    "dataset/valid/labels/grocery_aug_054.txt",
+    "dataset/valid/labels/grocery_aug_056.txt",
+    "dataset/valid/labels/grocery_aug_058.txt"
+  ],
+  "orientation_tags": {
+    "1": 431
+  },
+  "test_bounds_warnings": [],
+  "overlap_counts": {
+    "train_vs_test": {
+      "identical_image_bytes": 0,
+      "identical_rgb_pixels": 0
+    },
+    "valid_vs_test": {
+      "identical_image_bytes": 0,
+      "identical_rgb_pixels": 0
+    },
+    "train_vs_valid": {
+      "identical_image_bytes": 0,
+      "identical_rgb_pixels": 0
+    }
+  }
+}

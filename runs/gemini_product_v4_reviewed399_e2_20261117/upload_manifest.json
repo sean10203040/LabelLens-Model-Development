@@ -1,0 +1,2402 @@
+[
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4b05037fa2b0b962fb274f2a8a80c1c2be2401b05f9e61b1158510b38527ba9f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4b05037fa2b0b962fb274f2a8a80c1c2be2401b05f9e61b1158510b38527ba9f.jpg",
+    "sha256": "4b05037fa2b0b962fb274f2a8a80c1c2be2401b05f9e61b1158510b38527ba9f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c019716ef344f94c4009543e6fcf6ed7d77e8895bc147a3be38a6fd3efa6542c.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c019716ef344f94c4009543e6fcf6ed7d77e8895bc147a3be38a6fd3efa6542c.jpg",
+    "sha256": "c019716ef344f94c4009543e6fcf6ed7d77e8895bc147a3be38a6fd3efa6542c",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d71ff9429a5346d887e3f26ccf2e700077edc13ad4e11930ec40a546d8737687.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d71ff9429a5346d887e3f26ccf2e700077edc13ad4e11930ec40a546d8737687.jpg",
+    "sha256": "d71ff9429a5346d887e3f26ccf2e700077edc13ad4e11930ec40a546d8737687",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\37ac05931a424f999a98a0e9d87a87c837b210bf58fe8cda71f1e25cf42ff841.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/37ac05931a424f999a98a0e9d87a87c837b210bf58fe8cda71f1e25cf42ff841.jpg",
+    "sha256": "37ac05931a424f999a98a0e9d87a87c837b210bf58fe8cda71f1e25cf42ff841",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b546ae7a4ba39537af3ba308c7f3578dca4cfde1f5a6fb9412600f30cd234e34.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b546ae7a4ba39537af3ba308c7f3578dca4cfde1f5a6fb9412600f30cd234e34.jpg",
+    "sha256": "b546ae7a4ba39537af3ba308c7f3578dca4cfde1f5a6fb9412600f30cd234e34",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\de284ddb146a26bf05cc6ce4be31f2fe65ed89c9b418c45133abe6e8ed094920.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/de284ddb146a26bf05cc6ce4be31f2fe65ed89c9b418c45133abe6e8ed094920.jpg",
+    "sha256": "de284ddb146a26bf05cc6ce4be31f2fe65ed89c9b418c45133abe6e8ed094920",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6db31e45e697e1c2635aa2403315d76cc78810558a84c5ff4b8b071505ffef44.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6db31e45e697e1c2635aa2403315d76cc78810558a84c5ff4b8b071505ffef44.jpg",
+    "sha256": "6db31e45e697e1c2635aa2403315d76cc78810558a84c5ff4b8b071505ffef44",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\818c49bdf9f5e85456d7aaa6205b567a8e202ec1a85e001a8258080efe7999d5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/818c49bdf9f5e85456d7aaa6205b567a8e202ec1a85e001a8258080efe7999d5.jpg",
+    "sha256": "818c49bdf9f5e85456d7aaa6205b567a8e202ec1a85e001a8258080efe7999d5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\07f65e4a2c1796783d1dad0ebf9cda29f5ac91032a4ddf7db415bd58d5ae45c5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/07f65e4a2c1796783d1dad0ebf9cda29f5ac91032a4ddf7db415bd58d5ae45c5.jpg",
+    "sha256": "07f65e4a2c1796783d1dad0ebf9cda29f5ac91032a4ddf7db415bd58d5ae45c5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\484ce7ac39f9c3b382965982a1645993920004a974971dee4abaac8f91356301.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/484ce7ac39f9c3b382965982a1645993920004a974971dee4abaac8f91356301.jpg",
+    "sha256": "484ce7ac39f9c3b382965982a1645993920004a974971dee4abaac8f91356301",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\de718c9a06232e39ac8160002b81eb0fbc9e22d853e4208057cba25505dfd5bb.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/de718c9a06232e39ac8160002b81eb0fbc9e22d853e4208057cba25505dfd5bb.jpg",
+    "sha256": "de718c9a06232e39ac8160002b81eb0fbc9e22d853e4208057cba25505dfd5bb",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\af031fa77a9172e3ab853fdf83a66bc1d9fd479cb9e5530b928ce1514975a8a1.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/af031fa77a9172e3ab853fdf83a66bc1d9fd479cb9e5530b928ce1514975a8a1.jpg",
+    "sha256": "af031fa77a9172e3ab853fdf83a66bc1d9fd479cb9e5530b928ce1514975a8a1",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f55c2a5da1ec6af4cc63fca123e9f9e8ca431282925aac88970b837040a7eada.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f55c2a5da1ec6af4cc63fca123e9f9e8ca431282925aac88970b837040a7eada.jpg",
+    "sha256": "f55c2a5da1ec6af4cc63fca123e9f9e8ca431282925aac88970b837040a7eada",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0ae46e8051cfaf221368ab71c7fee8397d6b5ebfa315219776f45017fd02555f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0ae46e8051cfaf221368ab71c7fee8397d6b5ebfa315219776f45017fd02555f.jpg",
+    "sha256": "0ae46e8051cfaf221368ab71c7fee8397d6b5ebfa315219776f45017fd02555f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e93a207eb50c17ff82d4a2e4ab520466e2ac2a9ab8a68825d5c45fae4f466545.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e93a207eb50c17ff82d4a2e4ab520466e2ac2a9ab8a68825d5c45fae4f466545.jpg",
+    "sha256": "e93a207eb50c17ff82d4a2e4ab520466e2ac2a9ab8a68825d5c45fae4f466545",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ccff12964b8fe024532111ee5fa9b7019d41ffdc5a96e9684592e2fb49d122c2.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ccff12964b8fe024532111ee5fa9b7019d41ffdc5a96e9684592e2fb49d122c2.jpg",
+    "sha256": "ccff12964b8fe024532111ee5fa9b7019d41ffdc5a96e9684592e2fb49d122c2",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e0e93fc585ee2b568b6445cf340e9771b4b9a25fc6e284e88ff4730e5106cb19.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e0e93fc585ee2b568b6445cf340e9771b4b9a25fc6e284e88ff4730e5106cb19.jpg",
+    "sha256": "e0e93fc585ee2b568b6445cf340e9771b4b9a25fc6e284e88ff4730e5106cb19",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\76f9bd5089277d2ff8c9e43afe306b2771f1856bdf52bf05c80f9149e2c77cd8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/76f9bd5089277d2ff8c9e43afe306b2771f1856bdf52bf05c80f9149e2c77cd8.jpg",
+    "sha256": "76f9bd5089277d2ff8c9e43afe306b2771f1856bdf52bf05c80f9149e2c77cd8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e20d805acde929e8242bb6d4c82da447fecf12d42b72425089f64a07e0179869.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e20d805acde929e8242bb6d4c82da447fecf12d42b72425089f64a07e0179869.jpg",
+    "sha256": "e20d805acde929e8242bb6d4c82da447fecf12d42b72425089f64a07e0179869",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\8c357b309d20376e3a2eacb33d066912966c76388710949b411d2a139a1b7245.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/8c357b309d20376e3a2eacb33d066912966c76388710949b411d2a139a1b7245.jpg",
+    "sha256": "8c357b309d20376e3a2eacb33d066912966c76388710949b411d2a139a1b7245",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b78dcaaacbf80f7c8941570db308016675fb9455a794bc552f6cb33ff8186c5d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b78dcaaacbf80f7c8941570db308016675fb9455a794bc552f6cb33ff8186c5d.jpg",
+    "sha256": "b78dcaaacbf80f7c8941570db308016675fb9455a794bc552f6cb33ff8186c5d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\91ce89c6eb912f95c6412ff62539c100d90b387129a3b75fb6cd9f7773ee1779.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/91ce89c6eb912f95c6412ff62539c100d90b387129a3b75fb6cd9f7773ee1779.jpg",
+    "sha256": "91ce89c6eb912f95c6412ff62539c100d90b387129a3b75fb6cd9f7773ee1779",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\176f64c9a97d39462f0956e87cc70e0f89831c5d05de056ad3b8ed996863be3c.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/176f64c9a97d39462f0956e87cc70e0f89831c5d05de056ad3b8ed996863be3c.jpg",
+    "sha256": "176f64c9a97d39462f0956e87cc70e0f89831c5d05de056ad3b8ed996863be3c",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b09f3c64c869f63206f445328e7085fec9a4d297b8a1eb9227b4e76d15c40fa7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b09f3c64c869f63206f445328e7085fec9a4d297b8a1eb9227b4e76d15c40fa7.jpg",
+    "sha256": "b09f3c64c869f63206f445328e7085fec9a4d297b8a1eb9227b4e76d15c40fa7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5da0ad7449270dac4fbbcd0199236c6865675f028a617c5affc536dfae3a7f2f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5da0ad7449270dac4fbbcd0199236c6865675f028a617c5affc536dfae3a7f2f.jpg",
+    "sha256": "5da0ad7449270dac4fbbcd0199236c6865675f028a617c5affc536dfae3a7f2f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2984139ebc7ac7a83b3cadb6b3eb5a35095055fda273f8424e66f96b1a443ed8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2984139ebc7ac7a83b3cadb6b3eb5a35095055fda273f8424e66f96b1a443ed8.jpg",
+    "sha256": "2984139ebc7ac7a83b3cadb6b3eb5a35095055fda273f8424e66f96b1a443ed8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\acb77a922792f8b0974417545f2d60ab1143635942ef0097f3b56676991fffea.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/acb77a922792f8b0974417545f2d60ab1143635942ef0097f3b56676991fffea.jpg",
+    "sha256": "acb77a922792f8b0974417545f2d60ab1143635942ef0097f3b56676991fffea",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\78d5a8e4e7cbd21875b20d923353f4ec550f066cca66db02558892af94123fcf.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/78d5a8e4e7cbd21875b20d923353f4ec550f066cca66db02558892af94123fcf.jpg",
+    "sha256": "78d5a8e4e7cbd21875b20d923353f4ec550f066cca66db02558892af94123fcf",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e5658299fd0bb5c05d025735396395eb1e2f248ac98cd82717a90a5f21dbf1c4.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e5658299fd0bb5c05d025735396395eb1e2f248ac98cd82717a90a5f21dbf1c4.jpg",
+    "sha256": "e5658299fd0bb5c05d025735396395eb1e2f248ac98cd82717a90a5f21dbf1c4",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1a723e14be13b3b1df0ddbb106a71a90a78d5d32566bf4cbdb2188ca7d6f0b89.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1a723e14be13b3b1df0ddbb106a71a90a78d5d32566bf4cbdb2188ca7d6f0b89.jpg",
+    "sha256": "1a723e14be13b3b1df0ddbb106a71a90a78d5d32566bf4cbdb2188ca7d6f0b89",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7e4f91654fc9a33df9168759a61395d2d8a8f388e0bb215d45ced2fc35d4405a.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7e4f91654fc9a33df9168759a61395d2d8a8f388e0bb215d45ced2fc35d4405a.jpg",
+    "sha256": "7e4f91654fc9a33df9168759a61395d2d8a8f388e0bb215d45ced2fc35d4405a",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0f6095d1dbf2394a60db4c8070fa682a55e8ef80897c535583f684e508fc08a3.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0f6095d1dbf2394a60db4c8070fa682a55e8ef80897c535583f684e508fc08a3.jpg",
+    "sha256": "0f6095d1dbf2394a60db4c8070fa682a55e8ef80897c535583f684e508fc08a3",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\bad56fa1b58770ce982287f85503bcf37ef703be68b35aefc2ef3fcc2f8ad981.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/bad56fa1b58770ce982287f85503bcf37ef703be68b35aefc2ef3fcc2f8ad981.jpg",
+    "sha256": "bad56fa1b58770ce982287f85503bcf37ef703be68b35aefc2ef3fcc2f8ad981",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\89f8758993e5f3e9916f76aef4e520645c476e7983f3aefb6a18c2d7ba6e1b47.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/89f8758993e5f3e9916f76aef4e520645c476e7983f3aefb6a18c2d7ba6e1b47.jpg",
+    "sha256": "89f8758993e5f3e9916f76aef4e520645c476e7983f3aefb6a18c2d7ba6e1b47",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b25923f5ea8c58209dddcfb94f3819f31ab0ef3348fa890dfa8400ba31661ca1.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b25923f5ea8c58209dddcfb94f3819f31ab0ef3348fa890dfa8400ba31661ca1.jpg",
+    "sha256": "b25923f5ea8c58209dddcfb94f3819f31ab0ef3348fa890dfa8400ba31661ca1",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4ff0eecbd0b4bb9e401c004a699e766dea58cf3e56b8d90ed401ea6aea99d6c0.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4ff0eecbd0b4bb9e401c004a699e766dea58cf3e56b8d90ed401ea6aea99d6c0.jpg",
+    "sha256": "4ff0eecbd0b4bb9e401c004a699e766dea58cf3e56b8d90ed401ea6aea99d6c0",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\dbf9347960c2ec79cff9a94fd6a608a71b234b79c9a76a52da9a08e66b192781.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/dbf9347960c2ec79cff9a94fd6a608a71b234b79c9a76a52da9a08e66b192781.jpg",
+    "sha256": "dbf9347960c2ec79cff9a94fd6a608a71b234b79c9a76a52da9a08e66b192781",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4ce83e406ff5ff040953c7df550c6c4ba02eedd12e56ba919d9279b9f410e7f4.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4ce83e406ff5ff040953c7df550c6c4ba02eedd12e56ba919d9279b9f410e7f4.jpg",
+    "sha256": "4ce83e406ff5ff040953c7df550c6c4ba02eedd12e56ba919d9279b9f410e7f4",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c6383298594b751d72f79bda75e0e08c97b24057327f9f7b660d8d83ba67526b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c6383298594b751d72f79bda75e0e08c97b24057327f9f7b660d8d83ba67526b.jpg",
+    "sha256": "c6383298594b751d72f79bda75e0e08c97b24057327f9f7b660d8d83ba67526b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c15b74769708161b7c86b82b501e05b87c19c4807c410e07050de26c483ef317.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c15b74769708161b7c86b82b501e05b87c19c4807c410e07050de26c483ef317.jpg",
+    "sha256": "c15b74769708161b7c86b82b501e05b87c19c4807c410e07050de26c483ef317",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2c66563af76d68a84d8ff20fe09178abe2cec4f26437e0c78fa2e87384225b0f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2c66563af76d68a84d8ff20fe09178abe2cec4f26437e0c78fa2e87384225b0f.jpg",
+    "sha256": "2c66563af76d68a84d8ff20fe09178abe2cec4f26437e0c78fa2e87384225b0f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f95aa04f27acf10fd2831bfdd559258fec3a3c673436cb595ce3b4a5d0cef96a.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f95aa04f27acf10fd2831bfdd559258fec3a3c673436cb595ce3b4a5d0cef96a.jpg",
+    "sha256": "f95aa04f27acf10fd2831bfdd559258fec3a3c673436cb595ce3b4a5d0cef96a",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f2446e1ffd24a797ac1093e1d773ea7c46facef385ec4fa43582d7e986d803dc.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f2446e1ffd24a797ac1093e1d773ea7c46facef385ec4fa43582d7e986d803dc.jpg",
+    "sha256": "f2446e1ffd24a797ac1093e1d773ea7c46facef385ec4fa43582d7e986d803dc",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9a873521802ebaed0f70f2aef62db17b9a7e579adbf8816a48ea7f9203c9bf36.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9a873521802ebaed0f70f2aef62db17b9a7e579adbf8816a48ea7f9203c9bf36.jpg",
+    "sha256": "9a873521802ebaed0f70f2aef62db17b9a7e579adbf8816a48ea7f9203c9bf36",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\64dc020f35ee15d8e05cea5f3836ec0af2afcd5a7fff4c7a3dc9cbb0cea0592f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/64dc020f35ee15d8e05cea5f3836ec0af2afcd5a7fff4c7a3dc9cbb0cea0592f.jpg",
+    "sha256": "64dc020f35ee15d8e05cea5f3836ec0af2afcd5a7fff4c7a3dc9cbb0cea0592f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a22e79edfe0ce0bd7336419f824d63bc879000b3007696c867cd832733aec971.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a22e79edfe0ce0bd7336419f824d63bc879000b3007696c867cd832733aec971.jpg",
+    "sha256": "a22e79edfe0ce0bd7336419f824d63bc879000b3007696c867cd832733aec971",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c51820d7a8a53841381b48436fb9b7a339742ccca4d6e710919b27545b60a179.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c51820d7a8a53841381b48436fb9b7a339742ccca4d6e710919b27545b60a179.jpg",
+    "sha256": "c51820d7a8a53841381b48436fb9b7a339742ccca4d6e710919b27545b60a179",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6d26a3fdb48fcda1c32a94b8763d21bce52e4c7d50680042e5ce3f26dac69cca.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6d26a3fdb48fcda1c32a94b8763d21bce52e4c7d50680042e5ce3f26dac69cca.jpg",
+    "sha256": "6d26a3fdb48fcda1c32a94b8763d21bce52e4c7d50680042e5ce3f26dac69cca",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\69cfb93aa2e2c2753b8b6e82ba3ae5801956f949766ae63541f6f9802a3ab7b6.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/69cfb93aa2e2c2753b8b6e82ba3ae5801956f949766ae63541f6f9802a3ab7b6.jpg",
+    "sha256": "69cfb93aa2e2c2753b8b6e82ba3ae5801956f949766ae63541f6f9802a3ab7b6",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5f83328ea67f4cb12fa7832de7d060b7159d4f3af3cf55b2209e79482cc42dd7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5f83328ea67f4cb12fa7832de7d060b7159d4f3af3cf55b2209e79482cc42dd7.jpg",
+    "sha256": "5f83328ea67f4cb12fa7832de7d060b7159d4f3af3cf55b2209e79482cc42dd7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\829eca628d7745e9292e3a91a9c2aad78c95fe766f6ece26e36d1af025a5261f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/829eca628d7745e9292e3a91a9c2aad78c95fe766f6ece26e36d1af025a5261f.jpg",
+    "sha256": "829eca628d7745e9292e3a91a9c2aad78c95fe766f6ece26e36d1af025a5261f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a6a323aa8453807fdf835c5c76938f4a0d9ecc1ddb1836a36c933f70d6761d6b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a6a323aa8453807fdf835c5c76938f4a0d9ecc1ddb1836a36c933f70d6761d6b.jpg",
+    "sha256": "a6a323aa8453807fdf835c5c76938f4a0d9ecc1ddb1836a36c933f70d6761d6b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\574cdec74f9f6bf949ac52e02ea62c0292c73ead52c1a2aaa6564413b9168b98.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/574cdec74f9f6bf949ac52e02ea62c0292c73ead52c1a2aaa6564413b9168b98.jpg",
+    "sha256": "574cdec74f9f6bf949ac52e02ea62c0292c73ead52c1a2aaa6564413b9168b98",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\281d7b8de5815e09e9298b88406c04d3d251fd150a1df92d3fcf300167d2e712.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/281d7b8de5815e09e9298b88406c04d3d251fd150a1df92d3fcf300167d2e712.jpg",
+    "sha256": "281d7b8de5815e09e9298b88406c04d3d251fd150a1df92d3fcf300167d2e712",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\dbee7d87adab92aa935ec2c6773a0348f07b45a4105210ccabd95126b51f0970.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/dbee7d87adab92aa935ec2c6773a0348f07b45a4105210ccabd95126b51f0970.jpg",
+    "sha256": "dbee7d87adab92aa935ec2c6773a0348f07b45a4105210ccabd95126b51f0970",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e449a93590da006125ff0e86cca025644629ed41ef844ef0703b204701b7e053.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e449a93590da006125ff0e86cca025644629ed41ef844ef0703b204701b7e053.jpg",
+    "sha256": "e449a93590da006125ff0e86cca025644629ed41ef844ef0703b204701b7e053",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ae887d3c274c01c1d005b74d021c23749b0a4f48f02cfc01b15a31e6f0947b5c.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ae887d3c274c01c1d005b74d021c23749b0a4f48f02cfc01b15a31e6f0947b5c.jpg",
+    "sha256": "ae887d3c274c01c1d005b74d021c23749b0a4f48f02cfc01b15a31e6f0947b5c",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f1f027571e4a754a19e0a97470980feda906ed2da7897e1e4673d00edb165005.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f1f027571e4a754a19e0a97470980feda906ed2da7897e1e4673d00edb165005.jpg",
+    "sha256": "f1f027571e4a754a19e0a97470980feda906ed2da7897e1e4673d00edb165005",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c94d0808490fcf28d84a9c2a00a4e36bea609179ed312418609b68ea39f0d4ee.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c94d0808490fcf28d84a9c2a00a4e36bea609179ed312418609b68ea39f0d4ee.jpg",
+    "sha256": "c94d0808490fcf28d84a9c2a00a4e36bea609179ed312418609b68ea39f0d4ee",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d7bd7aa50c4d2d3bc58676c49a6150d44f827f87a1024ddb924a73e46f3d82aa.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d7bd7aa50c4d2d3bc58676c49a6150d44f827f87a1024ddb924a73e46f3d82aa.jpg",
+    "sha256": "d7bd7aa50c4d2d3bc58676c49a6150d44f827f87a1024ddb924a73e46f3d82aa",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\24824e6d4cc20d7c434fcd43692151ce5ac6f9d7bf5fe07b4a6ea47f224fd70e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/24824e6d4cc20d7c434fcd43692151ce5ac6f9d7bf5fe07b4a6ea47f224fd70e.jpg",
+    "sha256": "24824e6d4cc20d7c434fcd43692151ce5ac6f9d7bf5fe07b4a6ea47f224fd70e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f82c9ed5b42fa017c84a12f75d57f547b26342292098c2c84b635c4d899a38f5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f82c9ed5b42fa017c84a12f75d57f547b26342292098c2c84b635c4d899a38f5.jpg",
+    "sha256": "f82c9ed5b42fa017c84a12f75d57f547b26342292098c2c84b635c4d899a38f5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\81c911d8fa41f56131d6e7aacf4dc65a325c7ff56453fb3a99c330696c3eb91b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/81c911d8fa41f56131d6e7aacf4dc65a325c7ff56453fb3a99c330696c3eb91b.jpg",
+    "sha256": "81c911d8fa41f56131d6e7aacf4dc65a325c7ff56453fb3a99c330696c3eb91b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\87b4e1364073d657c46428e0213df7e5a029308d0c9e22ebf69f7ebb9e645e53.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/87b4e1364073d657c46428e0213df7e5a029308d0c9e22ebf69f7ebb9e645e53.jpg",
+    "sha256": "87b4e1364073d657c46428e0213df7e5a029308d0c9e22ebf69f7ebb9e645e53",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\fac369175329349bb9216dcaeef284a10d73b168505cbeb3de990adf943ca397.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/fac369175329349bb9216dcaeef284a10d73b168505cbeb3de990adf943ca397.jpg",
+    "sha256": "fac369175329349bb9216dcaeef284a10d73b168505cbeb3de990adf943ca397",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b64161dc581bd2b6f01bc487ed5951cf3b513b9e0f98463b7381ea5826003da2.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b64161dc581bd2b6f01bc487ed5951cf3b513b9e0f98463b7381ea5826003da2.jpg",
+    "sha256": "b64161dc581bd2b6f01bc487ed5951cf3b513b9e0f98463b7381ea5826003da2",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\edfc94629e434638dd76cc0a213a4029cb10329556a88670dab3e817b0ba2123.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/edfc94629e434638dd76cc0a213a4029cb10329556a88670dab3e817b0ba2123.jpg",
+    "sha256": "edfc94629e434638dd76cc0a213a4029cb10329556a88670dab3e817b0ba2123",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\defcc7d554993e21ddf383cd27b5c0ba8449df70aba82d06e90ee52d3a793968.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/defcc7d554993e21ddf383cd27b5c0ba8449df70aba82d06e90ee52d3a793968.jpg",
+    "sha256": "defcc7d554993e21ddf383cd27b5c0ba8449df70aba82d06e90ee52d3a793968",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\364ea631a783e439f1b4c2028345b3380c85cf5a86378562540e5c624b2b6e16.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/364ea631a783e439f1b4c2028345b3380c85cf5a86378562540e5c624b2b6e16.jpg",
+    "sha256": "364ea631a783e439f1b4c2028345b3380c85cf5a86378562540e5c624b2b6e16",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\507eebad4db8a528f78ab13f6e6043eddf3816d9c91dd28482280daf9ba54fb8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/507eebad4db8a528f78ab13f6e6043eddf3816d9c91dd28482280daf9ba54fb8.jpg",
+    "sha256": "507eebad4db8a528f78ab13f6e6043eddf3816d9c91dd28482280daf9ba54fb8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\05ef5a86382e3e06ab5d5e8e940e90df568231b72adc8514c4584c0f9dee5115.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/05ef5a86382e3e06ab5d5e8e940e90df568231b72adc8514c4584c0f9dee5115.jpg",
+    "sha256": "05ef5a86382e3e06ab5d5e8e940e90df568231b72adc8514c4584c0f9dee5115",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e843b05dbcc9d6443d5636012210b5fafca786715ac9234c4f5f6032d8747e31.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e843b05dbcc9d6443d5636012210b5fafca786715ac9234c4f5f6032d8747e31.jpg",
+    "sha256": "e843b05dbcc9d6443d5636012210b5fafca786715ac9234c4f5f6032d8747e31",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d7641362865042244e52c94023ba3a3da561ce161e297fe5577c3a94ac725fb7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d7641362865042244e52c94023ba3a3da561ce161e297fe5577c3a94ac725fb7.jpg",
+    "sha256": "d7641362865042244e52c94023ba3a3da561ce161e297fe5577c3a94ac725fb7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\23758130ca3ea64040997345b9cf2eedc999cb78ce088c00e2a27ad442712fdb.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/23758130ca3ea64040997345b9cf2eedc999cb78ce088c00e2a27ad442712fdb.jpg",
+    "sha256": "23758130ca3ea64040997345b9cf2eedc999cb78ce088c00e2a27ad442712fdb",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\07870cbe294d17e33d3eeeee990da729d1427934731e4edea5da5e7a45a9db28.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/07870cbe294d17e33d3eeeee990da729d1427934731e4edea5da5e7a45a9db28.jpg",
+    "sha256": "07870cbe294d17e33d3eeeee990da729d1427934731e4edea5da5e7a45a9db28",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\824afad8cce397c80fc59c584619925f5a8b1602312d564cd6d34d3b66fa38b3.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/824afad8cce397c80fc59c584619925f5a8b1602312d564cd6d34d3b66fa38b3.jpg",
+    "sha256": "824afad8cce397c80fc59c584619925f5a8b1602312d564cd6d34d3b66fa38b3",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3456c87ddb7c021d319e62820691b1e193bcfb0fdd6b5e3dfa42b17a51f98a98.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3456c87ddb7c021d319e62820691b1e193bcfb0fdd6b5e3dfa42b17a51f98a98.jpg",
+    "sha256": "3456c87ddb7c021d319e62820691b1e193bcfb0fdd6b5e3dfa42b17a51f98a98",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b70339f56f231e8ae8d1a8cf902be49f6233b1a259efbf2b1af04ce3e9f16d99.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b70339f56f231e8ae8d1a8cf902be49f6233b1a259efbf2b1af04ce3e9f16d99.jpg",
+    "sha256": "b70339f56f231e8ae8d1a8cf902be49f6233b1a259efbf2b1af04ce3e9f16d99",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\052f4fd79f2585ed7576743b8a8fd64a090ee48c6c5b8a6f650171f2854154c9.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/052f4fd79f2585ed7576743b8a8fd64a090ee48c6c5b8a6f650171f2854154c9.jpg",
+    "sha256": "052f4fd79f2585ed7576743b8a8fd64a090ee48c6c5b8a6f650171f2854154c9",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\35055ca8eea9f2075e6f781a3329a38fdd2e077dfd3b2d0475ccab3ba6e4004a.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/35055ca8eea9f2075e6f781a3329a38fdd2e077dfd3b2d0475ccab3ba6e4004a.jpg",
+    "sha256": "35055ca8eea9f2075e6f781a3329a38fdd2e077dfd3b2d0475ccab3ba6e4004a",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3d8d941248661a82c0c39b9a514ff7028998f620b36d35d30c7ff3f53ff164db.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3d8d941248661a82c0c39b9a514ff7028998f620b36d35d30c7ff3f53ff164db.jpg",
+    "sha256": "3d8d941248661a82c0c39b9a514ff7028998f620b36d35d30c7ff3f53ff164db",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2d70ab0d0cc9c0d05e275208bd37366efd3b967e90b9df8eb83f3e29bc00c229.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2d70ab0d0cc9c0d05e275208bd37366efd3b967e90b9df8eb83f3e29bc00c229.jpg",
+    "sha256": "2d70ab0d0cc9c0d05e275208bd37366efd3b967e90b9df8eb83f3e29bc00c229",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\651ed5a677c81d9c2d197333a2815dbde0e2daf65d108bf10a3d9b0696986fd7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/651ed5a677c81d9c2d197333a2815dbde0e2daf65d108bf10a3d9b0696986fd7.jpg",
+    "sha256": "651ed5a677c81d9c2d197333a2815dbde0e2daf65d108bf10a3d9b0696986fd7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\18dd7568f6cccc79fbb27ba12c213aa8c6e48154ed0c66c35a9fc4c21f2b4b71.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/18dd7568f6cccc79fbb27ba12c213aa8c6e48154ed0c66c35a9fc4c21f2b4b71.jpg",
+    "sha256": "18dd7568f6cccc79fbb27ba12c213aa8c6e48154ed0c66c35a9fc4c21f2b4b71",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1e71fe5b40b7a07e17550bef681818ec0e040d15769fae2eace2db3578ed384d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1e71fe5b40b7a07e17550bef681818ec0e040d15769fae2eace2db3578ed384d.jpg",
+    "sha256": "1e71fe5b40b7a07e17550bef681818ec0e040d15769fae2eace2db3578ed384d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1884697cd21e9f30fad0b31c80358b0499c4aed8c04f01ad61e8398c6540c41a.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1884697cd21e9f30fad0b31c80358b0499c4aed8c04f01ad61e8398c6540c41a.jpg",
+    "sha256": "1884697cd21e9f30fad0b31c80358b0499c4aed8c04f01ad61e8398c6540c41a",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\bf67b8eda9410ec6b3c7a44ec3810694650a3b754a95f34c3bd449a03e49596f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/bf67b8eda9410ec6b3c7a44ec3810694650a3b754a95f34c3bd449a03e49596f.jpg",
+    "sha256": "bf67b8eda9410ec6b3c7a44ec3810694650a3b754a95f34c3bd449a03e49596f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a7c3eca719f3584900dffb2af4db5ea0e424a68e88a9d6440a6037c1a8546192.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a7c3eca719f3584900dffb2af4db5ea0e424a68e88a9d6440a6037c1a8546192.jpg",
+    "sha256": "a7c3eca719f3584900dffb2af4db5ea0e424a68e88a9d6440a6037c1a8546192",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a04143e743ca1c556a0b9e63de1a57f8ad44d771bd8820ceb27d9937522e7c06.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a04143e743ca1c556a0b9e63de1a57f8ad44d771bd8820ceb27d9937522e7c06.jpg",
+    "sha256": "a04143e743ca1c556a0b9e63de1a57f8ad44d771bd8820ceb27d9937522e7c06",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\08d28e0baf34007c66eb88f8ad1df91051260e713fe128fd5f2072da63bc5795.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/08d28e0baf34007c66eb88f8ad1df91051260e713fe128fd5f2072da63bc5795.jpg",
+    "sha256": "08d28e0baf34007c66eb88f8ad1df91051260e713fe128fd5f2072da63bc5795",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\51d292e556f9ad4186781c30dbc621f26e6064ae0027a42ac9d81cafa6813cd6.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/51d292e556f9ad4186781c30dbc621f26e6064ae0027a42ac9d81cafa6813cd6.jpg",
+    "sha256": "51d292e556f9ad4186781c30dbc621f26e6064ae0027a42ac9d81cafa6813cd6",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5ee943d238d7ab626e7d459325f97aab2edcb587d877c1380821a89062b14d20.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5ee943d238d7ab626e7d459325f97aab2edcb587d877c1380821a89062b14d20.jpg",
+    "sha256": "5ee943d238d7ab626e7d459325f97aab2edcb587d877c1380821a89062b14d20",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\071635afd83eb34f8320620705b007f9135fb9c3116690bd1a756f6fc57a929e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/071635afd83eb34f8320620705b007f9135fb9c3116690bd1a756f6fc57a929e.jpg",
+    "sha256": "071635afd83eb34f8320620705b007f9135fb9c3116690bd1a756f6fc57a929e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\77cb0d313fd3affab306d4809a7324607edf0216d518ee728e36f64308b3cddc.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/77cb0d313fd3affab306d4809a7324607edf0216d518ee728e36f64308b3cddc.jpg",
+    "sha256": "77cb0d313fd3affab306d4809a7324607edf0216d518ee728e36f64308b3cddc",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\40b4c281bbb238129ac6078b7d2343f054a924001cd2589e84c13437e93a9854.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/40b4c281bbb238129ac6078b7d2343f054a924001cd2589e84c13437e93a9854.jpg",
+    "sha256": "40b4c281bbb238129ac6078b7d2343f054a924001cd2589e84c13437e93a9854",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\eb9d801014eb543e3827b6784f4e823b5368a2bf777fc4649c75ec33e17cc775.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/eb9d801014eb543e3827b6784f4e823b5368a2bf777fc4649c75ec33e17cc775.jpg",
+    "sha256": "eb9d801014eb543e3827b6784f4e823b5368a2bf777fc4649c75ec33e17cc775",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d0ce6444e367e033da0f7ee67b69a73fb2bed200cd15a4ebd7e5256b47a5fa58.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d0ce6444e367e033da0f7ee67b69a73fb2bed200cd15a4ebd7e5256b47a5fa58.jpg",
+    "sha256": "d0ce6444e367e033da0f7ee67b69a73fb2bed200cd15a4ebd7e5256b47a5fa58",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f0e733413ada314e67a3c023b5f18f287ca626d76ff6689f92a52a84608500a5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f0e733413ada314e67a3c023b5f18f287ca626d76ff6689f92a52a84608500a5.jpg",
+    "sha256": "f0e733413ada314e67a3c023b5f18f287ca626d76ff6689f92a52a84608500a5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e5415472d668be7c85e3ab50c4740e66360fd0765c06a251a76565a2a53a688e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e5415472d668be7c85e3ab50c4740e66360fd0765c06a251a76565a2a53a688e.jpg",
+    "sha256": "e5415472d668be7c85e3ab50c4740e66360fd0765c06a251a76565a2a53a688e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4c842044893fa25f4b3a321930a645fe9460ed631cb16bf801f5a261a069fd93.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4c842044893fa25f4b3a321930a645fe9460ed631cb16bf801f5a261a069fd93.jpg",
+    "sha256": "4c842044893fa25f4b3a321930a645fe9460ed631cb16bf801f5a261a069fd93",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f21843e7fe04d8a0a7a210d9e9a90f4fb83caf435e393ab693262190ddfb1567.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f21843e7fe04d8a0a7a210d9e9a90f4fb83caf435e393ab693262190ddfb1567.jpg",
+    "sha256": "f21843e7fe04d8a0a7a210d9e9a90f4fb83caf435e393ab693262190ddfb1567",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c21168db64b33e71877d263df6dd2be08bb0ecbd7d46f57319710caf0eb2825a.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c21168db64b33e71877d263df6dd2be08bb0ecbd7d46f57319710caf0eb2825a.jpg",
+    "sha256": "c21168db64b33e71877d263df6dd2be08bb0ecbd7d46f57319710caf0eb2825a",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7f7549b181d9111661305f406440ed1be9266e26c88e59f3c871fb2dff7878ae.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7f7549b181d9111661305f406440ed1be9266e26c88e59f3c871fb2dff7878ae.jpg",
+    "sha256": "7f7549b181d9111661305f406440ed1be9266e26c88e59f3c871fb2dff7878ae",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7d5cda1996fedfd3951db13b9e3c2bbaf9b36c4a34e0fe3957611f21a23f3a5d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7d5cda1996fedfd3951db13b9e3c2bbaf9b36c4a34e0fe3957611f21a23f3a5d.jpg",
+    "sha256": "7d5cda1996fedfd3951db13b9e3c2bbaf9b36c4a34e0fe3957611f21a23f3a5d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\684ecd3d246d4fcce70e96aa6b59210bd66549e04a38f8f3308f85beecb5cdfc.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/684ecd3d246d4fcce70e96aa6b59210bd66549e04a38f8f3308f85beecb5cdfc.jpg",
+    "sha256": "684ecd3d246d4fcce70e96aa6b59210bd66549e04a38f8f3308f85beecb5cdfc",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9d32e5ef4a9e4d1f76f45fd3d62f5db82d4d2ea32f5300151be7dd9dc75fabd9.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9d32e5ef4a9e4d1f76f45fd3d62f5db82d4d2ea32f5300151be7dd9dc75fabd9.jpg",
+    "sha256": "9d32e5ef4a9e4d1f76f45fd3d62f5db82d4d2ea32f5300151be7dd9dc75fabd9",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\15c19b12e2f6fc745a71fc1cd572a3bbad4c80a94b9add21de6cb74a7dcb5fe1.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/15c19b12e2f6fc745a71fc1cd572a3bbad4c80a94b9add21de6cb74a7dcb5fe1.jpg",
+    "sha256": "15c19b12e2f6fc745a71fc1cd572a3bbad4c80a94b9add21de6cb74a7dcb5fe1",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\bf38ce3ac3b3140588fac440781cf9cfe3701773e99415276ae497580e15a17b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/bf38ce3ac3b3140588fac440781cf9cfe3701773e99415276ae497580e15a17b.jpg",
+    "sha256": "bf38ce3ac3b3140588fac440781cf9cfe3701773e99415276ae497580e15a17b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\97a0dcb5db147c3e2dddb9cadabc9fb3bc3b5e36a7a9ed9b580b817b0d73af1e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/97a0dcb5db147c3e2dddb9cadabc9fb3bc3b5e36a7a9ed9b580b817b0d73af1e.jpg",
+    "sha256": "97a0dcb5db147c3e2dddb9cadabc9fb3bc3b5e36a7a9ed9b580b817b0d73af1e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\dadd16c7ce886e4b7e934dc3ed1e151e23e5f8fd18c2285883088cf453c5ca93.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/dadd16c7ce886e4b7e934dc3ed1e151e23e5f8fd18c2285883088cf453c5ca93.jpg",
+    "sha256": "dadd16c7ce886e4b7e934dc3ed1e151e23e5f8fd18c2285883088cf453c5ca93",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e3f594b6367d5127713ba57eb44d5f9f56ff9b30b045bc8adb83dfda4ce08ad6.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e3f594b6367d5127713ba57eb44d5f9f56ff9b30b045bc8adb83dfda4ce08ad6.jpg",
+    "sha256": "e3f594b6367d5127713ba57eb44d5f9f56ff9b30b045bc8adb83dfda4ce08ad6",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\42511b62141f657497f9a12268052b2b24db52c8dc3a719044c43412111e3c86.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/42511b62141f657497f9a12268052b2b24db52c8dc3a719044c43412111e3c86.jpg",
+    "sha256": "42511b62141f657497f9a12268052b2b24db52c8dc3a719044c43412111e3c86",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4556868525e7c70d2a41411c88f3da242dcf19d8fa883c9497d4f4f3afc9ce5d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4556868525e7c70d2a41411c88f3da242dcf19d8fa883c9497d4f4f3afc9ce5d.jpg",
+    "sha256": "4556868525e7c70d2a41411c88f3da242dcf19d8fa883c9497d4f4f3afc9ce5d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\43b729241d62ff5cf84f83048b97a28d485254d6c1c0cf8741a3ef00dc4c46a2.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/43b729241d62ff5cf84f83048b97a28d485254d6c1c0cf8741a3ef00dc4c46a2.jpg",
+    "sha256": "43b729241d62ff5cf84f83048b97a28d485254d6c1c0cf8741a3ef00dc4c46a2",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1f7948fabf7f34f082c47df9e892a166f58dfebaca6570efa31f81ffbb7bf153.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1f7948fabf7f34f082c47df9e892a166f58dfebaca6570efa31f81ffbb7bf153.jpg",
+    "sha256": "1f7948fabf7f34f082c47df9e892a166f58dfebaca6570efa31f81ffbb7bf153",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\36a5321130115d24269f5759f8669088d431d7bf2d8b5cd16cdbf9cc30a60970.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/36a5321130115d24269f5759f8669088d431d7bf2d8b5cd16cdbf9cc30a60970.jpg",
+    "sha256": "36a5321130115d24269f5759f8669088d431d7bf2d8b5cd16cdbf9cc30a60970",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\84e924fc6321b17222bb88d1c818ce955696abddfe4ccecc7d7a64d004924579.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/84e924fc6321b17222bb88d1c818ce955696abddfe4ccecc7d7a64d004924579.jpg",
+    "sha256": "84e924fc6321b17222bb88d1c818ce955696abddfe4ccecc7d7a64d004924579",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5db2d119f9d2f0fca36de36250efe1135d983ed4b99245aa0da70b91d800d523.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5db2d119f9d2f0fca36de36250efe1135d983ed4b99245aa0da70b91d800d523.jpg",
+    "sha256": "5db2d119f9d2f0fca36de36250efe1135d983ed4b99245aa0da70b91d800d523",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b5444f2b2d0ded6d7304f9046907fce4435aadf565324723f818156a41f963a9.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b5444f2b2d0ded6d7304f9046907fce4435aadf565324723f818156a41f963a9.jpg",
+    "sha256": "b5444f2b2d0ded6d7304f9046907fce4435aadf565324723f818156a41f963a9",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\73d1fccdf5aaa5bfafa7bb36caf36f81a704159162dae44e1b8f970323525a37.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/73d1fccdf5aaa5bfafa7bb36caf36f81a704159162dae44e1b8f970323525a37.jpg",
+    "sha256": "73d1fccdf5aaa5bfafa7bb36caf36f81a704159162dae44e1b8f970323525a37",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ebac0b9c0142e52874a5c9b5711fdd4703a5ab5d6858651265d2c3823848cf5f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ebac0b9c0142e52874a5c9b5711fdd4703a5ab5d6858651265d2c3823848cf5f.jpg",
+    "sha256": "ebac0b9c0142e52874a5c9b5711fdd4703a5ab5d6858651265d2c3823848cf5f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0fcbf9393621b4d833780d927c30669336629bbfbb724bc0d9fc37be98e83135.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0fcbf9393621b4d833780d927c30669336629bbfbb724bc0d9fc37be98e83135.jpg",
+    "sha256": "0fcbf9393621b4d833780d927c30669336629bbfbb724bc0d9fc37be98e83135",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d30a6f31bac04726041b295df59c208fa9b1a8af6eadbafd162c8659de9b6a9d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d30a6f31bac04726041b295df59c208fa9b1a8af6eadbafd162c8659de9b6a9d.jpg",
+    "sha256": "d30a6f31bac04726041b295df59c208fa9b1a8af6eadbafd162c8659de9b6a9d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\aaa0c9cfd3456934dcabba4eaf1752228b7816de60f8dc13dc79a36618143910.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/aaa0c9cfd3456934dcabba4eaf1752228b7816de60f8dc13dc79a36618143910.jpg",
+    "sha256": "aaa0c9cfd3456934dcabba4eaf1752228b7816de60f8dc13dc79a36618143910",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b86674f0912a97c5f2fd8b3d82e64c79e11efdf90bc03daef79f440cb64a725e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b86674f0912a97c5f2fd8b3d82e64c79e11efdf90bc03daef79f440cb64a725e.jpg",
+    "sha256": "b86674f0912a97c5f2fd8b3d82e64c79e11efdf90bc03daef79f440cb64a725e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\70943fc58118ae154c2bcc6ac689d51c3ca68c36246b7c31eee072c7e5203b44.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/70943fc58118ae154c2bcc6ac689d51c3ca68c36246b7c31eee072c7e5203b44.jpg",
+    "sha256": "70943fc58118ae154c2bcc6ac689d51c3ca68c36246b7c31eee072c7e5203b44",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b9bbefb268e0bfb96cf2a7141b3b87b8b54c592c0039feff05814167f76da199.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b9bbefb268e0bfb96cf2a7141b3b87b8b54c592c0039feff05814167f76da199.jpg",
+    "sha256": "b9bbefb268e0bfb96cf2a7141b3b87b8b54c592c0039feff05814167f76da199",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\603ccaa62dc65e9f17120c211d522bb1af8d63f06d818d1757082ad0855372a7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/603ccaa62dc65e9f17120c211d522bb1af8d63f06d818d1757082ad0855372a7.jpg",
+    "sha256": "603ccaa62dc65e9f17120c211d522bb1af8d63f06d818d1757082ad0855372a7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ea7aea98d0381be559deb902558ac8e3a7ce35c4a6f092ef4395a87840cfd02e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ea7aea98d0381be559deb902558ac8e3a7ce35c4a6f092ef4395a87840cfd02e.jpg",
+    "sha256": "ea7aea98d0381be559deb902558ac8e3a7ce35c4a6f092ef4395a87840cfd02e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4123bc01299af60c2516180a829982f7b64762e3ff020ae2faa04bc8919bc9ea.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4123bc01299af60c2516180a829982f7b64762e3ff020ae2faa04bc8919bc9ea.jpg",
+    "sha256": "4123bc01299af60c2516180a829982f7b64762e3ff020ae2faa04bc8919bc9ea",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c7f9879a8582e6e8df2b2a6cd769fb0affaefc6bce2bbce9cd67a9f70b5c298b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c7f9879a8582e6e8df2b2a6cd769fb0affaefc6bce2bbce9cd67a9f70b5c298b.jpg",
+    "sha256": "c7f9879a8582e6e8df2b2a6cd769fb0affaefc6bce2bbce9cd67a9f70b5c298b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9e6679ce37ce57c34ad86b2ddf348269e2c9698da605315f1e0733c38bfbb0bb.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9e6679ce37ce57c34ad86b2ddf348269e2c9698da605315f1e0733c38bfbb0bb.jpg",
+    "sha256": "9e6679ce37ce57c34ad86b2ddf348269e2c9698da605315f1e0733c38bfbb0bb",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\743045692a1b293047c49eb7fc14c771ec57dbbe22a07e064254a385d7b93857.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/743045692a1b293047c49eb7fc14c771ec57dbbe22a07e064254a385d7b93857.jpg",
+    "sha256": "743045692a1b293047c49eb7fc14c771ec57dbbe22a07e064254a385d7b93857",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4271017a4f489280b26ee140a92223169acf33c37573a7da10205dc3f67c49a1.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4271017a4f489280b26ee140a92223169acf33c37573a7da10205dc3f67c49a1.jpg",
+    "sha256": "4271017a4f489280b26ee140a92223169acf33c37573a7da10205dc3f67c49a1",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\49637460d0dca1ce9f4c79b60a8c44896a22833715bcfa54019a3153c19f550e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/49637460d0dca1ce9f4c79b60a8c44896a22833715bcfa54019a3153c19f550e.jpg",
+    "sha256": "49637460d0dca1ce9f4c79b60a8c44896a22833715bcfa54019a3153c19f550e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e1915ad71a19f29b4b828c3ed552eb747c94c166cd8c522136a7251a50a43ea5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e1915ad71a19f29b4b828c3ed552eb747c94c166cd8c522136a7251a50a43ea5.jpg",
+    "sha256": "e1915ad71a19f29b4b828c3ed552eb747c94c166cd8c522136a7251a50a43ea5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6a24ab00b97b4864fa567720048624b86051c3aaea6ff51d239b0e153f6a1a54.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6a24ab00b97b4864fa567720048624b86051c3aaea6ff51d239b0e153f6a1a54.jpg",
+    "sha256": "6a24ab00b97b4864fa567720048624b86051c3aaea6ff51d239b0e153f6a1a54",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2c62fdd8bccffd927cfa70b22693b1e2264af7ba23e9ab81e9dc3bff5bff0b57.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2c62fdd8bccffd927cfa70b22693b1e2264af7ba23e9ab81e9dc3bff5bff0b57.jpg",
+    "sha256": "2c62fdd8bccffd927cfa70b22693b1e2264af7ba23e9ab81e9dc3bff5bff0b57",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e9fa0f5f0fd27a14e88e97b073427ea11ae1b71f0908d59ce8663a365c69ff0a.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e9fa0f5f0fd27a14e88e97b073427ea11ae1b71f0908d59ce8663a365c69ff0a.jpg",
+    "sha256": "e9fa0f5f0fd27a14e88e97b073427ea11ae1b71f0908d59ce8663a365c69ff0a",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3f1b02d8252055369e72c5a97100996aa8f57b76871418b9560aa2f19d6d8ab8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3f1b02d8252055369e72c5a97100996aa8f57b76871418b9560aa2f19d6d8ab8.jpg",
+    "sha256": "3f1b02d8252055369e72c5a97100996aa8f57b76871418b9560aa2f19d6d8ab8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d291e792b06e5810240ce49f8c2616f48523350904d5371dd976c7c646080d9e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d291e792b06e5810240ce49f8c2616f48523350904d5371dd976c7c646080d9e.jpg",
+    "sha256": "d291e792b06e5810240ce49f8c2616f48523350904d5371dd976c7c646080d9e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\168365674afdbf467c424f1016c8361d21949aae57dd2c09d88ab60e253eeea1.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/168365674afdbf467c424f1016c8361d21949aae57dd2c09d88ab60e253eeea1.jpg",
+    "sha256": "168365674afdbf467c424f1016c8361d21949aae57dd2c09d88ab60e253eeea1",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9ef239f18f1ce2d01a1728f9e96ea24da0aba2da70d77d89ed0a2e07d984a7ad.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9ef239f18f1ce2d01a1728f9e96ea24da0aba2da70d77d89ed0a2e07d984a7ad.jpg",
+    "sha256": "9ef239f18f1ce2d01a1728f9e96ea24da0aba2da70d77d89ed0a2e07d984a7ad",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ac6936b9eb20beea5422c39b56fd2c015a0797050633e146c866afce8981eb31.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ac6936b9eb20beea5422c39b56fd2c015a0797050633e146c866afce8981eb31.jpg",
+    "sha256": "ac6936b9eb20beea5422c39b56fd2c015a0797050633e146c866afce8981eb31",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\8b49de16f3f6796b9c43dadf565487d50f5075f3fdb647316e868e8c4017e9e8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/8b49de16f3f6796b9c43dadf565487d50f5075f3fdb647316e868e8c4017e9e8.jpg",
+    "sha256": "8b49de16f3f6796b9c43dadf565487d50f5075f3fdb647316e868e8c4017e9e8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9cc00962f9d8dda7410a0678226e31ea7f82ae6fbf34257281ce2452288042c0.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9cc00962f9d8dda7410a0678226e31ea7f82ae6fbf34257281ce2452288042c0.jpg",
+    "sha256": "9cc00962f9d8dda7410a0678226e31ea7f82ae6fbf34257281ce2452288042c0",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\97ebbf4bb9424342ae18a1543113eb068aa341015b4368782fd33232537912cf.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/97ebbf4bb9424342ae18a1543113eb068aa341015b4368782fd33232537912cf.jpg",
+    "sha256": "97ebbf4bb9424342ae18a1543113eb068aa341015b4368782fd33232537912cf",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\025c3222aa80f67bd4b3ebfb7773269b0d33a8db97c98a9bae69917bcfbafe96.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/025c3222aa80f67bd4b3ebfb7773269b0d33a8db97c98a9bae69917bcfbafe96.jpg",
+    "sha256": "025c3222aa80f67bd4b3ebfb7773269b0d33a8db97c98a9bae69917bcfbafe96",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c896c4f03c0aef2316275ef42eaceaa475a66c7c4b127fe2cb243b8396d732d3.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c896c4f03c0aef2316275ef42eaceaa475a66c7c4b127fe2cb243b8396d732d3.jpg",
+    "sha256": "c896c4f03c0aef2316275ef42eaceaa475a66c7c4b127fe2cb243b8396d732d3",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b0abc445d748cc8da876197e85ea1fc40378667db1e7a2dd93d2970c41be62ab.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b0abc445d748cc8da876197e85ea1fc40378667db1e7a2dd93d2970c41be62ab.jpg",
+    "sha256": "b0abc445d748cc8da876197e85ea1fc40378667db1e7a2dd93d2970c41be62ab",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\60937711a3e88898f3d8a334e86ebf2d10b0e1dd5aad4da43b435a88131ebc25.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/60937711a3e88898f3d8a334e86ebf2d10b0e1dd5aad4da43b435a88131ebc25.jpg",
+    "sha256": "60937711a3e88898f3d8a334e86ebf2d10b0e1dd5aad4da43b435a88131ebc25",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\898c491b35129d67c39e5e3fd2e980f2b2298c2c102a69185e91b0a0061132c8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/898c491b35129d67c39e5e3fd2e980f2b2298c2c102a69185e91b0a0061132c8.jpg",
+    "sha256": "898c491b35129d67c39e5e3fd2e980f2b2298c2c102a69185e91b0a0061132c8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5e70c791b76d35dcc5c25b295c3c30bf249286cbb2d1a7892dee18eed901154f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5e70c791b76d35dcc5c25b295c3c30bf249286cbb2d1a7892dee18eed901154f.jpg",
+    "sha256": "5e70c791b76d35dcc5c25b295c3c30bf249286cbb2d1a7892dee18eed901154f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\814a078bb0e30e0042af91d556f606587cb8cc080706e31029e0cfef979bd036.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/814a078bb0e30e0042af91d556f606587cb8cc080706e31029e0cfef979bd036.jpg",
+    "sha256": "814a078bb0e30e0042af91d556f606587cb8cc080706e31029e0cfef979bd036",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a37c83bca4cf16cdf7ba68be36efd8fb0d6101f158173b65be59e5e49125e5fe.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a37c83bca4cf16cdf7ba68be36efd8fb0d6101f158173b65be59e5e49125e5fe.jpg",
+    "sha256": "a37c83bca4cf16cdf7ba68be36efd8fb0d6101f158173b65be59e5e49125e5fe",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\644dc53665d4c447a362359b87d31110c68961d70ae1e5c8cc6231dc11e71259.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/644dc53665d4c447a362359b87d31110c68961d70ae1e5c8cc6231dc11e71259.jpg",
+    "sha256": "644dc53665d4c447a362359b87d31110c68961d70ae1e5c8cc6231dc11e71259",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7cebe941a0c9311518f46e94c2bd22ab7d24d4f1a1cbed922e6ac1e2bf978907.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7cebe941a0c9311518f46e94c2bd22ab7d24d4f1a1cbed922e6ac1e2bf978907.jpg",
+    "sha256": "7cebe941a0c9311518f46e94c2bd22ab7d24d4f1a1cbed922e6ac1e2bf978907",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\caa246e0ab3026cc4a1ffe47e199f77ce8e7a6d5c9f66de6cc9d6b51d3bcdf8e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/caa246e0ab3026cc4a1ffe47e199f77ce8e7a6d5c9f66de6cc9d6b51d3bcdf8e.jpg",
+    "sha256": "caa246e0ab3026cc4a1ffe47e199f77ce8e7a6d5c9f66de6cc9d6b51d3bcdf8e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3398de75184e9f024fa4a57b0dba0778b6b24894846696298cf1d101cf0a961c.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3398de75184e9f024fa4a57b0dba0778b6b24894846696298cf1d101cf0a961c.jpg",
+    "sha256": "3398de75184e9f024fa4a57b0dba0778b6b24894846696298cf1d101cf0a961c",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b34549f96f90d1ed8ccd9830a1c13880ad91cae5a46925ee140996b45497d11f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b34549f96f90d1ed8ccd9830a1c13880ad91cae5a46925ee140996b45497d11f.jpg",
+    "sha256": "b34549f96f90d1ed8ccd9830a1c13880ad91cae5a46925ee140996b45497d11f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ff660242d9f04bccd26bacf963fba14d6665f8a1bb3e4de97ee9166bd79ff2b9.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ff660242d9f04bccd26bacf963fba14d6665f8a1bb3e4de97ee9166bd79ff2b9.jpg",
+    "sha256": "ff660242d9f04bccd26bacf963fba14d6665f8a1bb3e4de97ee9166bd79ff2b9",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b327c5a70fd571b4d5ff1fd335904331a9a65557b7a8727566d092dedbb33e64.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b327c5a70fd571b4d5ff1fd335904331a9a65557b7a8727566d092dedbb33e64.jpg",
+    "sha256": "b327c5a70fd571b4d5ff1fd335904331a9a65557b7a8727566d092dedbb33e64",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\494dec5db81ad544e40a3ac28096ae34025cd9b304d416d81adf91f80e72520b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/494dec5db81ad544e40a3ac28096ae34025cd9b304d416d81adf91f80e72520b.jpg",
+    "sha256": "494dec5db81ad544e40a3ac28096ae34025cd9b304d416d81adf91f80e72520b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0a30d801a941e24762ac0fd7a25cfcf608fde7d00802dc51b3aca6fb087d8800.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0a30d801a941e24762ac0fd7a25cfcf608fde7d00802dc51b3aca6fb087d8800.jpg",
+    "sha256": "0a30d801a941e24762ac0fd7a25cfcf608fde7d00802dc51b3aca6fb087d8800",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f485901b481d10c55e197e18b80ad07b9b889662572ff53c1763c018a4a36920.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f485901b481d10c55e197e18b80ad07b9b889662572ff53c1763c018a4a36920.jpg",
+    "sha256": "f485901b481d10c55e197e18b80ad07b9b889662572ff53c1763c018a4a36920",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\082b1c373620dcaa51e5714a7da1a01b1c8d7c37be52707d0d19767f50ad65e2.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/082b1c373620dcaa51e5714a7da1a01b1c8d7c37be52707d0d19767f50ad65e2.jpg",
+    "sha256": "082b1c373620dcaa51e5714a7da1a01b1c8d7c37be52707d0d19767f50ad65e2",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ed710159922f11bf67689bb5bced4a1704c2f8631fe21b93d96236a28b4eaaaf.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ed710159922f11bf67689bb5bced4a1704c2f8631fe21b93d96236a28b4eaaaf.jpg",
+    "sha256": "ed710159922f11bf67689bb5bced4a1704c2f8631fe21b93d96236a28b4eaaaf",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\190e9cb47a9379f226820be2b99110ffe7c12ec925a6be8418f0e8b59fa3e264.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/190e9cb47a9379f226820be2b99110ffe7c12ec925a6be8418f0e8b59fa3e264.jpg",
+    "sha256": "190e9cb47a9379f226820be2b99110ffe7c12ec925a6be8418f0e8b59fa3e264",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\10f4fb9423df96fa375738d5b09824b8c3d3ce5436f63d222137e56448d6b7aa.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/10f4fb9423df96fa375738d5b09824b8c3d3ce5436f63d222137e56448d6b7aa.jpg",
+    "sha256": "10f4fb9423df96fa375738d5b09824b8c3d3ce5436f63d222137e56448d6b7aa",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\223218453435fb61fd4f4c150a1dcfc1fed38aea3c1dbaa345ab79af37b64907.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/223218453435fb61fd4f4c150a1dcfc1fed38aea3c1dbaa345ab79af37b64907.jpg",
+    "sha256": "223218453435fb61fd4f4c150a1dcfc1fed38aea3c1dbaa345ab79af37b64907",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\00241a01c97da108b42a57739b781a4ac9a2d0cf43fdb274bcb607a3de9ef058.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/00241a01c97da108b42a57739b781a4ac9a2d0cf43fdb274bcb607a3de9ef058.jpg",
+    "sha256": "00241a01c97da108b42a57739b781a4ac9a2d0cf43fdb274bcb607a3de9ef058",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\8e2146384481dcb163ec8f5f11db4925405a8baab66f1cb9bd7c1a7f376ecd48.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/8e2146384481dcb163ec8f5f11db4925405a8baab66f1cb9bd7c1a7f376ecd48.jpg",
+    "sha256": "8e2146384481dcb163ec8f5f11db4925405a8baab66f1cb9bd7c1a7f376ecd48",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b308c2d2d1501176fdfde647fd49c731817e8963c48bb1a59962932f32992a7f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b308c2d2d1501176fdfde647fd49c731817e8963c48bb1a59962932f32992a7f.jpg",
+    "sha256": "b308c2d2d1501176fdfde647fd49c731817e8963c48bb1a59962932f32992a7f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7e6d6b84df8d5654ec11b9cce05793d4018f7764514c52da6630fdcbb10c623d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7e6d6b84df8d5654ec11b9cce05793d4018f7764514c52da6630fdcbb10c623d.jpg",
+    "sha256": "7e6d6b84df8d5654ec11b9cce05793d4018f7764514c52da6630fdcbb10c623d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1c71a6266e3d92333087907a033f2e5a79bf1be404501ac32061c4ada3a84bec.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1c71a6266e3d92333087907a033f2e5a79bf1be404501ac32061c4ada3a84bec.jpg",
+    "sha256": "1c71a6266e3d92333087907a033f2e5a79bf1be404501ac32061c4ada3a84bec",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e64daeed03ede500c770a4cfb25bb7b1371a720eafb1b7d8d5f0d8efbd5d8a29.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e64daeed03ede500c770a4cfb25bb7b1371a720eafb1b7d8d5f0d8efbd5d8a29.jpg",
+    "sha256": "e64daeed03ede500c770a4cfb25bb7b1371a720eafb1b7d8d5f0d8efbd5d8a29",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3ae17603e81b7e3d205d04e63845a243323bc32526b574c078494214a944d261.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3ae17603e81b7e3d205d04e63845a243323bc32526b574c078494214a944d261.jpg",
+    "sha256": "3ae17603e81b7e3d205d04e63845a243323bc32526b574c078494214a944d261",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e3f01616de068d813fda67f6b11e9d8a4c2ca106c0fd6599c7a68e324902468a.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e3f01616de068d813fda67f6b11e9d8a4c2ca106c0fd6599c7a68e324902468a.jpg",
+    "sha256": "e3f01616de068d813fda67f6b11e9d8a4c2ca106c0fd6599c7a68e324902468a",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9050d49b49df0eb8a6bfbcb345f02b8b75dcd5f79be2c4cb642b2e5ab4148d3c.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9050d49b49df0eb8a6bfbcb345f02b8b75dcd5f79be2c4cb642b2e5ab4148d3c.jpg",
+    "sha256": "9050d49b49df0eb8a6bfbcb345f02b8b75dcd5f79be2c4cb642b2e5ab4148d3c",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\82d15c395f9266ba4e4d228b09a356c18a18beae86c839a02016a5af65204998.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/82d15c395f9266ba4e4d228b09a356c18a18beae86c839a02016a5af65204998.jpg",
+    "sha256": "82d15c395f9266ba4e4d228b09a356c18a18beae86c839a02016a5af65204998",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4e261cc63f3995a5b39466bf9a50c15c4850c9c1cc5b4478686f5ad1767db008.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4e261cc63f3995a5b39466bf9a50c15c4850c9c1cc5b4478686f5ad1767db008.jpg",
+    "sha256": "4e261cc63f3995a5b39466bf9a50c15c4850c9c1cc5b4478686f5ad1767db008",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\19eb2c35dc66a5d01664b8288a9a44faf2392f80bc24421d6787317234b42c58.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/19eb2c35dc66a5d01664b8288a9a44faf2392f80bc24421d6787317234b42c58.jpg",
+    "sha256": "19eb2c35dc66a5d01664b8288a9a44faf2392f80bc24421d6787317234b42c58",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\cd32479acfa55d3a33dd774687cc77e1315f0ae70a229ee4a3335ab9c625617e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/cd32479acfa55d3a33dd774687cc77e1315f0ae70a229ee4a3335ab9c625617e.jpg",
+    "sha256": "cd32479acfa55d3a33dd774687cc77e1315f0ae70a229ee4a3335ab9c625617e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\452be4f89e99f931272dc1acd2bdd24e53adbbdafab357de3194db7428e9b0ea.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/452be4f89e99f931272dc1acd2bdd24e53adbbdafab357de3194db7428e9b0ea.jpg",
+    "sha256": "452be4f89e99f931272dc1acd2bdd24e53adbbdafab357de3194db7428e9b0ea",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\11f094bfff2e72c16a392160bb96c1b5af72a1c4cb44d716a50d733f21f781ba.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/11f094bfff2e72c16a392160bb96c1b5af72a1c4cb44d716a50d733f21f781ba.jpg",
+    "sha256": "11f094bfff2e72c16a392160bb96c1b5af72a1c4cb44d716a50d733f21f781ba",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\331466e256505c688a731d6fa2ad374183466a6919af48f3c599530692dbcef1.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/331466e256505c688a731d6fa2ad374183466a6919af48f3c599530692dbcef1.jpg",
+    "sha256": "331466e256505c688a731d6fa2ad374183466a6919af48f3c599530692dbcef1",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7955af0288825dac4ecfa668a8022984cf74936587edbbdce37187f133cac6b0.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7955af0288825dac4ecfa668a8022984cf74936587edbbdce37187f133cac6b0.jpg",
+    "sha256": "7955af0288825dac4ecfa668a8022984cf74936587edbbdce37187f133cac6b0",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\26d7200a619d8fbd19dab5269096d061f9d38ae06b4a69cc1c88a53a2e097399.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/26d7200a619d8fbd19dab5269096d061f9d38ae06b4a69cc1c88a53a2e097399.jpg",
+    "sha256": "26d7200a619d8fbd19dab5269096d061f9d38ae06b4a69cc1c88a53a2e097399",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\bc236f8d9c02930fa5892d209bf99d29620876f55b4b9a23af91cbd16ed29316.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/bc236f8d9c02930fa5892d209bf99d29620876f55b4b9a23af91cbd16ed29316.jpg",
+    "sha256": "bc236f8d9c02930fa5892d209bf99d29620876f55b4b9a23af91cbd16ed29316",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\14498a7ea782d794ebbd63eb3da1ea5c15d003db9cc0c996bc194c053829159c.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/14498a7ea782d794ebbd63eb3da1ea5c15d003db9cc0c996bc194c053829159c.jpg",
+    "sha256": "14498a7ea782d794ebbd63eb3da1ea5c15d003db9cc0c996bc194c053829159c",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\82b55d89e1f07ebf25d328f986ef3edcdf2092731ff560d07c0ebaf0a24fa35e.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/82b55d89e1f07ebf25d328f986ef3edcdf2092731ff560d07c0ebaf0a24fa35e.jpg",
+    "sha256": "82b55d89e1f07ebf25d328f986ef3edcdf2092731ff560d07c0ebaf0a24fa35e",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2742d02395b43de96402f67fc4f2f93e98c2f631a832e4baf25d25d1f5a8a218.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2742d02395b43de96402f67fc4f2f93e98c2f631a832e4baf25d25d1f5a8a218.jpg",
+    "sha256": "2742d02395b43de96402f67fc4f2f93e98c2f631a832e4baf25d25d1f5a8a218",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\799b1e36c18bcf03b8fd865da27f672fb9d284fcb7970443d6fd710491607f72.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/799b1e36c18bcf03b8fd865da27f672fb9d284fcb7970443d6fd710491607f72.jpg",
+    "sha256": "799b1e36c18bcf03b8fd865da27f672fb9d284fcb7970443d6fd710491607f72",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\df9bacdeae55a33dc2decf173f5c888cd62d2e89c9421f5cae209fa9251f6652.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/df9bacdeae55a33dc2decf173f5c888cd62d2e89c9421f5cae209fa9251f6652.jpg",
+    "sha256": "df9bacdeae55a33dc2decf173f5c888cd62d2e89c9421f5cae209fa9251f6652",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\456bc28674a643ba4586c6147356eeb7f6eaad6327b1d07c1af29991aa964d96.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/456bc28674a643ba4586c6147356eeb7f6eaad6327b1d07c1af29991aa964d96.jpg",
+    "sha256": "456bc28674a643ba4586c6147356eeb7f6eaad6327b1d07c1af29991aa964d96",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e0cb079edcb02f36cd531806bd5f66465c285b7f40cbd76ebc39e5a991c0293d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e0cb079edcb02f36cd531806bd5f66465c285b7f40cbd76ebc39e5a991c0293d.jpg",
+    "sha256": "e0cb079edcb02f36cd531806bd5f66465c285b7f40cbd76ebc39e5a991c0293d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\442205b3f66690eaa5126fbcdd3b414eca5271fdfb2eab67580f1fda61b3e8bb.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/442205b3f66690eaa5126fbcdd3b414eca5271fdfb2eab67580f1fda61b3e8bb.jpg",
+    "sha256": "442205b3f66690eaa5126fbcdd3b414eca5271fdfb2eab67580f1fda61b3e8bb",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3725824c6ec587e313671a35ca63c05d0a89fbafc5bae4b278e9c723b2e8fddf.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3725824c6ec587e313671a35ca63c05d0a89fbafc5bae4b278e9c723b2e8fddf.jpg",
+    "sha256": "3725824c6ec587e313671a35ca63c05d0a89fbafc5bae4b278e9c723b2e8fddf",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\91f3fc2f02a807f46b4d9287f2cb462ed4cfceb0c3c9b1fa3fd8b9e4d51e57ab.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/91f3fc2f02a807f46b4d9287f2cb462ed4cfceb0c3c9b1fa3fd8b9e4d51e57ab.jpg",
+    "sha256": "91f3fc2f02a807f46b4d9287f2cb462ed4cfceb0c3c9b1fa3fd8b9e4d51e57ab",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\dd624ed36d3d4f584efad4fbc18094d369f18da7734a1b4ca01357c718fb11ef.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/dd624ed36d3d4f584efad4fbc18094d369f18da7734a1b4ca01357c718fb11ef.jpg",
+    "sha256": "dd624ed36d3d4f584efad4fbc18094d369f18da7734a1b4ca01357c718fb11ef",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\430fc69c3cc6562735c9db0a272d3ae2e47a01ab3f9d6adc68dd8b459b1ea7ef.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/430fc69c3cc6562735c9db0a272d3ae2e47a01ab3f9d6adc68dd8b459b1ea7ef.jpg",
+    "sha256": "430fc69c3cc6562735c9db0a272d3ae2e47a01ab3f9d6adc68dd8b459b1ea7ef",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\eb2cb305957024a52036d5394701d4ea7b15da59668dbb8133a48a4be6d852cc.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/eb2cb305957024a52036d5394701d4ea7b15da59668dbb8133a48a4be6d852cc.jpg",
+    "sha256": "eb2cb305957024a52036d5394701d4ea7b15da59668dbb8133a48a4be6d852cc",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2fc5b78885356e4dfc3e27d88b8c08c4bf9d468ecf678b2d163613ad138d4470.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2fc5b78885356e4dfc3e27d88b8c08c4bf9d468ecf678b2d163613ad138d4470.jpg",
+    "sha256": "2fc5b78885356e4dfc3e27d88b8c08c4bf9d468ecf678b2d163613ad138d4470",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\82448b846df287ed7d9bfd683eaf12ba33bf885ca821e5f83d15c8d5210950b8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/82448b846df287ed7d9bfd683eaf12ba33bf885ca821e5f83d15c8d5210950b8.jpg",
+    "sha256": "82448b846df287ed7d9bfd683eaf12ba33bf885ca821e5f83d15c8d5210950b8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b8fea0bb2fb4f09e5e4df3f0c5ea4b64a6d9d60b9765757e1d2cf8e777806434.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b8fea0bb2fb4f09e5e4df3f0c5ea4b64a6d9d60b9765757e1d2cf8e777806434.jpg",
+    "sha256": "b8fea0bb2fb4f09e5e4df3f0c5ea4b64a6d9d60b9765757e1d2cf8e777806434",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\307c5ce11ff40a39a2de3d94030563e0de1cf4d337ae851108e15f146f3e7c12.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/307c5ce11ff40a39a2de3d94030563e0de1cf4d337ae851108e15f146f3e7c12.jpg",
+    "sha256": "307c5ce11ff40a39a2de3d94030563e0de1cf4d337ae851108e15f146f3e7c12",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\bbb4e83cefdc6f8df1ab7649cc2a1b0c3e9113c47fc3235ad7041106c49e7017.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/bbb4e83cefdc6f8df1ab7649cc2a1b0c3e9113c47fc3235ad7041106c49e7017.jpg",
+    "sha256": "bbb4e83cefdc6f8df1ab7649cc2a1b0c3e9113c47fc3235ad7041106c49e7017",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2798a3474a6ed1b72f3990878f4279fe4f6aaf8af5043955f54a638c1fb2793b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2798a3474a6ed1b72f3990878f4279fe4f6aaf8af5043955f54a638c1fb2793b.jpg",
+    "sha256": "2798a3474a6ed1b72f3990878f4279fe4f6aaf8af5043955f54a638c1fb2793b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\68337fdcf27e87a95f2fcb5cd9383cd360c83f5638ac13098fb135a69eb6918d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/68337fdcf27e87a95f2fcb5cd9383cd360c83f5638ac13098fb135a69eb6918d.jpg",
+    "sha256": "68337fdcf27e87a95f2fcb5cd9383cd360c83f5638ac13098fb135a69eb6918d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f1e9c70e5e566658d1fad8eb77346f34a298483df5de9ed10bb6e77492bbb57f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f1e9c70e5e566658d1fad8eb77346f34a298483df5de9ed10bb6e77492bbb57f.jpg",
+    "sha256": "f1e9c70e5e566658d1fad8eb77346f34a298483df5de9ed10bb6e77492bbb57f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7a458ffac783b920ccac6f32a1fde6ccc47171eecdfcf6053fc05762132d0c13.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7a458ffac783b920ccac6f32a1fde6ccc47171eecdfcf6053fc05762132d0c13.jpg",
+    "sha256": "7a458ffac783b920ccac6f32a1fde6ccc47171eecdfcf6053fc05762132d0c13",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\848ffd65b793d0b01d2cb1cf609136fb4bed12ed69aa2932b0d961069f9d8e31.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/848ffd65b793d0b01d2cb1cf609136fb4bed12ed69aa2932b0d961069f9d8e31.jpg",
+    "sha256": "848ffd65b793d0b01d2cb1cf609136fb4bed12ed69aa2932b0d961069f9d8e31",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ef2cb10582ee0fcf74af96892830b0243a4453467aa0376910bdebe542be27da.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ef2cb10582ee0fcf74af96892830b0243a4453467aa0376910bdebe542be27da.jpg",
+    "sha256": "ef2cb10582ee0fcf74af96892830b0243a4453467aa0376910bdebe542be27da",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a6b2964a80419856a6181ac5d046492e2635afccda2aa11da3278e748656d2a7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a6b2964a80419856a6181ac5d046492e2635afccda2aa11da3278e748656d2a7.jpg",
+    "sha256": "a6b2964a80419856a6181ac5d046492e2635afccda2aa11da3278e748656d2a7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0661478842b32a08c51ad02f1e21e5fc6ccfbd2bc33028058368a6f60984af5c.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0661478842b32a08c51ad02f1e21e5fc6ccfbd2bc33028058368a6f60984af5c.jpg",
+    "sha256": "0661478842b32a08c51ad02f1e21e5fc6ccfbd2bc33028058368a6f60984af5c",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6bbb07dcbce5ef2a0244f9b5cf4259aa76308bb1b81c691c37e2b25ef342ff8f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6bbb07dcbce5ef2a0244f9b5cf4259aa76308bb1b81c691c37e2b25ef342ff8f.jpg",
+    "sha256": "6bbb07dcbce5ef2a0244f9b5cf4259aa76308bb1b81c691c37e2b25ef342ff8f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1be9991a2f2aa69a63d5510ef5e264dd09c81c0c0c126353b7eed1973bc100ef.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1be9991a2f2aa69a63d5510ef5e264dd09c81c0c0c126353b7eed1973bc100ef.jpg",
+    "sha256": "1be9991a2f2aa69a63d5510ef5e264dd09c81c0c0c126353b7eed1973bc100ef",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\537d0821d6d48433e4f987157470b07ed9eb45a047ce4e984a7345f46916e208.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/537d0821d6d48433e4f987157470b07ed9eb45a047ce4e984a7345f46916e208.jpg",
+    "sha256": "537d0821d6d48433e4f987157470b07ed9eb45a047ce4e984a7345f46916e208",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7fc42541600db1f7ac0acecc444f7f80d44b11e52489f66eeda7e4a07883bd19.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7fc42541600db1f7ac0acecc444f7f80d44b11e52489f66eeda7e4a07883bd19.jpg",
+    "sha256": "7fc42541600db1f7ac0acecc444f7f80d44b11e52489f66eeda7e4a07883bd19",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\280597224415189110c0d4131ebd67e56949c344f9d7c31028f063074472e61d.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/280597224415189110c0d4131ebd67e56949c344f9d7c31028f063074472e61d.jpg",
+    "sha256": "280597224415189110c0d4131ebd67e56949c344f9d7c31028f063074472e61d",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a4cb823231eab1fc35963fcb97a2514b0abd3048de0f62c947404b9429f93a71.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a4cb823231eab1fc35963fcb97a2514b0abd3048de0f62c947404b9429f93a71.jpg",
+    "sha256": "a4cb823231eab1fc35963fcb97a2514b0abd3048de0f62c947404b9429f93a71",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\199e3b7f73ffed6ce157dd401892014281a0eb68242de0bc38bb32eed21132f7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/199e3b7f73ffed6ce157dd401892014281a0eb68242de0bc38bb32eed21132f7.jpg",
+    "sha256": "199e3b7f73ffed6ce157dd401892014281a0eb68242de0bc38bb32eed21132f7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\375da38348ded3632a9ebaa6e8f38fb69e9bc004b7503993754395af7b1b0d1b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/375da38348ded3632a9ebaa6e8f38fb69e9bc004b7503993754395af7b1b0d1b.jpg",
+    "sha256": "375da38348ded3632a9ebaa6e8f38fb69e9bc004b7503993754395af7b1b0d1b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f39f2869bec4b1dc2d2d98372833c4c3c71015c5065609d644e93c666f59fef5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f39f2869bec4b1dc2d2d98372833c4c3c71015c5065609d644e93c666f59fef5.jpg",
+    "sha256": "f39f2869bec4b1dc2d2d98372833c4c3c71015c5065609d644e93c666f59fef5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5218a19b75b34033b8b552af6b1f6efc3280947985e6c960197213982a18e3e7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5218a19b75b34033b8b552af6b1f6efc3280947985e6c960197213982a18e3e7.jpg",
+    "sha256": "5218a19b75b34033b8b552af6b1f6efc3280947985e6c960197213982a18e3e7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\04ae87286dbe4cae6158d97dd080de2221c1af362efeb5408cef9c127fd2d01a.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/04ae87286dbe4cae6158d97dd080de2221c1af362efeb5408cef9c127fd2d01a.jpg",
+    "sha256": "04ae87286dbe4cae6158d97dd080de2221c1af362efeb5408cef9c127fd2d01a",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\8062d3a60caf368915a06a6b0384e7fe5ceed03b7716c3a9b3c6f1deddb8000f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/8062d3a60caf368915a06a6b0384e7fe5ceed03b7716c3a9b3c6f1deddb8000f.jpg",
+    "sha256": "8062d3a60caf368915a06a6b0384e7fe5ceed03b7716c3a9b3c6f1deddb8000f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4836bd3b20cf55d571f59d4a69903e849bbb376ffbead4f7fcb5dafe1585ae59.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4836bd3b20cf55d571f59d4a69903e849bbb376ffbead4f7fcb5dafe1585ae59.jpg",
+    "sha256": "4836bd3b20cf55d571f59d4a69903e849bbb376ffbead4f7fcb5dafe1585ae59",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f16131ca9b2210919638f0315090515481e905ae9299f9106d2acc2439c92fbf.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f16131ca9b2210919638f0315090515481e905ae9299f9106d2acc2439c92fbf.jpg",
+    "sha256": "f16131ca9b2210919638f0315090515481e905ae9299f9106d2acc2439c92fbf",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1825c4d6735f8849a8f237a628a99e1ba56081c8101b0cfba431082164c38bd9.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1825c4d6735f8849a8f237a628a99e1ba56081c8101b0cfba431082164c38bd9.jpg",
+    "sha256": "1825c4d6735f8849a8f237a628a99e1ba56081c8101b0cfba431082164c38bd9",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\fd29266d4dc001659cd14dd16e04214b22b9e7d3ce0e1e5cdcafce55b8b8489b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/fd29266d4dc001659cd14dd16e04214b22b9e7d3ce0e1e5cdcafce55b8b8489b.jpg",
+    "sha256": "fd29266d4dc001659cd14dd16e04214b22b9e7d3ce0e1e5cdcafce55b8b8489b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d6d4c0c740b5e958215bbc6c14044685e7049dff1212a407c64990ef3f167057.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d6d4c0c740b5e958215bbc6c14044685e7049dff1212a407c64990ef3f167057.jpg",
+    "sha256": "d6d4c0c740b5e958215bbc6c14044685e7049dff1212a407c64990ef3f167057",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\55b0bff76e75df03f5ff87e39bcbfb92bca8ba5af5e49bcd42bd0bf0dc9f847b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/55b0bff76e75df03f5ff87e39bcbfb92bca8ba5af5e49bcd42bd0bf0dc9f847b.jpg",
+    "sha256": "55b0bff76e75df03f5ff87e39bcbfb92bca8ba5af5e49bcd42bd0bf0dc9f847b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\975e18800c449dbd0abf1bb36315c16e899c34d22dda951e55312c8d80438ab5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/975e18800c449dbd0abf1bb36315c16e899c34d22dda951e55312c8d80438ab5.jpg",
+    "sha256": "975e18800c449dbd0abf1bb36315c16e899c34d22dda951e55312c8d80438ab5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\774794177b05c2ade674ba5aaee321120417dc8e3dbc84c1adf8767f4e5ca6d8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/774794177b05c2ade674ba5aaee321120417dc8e3dbc84c1adf8767f4e5ca6d8.jpg",
+    "sha256": "774794177b05c2ade674ba5aaee321120417dc8e3dbc84c1adf8767f4e5ca6d8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\18cb931484a1b70c5535d9f867f8051721f2abf73c20c742c99ac7ca0777c4be.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/18cb931484a1b70c5535d9f867f8051721f2abf73c20c742c99ac7ca0777c4be.jpg",
+    "sha256": "18cb931484a1b70c5535d9f867f8051721f2abf73c20c742c99ac7ca0777c4be",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1d5dfb1c33a20da9a3e0b89768794365f1f1fa1dc5bafc7bec5209cf346e9bcc.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1d5dfb1c33a20da9a3e0b89768794365f1f1fa1dc5bafc7bec5209cf346e9bcc.jpg",
+    "sha256": "1d5dfb1c33a20da9a3e0b89768794365f1f1fa1dc5bafc7bec5209cf346e9bcc",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f811390dd6c6a82aab9c9f8fe2f01c2fddcefad736846390362be98b23b7392f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f811390dd6c6a82aab9c9f8fe2f01c2fddcefad736846390362be98b23b7392f.jpg",
+    "sha256": "f811390dd6c6a82aab9c9f8fe2f01c2fddcefad736846390362be98b23b7392f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2fbac7ee4bfcc0b1c3cf1abaf737bf774d77da56acfcd54951a1f69ab930b318.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2fbac7ee4bfcc0b1c3cf1abaf737bf774d77da56acfcd54951a1f69ab930b318.jpg",
+    "sha256": "2fbac7ee4bfcc0b1c3cf1abaf737bf774d77da56acfcd54951a1f69ab930b318",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1219c61fa21b2e9fbfb3e17746f5c5797607af190b2c31e3e2aa7b617cd29cde.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1219c61fa21b2e9fbfb3e17746f5c5797607af190b2c31e3e2aa7b617cd29cde.jpg",
+    "sha256": "1219c61fa21b2e9fbfb3e17746f5c5797607af190b2c31e3e2aa7b617cd29cde",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f876b3ef7befae77a0ab7aa106251b8dd221852aa7a29b16f96fcd6992dbdab0.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f876b3ef7befae77a0ab7aa106251b8dd221852aa7a29b16f96fcd6992dbdab0.jpg",
+    "sha256": "f876b3ef7befae77a0ab7aa106251b8dd221852aa7a29b16f96fcd6992dbdab0",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7ad4c6da1625267a78be7f2f7171179d4b05325d67d2f6fc2e852ec6b8504786.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7ad4c6da1625267a78be7f2f7171179d4b05325d67d2f6fc2e852ec6b8504786.jpg",
+    "sha256": "7ad4c6da1625267a78be7f2f7171179d4b05325d67d2f6fc2e852ec6b8504786",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\72222690256eab9b48b88dc6d280438b66c2cb381ff082d5c8327e87316db71b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/72222690256eab9b48b88dc6d280438b66c2cb381ff082d5c8327e87316db71b.jpg",
+    "sha256": "72222690256eab9b48b88dc6d280438b66c2cb381ff082d5c8327e87316db71b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0f82301202bedcfbe4514fcfd0fe9cf33ee87e10cc8ae2afdc13dc512d3101f8.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0f82301202bedcfbe4514fcfd0fe9cf33ee87e10cc8ae2afdc13dc512d3101f8.jpg",
+    "sha256": "0f82301202bedcfbe4514fcfd0fe9cf33ee87e10cc8ae2afdc13dc512d3101f8",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9a60d9117b422a2da7107f043bfd4eeed286ac5559ea9df2880c1f413c985bc6.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9a60d9117b422a2da7107f043bfd4eeed286ac5559ea9df2880c1f413c985bc6.jpg",
+    "sha256": "9a60d9117b422a2da7107f043bfd4eeed286ac5559ea9df2880c1f413c985bc6",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e7dbb578b8cf8d93c28acc25ca3826704f8cf43891e1c08d8c5387dea72546d5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e7dbb578b8cf8d93c28acc25ca3826704f8cf43891e1c08d8c5387dea72546d5.jpg",
+    "sha256": "e7dbb578b8cf8d93c28acc25ca3826704f8cf43891e1c08d8c5387dea72546d5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c6c1f1b7beb6c6580e5a2721d2f89006ee3ef6c4542a2601e52d6713a943d6c2.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c6c1f1b7beb6c6580e5a2721d2f89006ee3ef6c4542a2601e52d6713a943d6c2.jpg",
+    "sha256": "c6c1f1b7beb6c6580e5a2721d2f89006ee3ef6c4542a2601e52d6713a943d6c2",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f2908da50f3944379116fa1eb91e0c276071ecc18690b7b2783ac0d8ce320dc7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f2908da50f3944379116fa1eb91e0c276071ecc18690b7b2783ac0d8ce320dc7.jpg",
+    "sha256": "f2908da50f3944379116fa1eb91e0c276071ecc18690b7b2783ac0d8ce320dc7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f35e1eb24945f46ecc31ba91179bba43bbe6f045e3fe192c5a8e9d63f073d1cf.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f35e1eb24945f46ecc31ba91179bba43bbe6f045e3fe192c5a8e9d63f073d1cf.jpg",
+    "sha256": "f35e1eb24945f46ecc31ba91179bba43bbe6f045e3fe192c5a8e9d63f073d1cf",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\203fef6e74776b23bff0533b1ea2611f4b8c1e8436201779ba38045f44f81b94.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/203fef6e74776b23bff0533b1ea2611f4b8c1e8436201779ba38045f44f81b94.jpg",
+    "sha256": "203fef6e74776b23bff0533b1ea2611f4b8c1e8436201779ba38045f44f81b94",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\79f553731cb8a199fb2a91310666113e530c14d9583451d2f09cb79ab06919df.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/79f553731cb8a199fb2a91310666113e530c14d9583451d2f09cb79ab06919df.jpg",
+    "sha256": "79f553731cb8a199fb2a91310666113e530c14d9583451d2f09cb79ab06919df",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6c17b0c05cbbfec049b23a95f59adb48fd2fe9c5cc6ff97d8c22cdb226acfa28.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6c17b0c05cbbfec049b23a95f59adb48fd2fe9c5cc6ff97d8c22cdb226acfa28.jpg",
+    "sha256": "6c17b0c05cbbfec049b23a95f59adb48fd2fe9c5cc6ff97d8c22cdb226acfa28",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1ab0e057bf1345eeca819dfa2c4639754e60c2f47fe9d56c8dc4b923ccf0a4b7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1ab0e057bf1345eeca819dfa2c4639754e60c2f47fe9d56c8dc4b923ccf0a4b7.jpg",
+    "sha256": "1ab0e057bf1345eeca819dfa2c4639754e60c2f47fe9d56c8dc4b923ccf0a4b7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\979a4583caa45c78b3ada03d2675a2aa6c342c1f84c73f5b8388843c5fdc8aa4.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/979a4583caa45c78b3ada03d2675a2aa6c342c1f84c73f5b8388843c5fdc8aa4.jpg",
+    "sha256": "979a4583caa45c78b3ada03d2675a2aa6c342c1f84c73f5b8388843c5fdc8aa4",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4172e3f83c876ecebcdd64ac15dbdde1346cddef06f20315ac5b97054121d71b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4172e3f83c876ecebcdd64ac15dbdde1346cddef06f20315ac5b97054121d71b.jpg",
+    "sha256": "4172e3f83c876ecebcdd64ac15dbdde1346cddef06f20315ac5b97054121d71b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\41c4cbdf36afce6f2b2eb0d1c69a24e3ddf790cea9bb7c3c8a87d480853ecdd7.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/41c4cbdf36afce6f2b2eb0d1c69a24e3ddf790cea9bb7c3c8a87d480853ecdd7.jpg",
+    "sha256": "41c4cbdf36afce6f2b2eb0d1c69a24e3ddf790cea9bb7c3c8a87d480853ecdd7",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a069524d869bb03b3d455f98d66ef64b59cb0f5db2c8a0fbcbae27e00e0f8a16.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a069524d869bb03b3d455f98d66ef64b59cb0f5db2c8a0fbcbae27e00e0f8a16.jpg",
+    "sha256": "a069524d869bb03b3d455f98d66ef64b59cb0f5db2c8a0fbcbae27e00e0f8a16",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e16faa4e66b2598e8db1c453267e4e50f2d7b5ca7f80abbe1cc920ebd84f5327.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e16faa4e66b2598e8db1c453267e4e50f2d7b5ca7f80abbe1cc920ebd84f5327.jpg",
+    "sha256": "e16faa4e66b2598e8db1c453267e4e50f2d7b5ca7f80abbe1cc920ebd84f5327",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\dd17b6e8882a6f671cfffcbc06859087dcfa2ff61dc071a4d82ec49fab00c713.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/dd17b6e8882a6f671cfffcbc06859087dcfa2ff61dc071a4d82ec49fab00c713.jpg",
+    "sha256": "dd17b6e8882a6f671cfffcbc06859087dcfa2ff61dc071a4d82ec49fab00c713",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0fb92f013e8c714e89a09bee2a21b97a63cdee2ac72969011bd068c7f164f96b.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0fb92f013e8c714e89a09bee2a21b97a63cdee2ac72969011bd068c7f164f96b.jpg",
+    "sha256": "0fb92f013e8c714e89a09bee2a21b97a63cdee2ac72969011bd068c7f164f96b",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\07d6e34a9826ac15c5dea24c4dd4acd4b286272935d17fb570ffba1e3379f3bd.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/07d6e34a9826ac15c5dea24c4dd4acd4b286272935d17fb570ffba1e3379f3bd.jpg",
+    "sha256": "07d6e34a9826ac15c5dea24c4dd4acd4b286272935d17fb570ffba1e3379f3bd",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7da7636569c8af94fed411ddde01d7d4b6be6ee5a97a77fee35c4babd48ee4e1.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7da7636569c8af94fed411ddde01d7d4b6be6ee5a97a77fee35c4babd48ee4e1.jpg",
+    "sha256": "7da7636569c8af94fed411ddde01d7d4b6be6ee5a97a77fee35c4babd48ee4e1",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\84f3acd4e602fab9cf03993eae22f9264d03d37bcc0848d80e6ec82699ff94d5.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/84f3acd4e602fab9cf03993eae22f9264d03d37bcc0848d80e6ec82699ff94d5.jpg",
+    "sha256": "84f3acd4e602fab9cf03993eae22f9264d03d37bcc0848d80e6ec82699ff94d5",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0067b5deb3ff62e94290598bcb925018cd19e44bf088780e9d95ae26a822adec.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0067b5deb3ff62e94290598bcb925018cd19e44bf088780e9d95ae26a822adec.jpg",
+    "sha256": "0067b5deb3ff62e94290598bcb925018cd19e44bf088780e9d95ae26a822adec",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7070fa3c9436bfc185ca25b3eb9046167956f3a2cf7186062242698c64e9fc91.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7070fa3c9436bfc185ca25b3eb9046167956f3a2cf7186062242698c64e9fc91.jpg",
+    "sha256": "7070fa3c9436bfc185ca25b3eb9046167956f3a2cf7186062242698c64e9fc91",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\fc36e3c4eec785e5f07bd1d851ef83b4013c15ed76781b2b22e19ebc69bd4813.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/fc36e3c4eec785e5f07bd1d851ef83b4013c15ed76781b2b22e19ebc69bd4813.jpg",
+    "sha256": "fc36e3c4eec785e5f07bd1d851ef83b4013c15ed76781b2b22e19ebc69bd4813",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\dd635fb9eb15e57fc02e1fa373885994dc06e990d9f76768ca0d6b4b2366e17c.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/dd635fb9eb15e57fc02e1fa373885994dc06e990d9f76768ca0d6b4b2366e17c.jpg",
+    "sha256": "dd635fb9eb15e57fc02e1fa373885994dc06e990d9f76768ca0d6b4b2366e17c",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e8b31dc49c5eb7631a644a9d91eec8396d3ca3b08bfb2d60bffd9fe773b94a33.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e8b31dc49c5eb7631a644a9d91eec8396d3ca3b08bfb2d60bffd9fe773b94a33.jpg",
+    "sha256": "e8b31dc49c5eb7631a644a9d91eec8396d3ca3b08bfb2d60bffd9fe773b94a33",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7773b03dbfaa6068096d3d564292a10650ea30f21ef32670f0a961157dbc5101.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7773b03dbfaa6068096d3d564292a10650ea30f21ef32670f0a961157dbc5101.jpg",
+    "sha256": "7773b03dbfaa6068096d3d564292a10650ea30f21ef32670f0a961157dbc5101",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6963761fd8baf4b889377fdf9fb397fb89c798e2f8602f78df56d1fb3e767261.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6963761fd8baf4b889377fdf9fb397fb89c798e2f8602f78df56d1fb3e767261.jpg",
+    "sha256": "6963761fd8baf4b889377fdf9fb397fb89c798e2f8602f78df56d1fb3e767261",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ce66595b340d7addc867f916d478480df0595019cb72196fd45c7bc280effa6f.jpg",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ce66595b340d7addc867f916d478480df0595019cb72196fd45c7bc280effa6f.jpg",
+    "sha256": "ce66595b340d7addc867f916d478480df0595019cb72196fd45c7bc280effa6f",
+    "mime": "image/jpeg"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ab5ca28782b7a344467938c7ecb437296afce8268b3c6ca3faf2487975a414d3.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ab5ca28782b7a344467938c7ecb437296afce8268b3c6ca3faf2487975a414d3.png",
+    "sha256": "ab5ca28782b7a344467938c7ecb437296afce8268b3c6ca3faf2487975a414d3",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\babdae0725b5b7d1d782d1b5ca9661cc961183c5c49dcc555999c2628709b959.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/babdae0725b5b7d1d782d1b5ca9661cc961183c5c49dcc555999c2628709b959.png",
+    "sha256": "babdae0725b5b7d1d782d1b5ca9661cc961183c5c49dcc555999c2628709b959",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0f0ecb4bd83cd649cb7894bc5bbe7e6528e00c8743bdc6708c07aa8b0d4345dd.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0f0ecb4bd83cd649cb7894bc5bbe7e6528e00c8743bdc6708c07aa8b0d4345dd.png",
+    "sha256": "0f0ecb4bd83cd649cb7894bc5bbe7e6528e00c8743bdc6708c07aa8b0d4345dd",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\84635066724a7adb830d154fc2d854c44fe42ac1500a6aaeb46314cc8239d2b2.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/84635066724a7adb830d154fc2d854c44fe42ac1500a6aaeb46314cc8239d2b2.png",
+    "sha256": "84635066724a7adb830d154fc2d854c44fe42ac1500a6aaeb46314cc8239d2b2",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c2ca85acba17c2c0abe6907e80d7d31e4e687d54bc37be08dc8f4e2b2b6841fe.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c2ca85acba17c2c0abe6907e80d7d31e4e687d54bc37be08dc8f4e2b2b6841fe.png",
+    "sha256": "c2ca85acba17c2c0abe6907e80d7d31e4e687d54bc37be08dc8f4e2b2b6841fe",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3b407370aefc9ab6aaa995ce477f461a2e1ac41d47580adf1fff5f738837e4b1.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3b407370aefc9ab6aaa995ce477f461a2e1ac41d47580adf1fff5f738837e4b1.png",
+    "sha256": "3b407370aefc9ab6aaa995ce477f461a2e1ac41d47580adf1fff5f738837e4b1",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\fdcbaed4012406ce4b3c72d5b2556a6dba05edb870b83fd64a5b591d8325292c.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/fdcbaed4012406ce4b3c72d5b2556a6dba05edb870b83fd64a5b591d8325292c.png",
+    "sha256": "fdcbaed4012406ce4b3c72d5b2556a6dba05edb870b83fd64a5b591d8325292c",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e8b9600d0af815aaa9fadbb862daa064fc7da8d867e458955fb4ab6c70ab7795.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e8b9600d0af815aaa9fadbb862daa064fc7da8d867e458955fb4ab6c70ab7795.png",
+    "sha256": "e8b9600d0af815aaa9fadbb862daa064fc7da8d867e458955fb4ab6c70ab7795",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7cd4ea88d47e0dd6c7f534fae30b9c5ddc692c696cf10acf4ba6e1a5d3a2b315.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7cd4ea88d47e0dd6c7f534fae30b9c5ddc692c696cf10acf4ba6e1a5d3a2b315.png",
+    "sha256": "7cd4ea88d47e0dd6c7f534fae30b9c5ddc692c696cf10acf4ba6e1a5d3a2b315",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\38ee4ed5885cb075745120e2ba8f851b658787dfb4f0b714cd5eaf91f21bd30c.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/38ee4ed5885cb075745120e2ba8f851b658787dfb4f0b714cd5eaf91f21bd30c.png",
+    "sha256": "38ee4ed5885cb075745120e2ba8f851b658787dfb4f0b714cd5eaf91f21bd30c",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a7bfbf3329d333e559b7dd58a1a5a5c8a8f74f8da916b8c6eaf4553a15a827c9.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a7bfbf3329d333e559b7dd58a1a5a5c8a8f74f8da916b8c6eaf4553a15a827c9.png",
+    "sha256": "a7bfbf3329d333e559b7dd58a1a5a5c8a8f74f8da916b8c6eaf4553a15a827c9",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b48d131e363bafb0f50be226170c7348d0bc3a9ee2d2d5e1cfc392a393e2c5b5.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b48d131e363bafb0f50be226170c7348d0bc3a9ee2d2d5e1cfc392a393e2c5b5.png",
+    "sha256": "b48d131e363bafb0f50be226170c7348d0bc3a9ee2d2d5e1cfc392a393e2c5b5",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\8a230cbe2b3fa7c0271873ddfcf76d8705aa414dd1212ebb718a7c0efd9b7682.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/8a230cbe2b3fa7c0271873ddfcf76d8705aa414dd1212ebb718a7c0efd9b7682.png",
+    "sha256": "8a230cbe2b3fa7c0271873ddfcf76d8705aa414dd1212ebb718a7c0efd9b7682",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4da14c2d933df7fabbbba1c60d16c2288c9dedfecf43a40d9e100f7b1f08cc0b.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4da14c2d933df7fabbbba1c60d16c2288c9dedfecf43a40d9e100f7b1f08cc0b.png",
+    "sha256": "4da14c2d933df7fabbbba1c60d16c2288c9dedfecf43a40d9e100f7b1f08cc0b",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\de3236b5013e88413843548065710bdcd8482cc7a9f17d3afe657861634729af.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/de3236b5013e88413843548065710bdcd8482cc7a9f17d3afe657861634729af.png",
+    "sha256": "de3236b5013e88413843548065710bdcd8482cc7a9f17d3afe657861634729af",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\719c1fceaef8217adf031f4affd80604f93375e7cb9fe41528f1c19fbf24ff59.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/719c1fceaef8217adf031f4affd80604f93375e7cb9fe41528f1c19fbf24ff59.png",
+    "sha256": "719c1fceaef8217adf031f4affd80604f93375e7cb9fe41528f1c19fbf24ff59",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ba6456449673fe5259f056d752a379441a44fa4906358d9cf12bc8b500e56611.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ba6456449673fe5259f056d752a379441a44fa4906358d9cf12bc8b500e56611.png",
+    "sha256": "ba6456449673fe5259f056d752a379441a44fa4906358d9cf12bc8b500e56611",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\519704877c6132117a0fdaa12cd1f6ab8a918e2656fed8a366cb072ac10c5e01.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/519704877c6132117a0fdaa12cd1f6ab8a918e2656fed8a366cb072ac10c5e01.png",
+    "sha256": "519704877c6132117a0fdaa12cd1f6ab8a918e2656fed8a366cb072ac10c5e01",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\24b3d2007094b3ed632686b7ee608418ada0efcfd578d77dee037c9b492c7893.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/24b3d2007094b3ed632686b7ee608418ada0efcfd578d77dee037c9b492c7893.png",
+    "sha256": "24b3d2007094b3ed632686b7ee608418ada0efcfd578d77dee037c9b492c7893",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1ca7ad52e694d5bea8c774d46e2df6acb1b92dcc29152f4dd4bc4e285f9e4c12.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1ca7ad52e694d5bea8c774d46e2df6acb1b92dcc29152f4dd4bc4e285f9e4c12.png",
+    "sha256": "1ca7ad52e694d5bea8c774d46e2df6acb1b92dcc29152f4dd4bc4e285f9e4c12",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\edf3fc7dd46c8f0c88e7a7fdb718603fc903b1b38f0523ee4f0b5dfaf3adb1c5.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/edf3fc7dd46c8f0c88e7a7fdb718603fc903b1b38f0523ee4f0b5dfaf3adb1c5.png",
+    "sha256": "edf3fc7dd46c8f0c88e7a7fdb718603fc903b1b38f0523ee4f0b5dfaf3adb1c5",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e8ad0fc0fa1d42fbc83c437fb3dcbf077b5ce4cbbc0a45c578f7aa587ab8357f.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e8ad0fc0fa1d42fbc83c437fb3dcbf077b5ce4cbbc0a45c578f7aa587ab8357f.png",
+    "sha256": "e8ad0fc0fa1d42fbc83c437fb3dcbf077b5ce4cbbc0a45c578f7aa587ab8357f",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3185f52a21da2e4b380a6dac76f7e3bb87accabf806fa0ba94c79f2436ed8fb4.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3185f52a21da2e4b380a6dac76f7e3bb87accabf806fa0ba94c79f2436ed8fb4.png",
+    "sha256": "3185f52a21da2e4b380a6dac76f7e3bb87accabf806fa0ba94c79f2436ed8fb4",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\bf4997cc1b5dc61c891286f8bf4bddafb1edf09b30677f0c9fd3ed7338947f4c.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/bf4997cc1b5dc61c891286f8bf4bddafb1edf09b30677f0c9fd3ed7338947f4c.png",
+    "sha256": "bf4997cc1b5dc61c891286f8bf4bddafb1edf09b30677f0c9fd3ed7338947f4c",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ede31eaa5fd18828976d88e781879493290817043db589a95caa08aff6a23012.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ede31eaa5fd18828976d88e781879493290817043db589a95caa08aff6a23012.png",
+    "sha256": "ede31eaa5fd18828976d88e781879493290817043db589a95caa08aff6a23012",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9f7d75bcd49dd0f7344e63b20771358f7a4b2cb78591ec50f8d754074aa9911a.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9f7d75bcd49dd0f7344e63b20771358f7a4b2cb78591ec50f8d754074aa9911a.png",
+    "sha256": "9f7d75bcd49dd0f7344e63b20771358f7a4b2cb78591ec50f8d754074aa9911a",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a0cfdd6538e09ab935db96db6ce4d39f0d83bd29e433e4516a417ddd7ee2fdf6.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a0cfdd6538e09ab935db96db6ce4d39f0d83bd29e433e4516a417ddd7ee2fdf6.png",
+    "sha256": "a0cfdd6538e09ab935db96db6ce4d39f0d83bd29e433e4516a417ddd7ee2fdf6",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6728c674d90838c9c541f3d8c0d9f7152332af3b32a572a589725620574dd398.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6728c674d90838c9c541f3d8c0d9f7152332af3b32a572a589725620574dd398.png",
+    "sha256": "6728c674d90838c9c541f3d8c0d9f7152332af3b32a572a589725620574dd398",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\60817dde2ab8f7eb782248a73c60038d83fe386200ceb88c54e1b466169d0ebf.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/60817dde2ab8f7eb782248a73c60038d83fe386200ceb88c54e1b466169d0ebf.png",
+    "sha256": "60817dde2ab8f7eb782248a73c60038d83fe386200ceb88c54e1b466169d0ebf",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0441ddcca68038b7a49073cb4984f1d064ca4b293dee63123e764292b323ed1f.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0441ddcca68038b7a49073cb4984f1d064ca4b293dee63123e764292b323ed1f.png",
+    "sha256": "0441ddcca68038b7a49073cb4984f1d064ca4b293dee63123e764292b323ed1f",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2a31277cdc44dec5ca1baf203027464e36728be5cc0149abcc822e3d9696894b.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2a31277cdc44dec5ca1baf203027464e36728be5cc0149abcc822e3d9696894b.png",
+    "sha256": "2a31277cdc44dec5ca1baf203027464e36728be5cc0149abcc822e3d9696894b",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2cc3b9e1b8f8f53c7d70cb8aec29623ad62542e8f8dfb623a275be3d0885d54f.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2cc3b9e1b8f8f53c7d70cb8aec29623ad62542e8f8dfb623a275be3d0885d54f.png",
+    "sha256": "2cc3b9e1b8f8f53c7d70cb8aec29623ad62542e8f8dfb623a275be3d0885d54f",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d3ac5ab5e023af2de6ece88c39e37413dc73704ad791cdbd131625954a3a1736.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d3ac5ab5e023af2de6ece88c39e37413dc73704ad791cdbd131625954a3a1736.png",
+    "sha256": "d3ac5ab5e023af2de6ece88c39e37413dc73704ad791cdbd131625954a3a1736",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d111beeda8fd6d06647095490d62528bd761e9db64f237145d60d1a62cea81d2.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d111beeda8fd6d06647095490d62528bd761e9db64f237145d60d1a62cea81d2.png",
+    "sha256": "d111beeda8fd6d06647095490d62528bd761e9db64f237145d60d1a62cea81d2",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5d1016389868502779b80eae043fd203c53d86622676f5b0d2b0e4353906912f.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5d1016389868502779b80eae043fd203c53d86622676f5b0d2b0e4353906912f.png",
+    "sha256": "5d1016389868502779b80eae043fd203c53d86622676f5b0d2b0e4353906912f",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3cdb8567052426203d66390d616cde64adb9229dd6cd7159fb487b26166f8b3f.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3cdb8567052426203d66390d616cde64adb9229dd6cd7159fb487b26166f8b3f.png",
+    "sha256": "3cdb8567052426203d66390d616cde64adb9229dd6cd7159fb487b26166f8b3f",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\877549fc50f95cb354ff24fc441d0e7c6b0788d5bdb1c99b0d383bb65d5a3d8d.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/877549fc50f95cb354ff24fc441d0e7c6b0788d5bdb1c99b0d383bb65d5a3d8d.png",
+    "sha256": "877549fc50f95cb354ff24fc441d0e7c6b0788d5bdb1c99b0d383bb65d5a3d8d",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d06be791bb2968b3d849f0a30602ff6ddbea7c8d5c78a4f0c65ee818a4bf0e78.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d06be791bb2968b3d849f0a30602ff6ddbea7c8d5c78a4f0c65ee818a4bf0e78.png",
+    "sha256": "d06be791bb2968b3d849f0a30602ff6ddbea7c8d5c78a4f0c65ee818a4bf0e78",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\751a46a0983b2ebb545753bbb9127e5677127045672c2ebe27aa561e9558c811.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/751a46a0983b2ebb545753bbb9127e5677127045672c2ebe27aa561e9558c811.png",
+    "sha256": "751a46a0983b2ebb545753bbb9127e5677127045672c2ebe27aa561e9558c811",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\309f03701e003ebda46a96a5043afa5d86b81fec6a2a459b99bc18462f8ba0b1.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/309f03701e003ebda46a96a5043afa5d86b81fec6a2a459b99bc18462f8ba0b1.png",
+    "sha256": "309f03701e003ebda46a96a5043afa5d86b81fec6a2a459b99bc18462f8ba0b1",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\323bb898193644b7aa02ed130e617e01db75e381fe57cabc4e08335fa5ce2836.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/323bb898193644b7aa02ed130e617e01db75e381fe57cabc4e08335fa5ce2836.png",
+    "sha256": "323bb898193644b7aa02ed130e617e01db75e381fe57cabc4e08335fa5ce2836",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\576f6d1981ec7699923e47c15c7b376f9d2ceed74d62550b9469f61e81d38981.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/576f6d1981ec7699923e47c15c7b376f9d2ceed74d62550b9469f61e81d38981.png",
+    "sha256": "576f6d1981ec7699923e47c15c7b376f9d2ceed74d62550b9469f61e81d38981",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5e8bb056e14ff86c0798b9140cc9f1b8c8c2e337ac2238c518aa3c083f6af66b.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5e8bb056e14ff86c0798b9140cc9f1b8c8c2e337ac2238c518aa3c083f6af66b.png",
+    "sha256": "5e8bb056e14ff86c0798b9140cc9f1b8c8c2e337ac2238c518aa3c083f6af66b",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d9b3bf53c9b8af7276b3fec112f9eb2282f9acb6f6104f4e501cff1219e98af7.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d9b3bf53c9b8af7276b3fec112f9eb2282f9acb6f6104f4e501cff1219e98af7.png",
+    "sha256": "d9b3bf53c9b8af7276b3fec112f9eb2282f9acb6f6104f4e501cff1219e98af7",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\0da2a18ca60a64ba7670bdb575508c2aa191c23b20667dbb65ccfb3efd294f70.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/0da2a18ca60a64ba7670bdb575508c2aa191c23b20667dbb65ccfb3efd294f70.png",
+    "sha256": "0da2a18ca60a64ba7670bdb575508c2aa191c23b20667dbb65ccfb3efd294f70",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6a1ac11ed8602a58045582ac4c248d993ce4b766b71bd0c3b4c2949eb99c5090.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6a1ac11ed8602a58045582ac4c248d993ce4b766b71bd0c3b4c2949eb99c5090.png",
+    "sha256": "6a1ac11ed8602a58045582ac4c248d993ce4b766b71bd0c3b4c2949eb99c5090",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9e209a8567e07068281f1e19c27e8da998349157da00d368e1b8efc34783f4fc.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9e209a8567e07068281f1e19c27e8da998349157da00d368e1b8efc34783f4fc.png",
+    "sha256": "9e209a8567e07068281f1e19c27e8da998349157da00d368e1b8efc34783f4fc",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3d618e3a7c46f0efd7baa6819c787f6155bb3f369f04439a37ff46e56eb2c5ae.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3d618e3a7c46f0efd7baa6819c787f6155bb3f369f04439a37ff46e56eb2c5ae.png",
+    "sha256": "3d618e3a7c46f0efd7baa6819c787f6155bb3f369f04439a37ff46e56eb2c5ae",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a45ddf8674de8a80f090ed15cfae5a52bae0a7c04abf3ad9b2dc2ec1f203e3f8.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a45ddf8674de8a80f090ed15cfae5a52bae0a7c04abf3ad9b2dc2ec1f203e3f8.png",
+    "sha256": "a45ddf8674de8a80f090ed15cfae5a52bae0a7c04abf3ad9b2dc2ec1f203e3f8",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2504ec44d8d06aea0be92a716902f97c10ffea30f388719f57fe5ee8390de361.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2504ec44d8d06aea0be92a716902f97c10ffea30f388719f57fe5ee8390de361.png",
+    "sha256": "2504ec44d8d06aea0be92a716902f97c10ffea30f388719f57fe5ee8390de361",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c05ae04aa7132568542e1561a14688a147521d3545f462234cbfd1218ed07183.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c05ae04aa7132568542e1561a14688a147521d3545f462234cbfd1218ed07183.png",
+    "sha256": "c05ae04aa7132568542e1561a14688a147521d3545f462234cbfd1218ed07183",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3a570a8d9b08ae6dab613ec9a48c9d990e7344eed41c00f9cedd1a3a2a6fcc10.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3a570a8d9b08ae6dab613ec9a48c9d990e7344eed41c00f9cedd1a3a2a6fcc10.png",
+    "sha256": "3a570a8d9b08ae6dab613ec9a48c9d990e7344eed41c00f9cedd1a3a2a6fcc10",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\99e0b08679421bc0742e34e6ca47c31eb2e9a44d8f6682c90aa579cc7e74ed65.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/99e0b08679421bc0742e34e6ca47c31eb2e9a44d8f6682c90aa579cc7e74ed65.png",
+    "sha256": "99e0b08679421bc0742e34e6ca47c31eb2e9a44d8f6682c90aa579cc7e74ed65",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\336b21f551e0c430400ec8adc523ef758929ab8f3104d9f88692ed293a54de11.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/336b21f551e0c430400ec8adc523ef758929ab8f3104d9f88692ed293a54de11.png",
+    "sha256": "336b21f551e0c430400ec8adc523ef758929ab8f3104d9f88692ed293a54de11",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1a1ce89b7d25c072c8dad82e4fe90ab6983f4ee5a333300fcb3dde9218e35d6d.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1a1ce89b7d25c072c8dad82e4fe90ab6983f4ee5a333300fcb3dde9218e35d6d.png",
+    "sha256": "1a1ce89b7d25c072c8dad82e4fe90ab6983f4ee5a333300fcb3dde9218e35d6d",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9a49100ee1875889348ffe9c45816603b7b449f6a9a0e4c9cbfb43a0066d1c24.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9a49100ee1875889348ffe9c45816603b7b449f6a9a0e4c9cbfb43a0066d1c24.png",
+    "sha256": "9a49100ee1875889348ffe9c45816603b7b449f6a9a0e4c9cbfb43a0066d1c24",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\430401834d1dc65d052ed4efe4e2e9855a06594a54b48a62e2142a45a7c28996.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/430401834d1dc65d052ed4efe4e2e9855a06594a54b48a62e2142a45a7c28996.png",
+    "sha256": "430401834d1dc65d052ed4efe4e2e9855a06594a54b48a62e2142a45a7c28996",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7983cfc6e045532ed998ef2657377bd7d888ec794d218a34c26868f32d3c645b.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7983cfc6e045532ed998ef2657377bd7d888ec794d218a34c26868f32d3c645b.png",
+    "sha256": "7983cfc6e045532ed998ef2657377bd7d888ec794d218a34c26868f32d3c645b",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3c88f115210603b3b0af29b91ccd19e84a024625b172ea4cfa3d100e8a33ca42.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3c88f115210603b3b0af29b91ccd19e84a024625b172ea4cfa3d100e8a33ca42.png",
+    "sha256": "3c88f115210603b3b0af29b91ccd19e84a024625b172ea4cfa3d100e8a33ca42",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b3e3971502c1b9cdf23c407f4679ace06422652a018d113f46e09a3e06fd6b28.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b3e3971502c1b9cdf23c407f4679ace06422652a018d113f46e09a3e06fd6b28.png",
+    "sha256": "b3e3971502c1b9cdf23c407f4679ace06422652a018d113f46e09a3e06fd6b28",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d996945ad6aa650dee14b2f4e277061d9ded01fc3e14208fd0e4d48ce3f49a1c.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d996945ad6aa650dee14b2f4e277061d9ded01fc3e14208fd0e4d48ce3f49a1c.png",
+    "sha256": "d996945ad6aa650dee14b2f4e277061d9ded01fc3e14208fd0e4d48ce3f49a1c",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e8565f2e37b6eb1ea8cf0ea455ebef31b52ec8b2d581a1a1b7c9f497a0923e35.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e8565f2e37b6eb1ea8cf0ea455ebef31b52ec8b2d581a1a1b7c9f497a0923e35.png",
+    "sha256": "e8565f2e37b6eb1ea8cf0ea455ebef31b52ec8b2d581a1a1b7c9f497a0923e35",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e4e960845c6abf44cdb74cb591a01b433d6b0f8d7efc98fec1a86a506942be80.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e4e960845c6abf44cdb74cb591a01b433d6b0f8d7efc98fec1a86a506942be80.png",
+    "sha256": "e4e960845c6abf44cdb74cb591a01b433d6b0f8d7efc98fec1a86a506942be80",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1ff3c6af892efcbfeec14d3d5a8a71d5099fc200e354a8b9a2330a049181a23a.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1ff3c6af892efcbfeec14d3d5a8a71d5099fc200e354a8b9a2330a049181a23a.png",
+    "sha256": "1ff3c6af892efcbfeec14d3d5a8a71d5099fc200e354a8b9a2330a049181a23a",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9381d26a7b45ff545e3dfc3eb29bb85c2d1167b725b8b70dd78e13dccc263538.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9381d26a7b45ff545e3dfc3eb29bb85c2d1167b725b8b70dd78e13dccc263538.png",
+    "sha256": "9381d26a7b45ff545e3dfc3eb29bb85c2d1167b725b8b70dd78e13dccc263538",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\38fb215fc1b1123ecc00726722fd83314c3f3442bc626d919c1ab49d675325ec.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/38fb215fc1b1123ecc00726722fd83314c3f3442bc626d919c1ab49d675325ec.png",
+    "sha256": "38fb215fc1b1123ecc00726722fd83314c3f3442bc626d919c1ab49d675325ec",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6636800f10466ef2cc0c1a417a1bfbdc089ee45d618965f4710fa489aa114f75.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6636800f10466ef2cc0c1a417a1bfbdc089ee45d618965f4710fa489aa114f75.png",
+    "sha256": "6636800f10466ef2cc0c1a417a1bfbdc089ee45d618965f4710fa489aa114f75",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\40007b0a07f29ff52280d03e91fb92dca9051c22288349b520421fa5a7aece29.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/40007b0a07f29ff52280d03e91fb92dca9051c22288349b520421fa5a7aece29.png",
+    "sha256": "40007b0a07f29ff52280d03e91fb92dca9051c22288349b520421fa5a7aece29",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b7b9dd709317f49bcc88115e08ecf73f84991d04995174cf7555ba8cda28d1be.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b7b9dd709317f49bcc88115e08ecf73f84991d04995174cf7555ba8cda28d1be.png",
+    "sha256": "b7b9dd709317f49bcc88115e08ecf73f84991d04995174cf7555ba8cda28d1be",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7bc17e7a3cd18d955502bf0e630d46aeaad4d91d99d272b692db866f4e1668b0.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7bc17e7a3cd18d955502bf0e630d46aeaad4d91d99d272b692db866f4e1668b0.png",
+    "sha256": "7bc17e7a3cd18d955502bf0e630d46aeaad4d91d99d272b692db866f4e1668b0",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\135147a3356601dcfecbe8f70cc907b7029a92b45745c4d0823d53c2c0b1f512.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/135147a3356601dcfecbe8f70cc907b7029a92b45745c4d0823d53c2c0b1f512.png",
+    "sha256": "135147a3356601dcfecbe8f70cc907b7029a92b45745c4d0823d53c2c0b1f512",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2fa95cf6f04496e463d4bfa914db6070fc59f42ad371d9f9747acd670aa87255.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2fa95cf6f04496e463d4bfa914db6070fc59f42ad371d9f9747acd670aa87255.png",
+    "sha256": "2fa95cf6f04496e463d4bfa914db6070fc59f42ad371d9f9747acd670aa87255",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\56cc0ef50ea4687f08e689f688a9fe27eef90626e2a2b1d0603c0c1c6f2a5374.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/56cc0ef50ea4687f08e689f688a9fe27eef90626e2a2b1d0603c0c1c6f2a5374.png",
+    "sha256": "56cc0ef50ea4687f08e689f688a9fe27eef90626e2a2b1d0603c0c1c6f2a5374",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\09df40da291a2151171cbcbb178ef66ef10ea78d031a3cc8e57df3084e400a05.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/09df40da291a2151171cbcbb178ef66ef10ea78d031a3cc8e57df3084e400a05.png",
+    "sha256": "09df40da291a2151171cbcbb178ef66ef10ea78d031a3cc8e57df3084e400a05",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b822d949157cb2675f8a7b53c49623d1a1b684097b1661239ca8c3e5bd39e964.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b822d949157cb2675f8a7b53c49623d1a1b684097b1661239ca8c3e5bd39e964.png",
+    "sha256": "b822d949157cb2675f8a7b53c49623d1a1b684097b1661239ca8c3e5bd39e964",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\12740bbf2389ac4ac68b8b033cef6900ec15ae5fae311d8bc4befe4074458151.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/12740bbf2389ac4ac68b8b033cef6900ec15ae5fae311d8bc4befe4074458151.png",
+    "sha256": "12740bbf2389ac4ac68b8b033cef6900ec15ae5fae311d8bc4befe4074458151",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\147c2b8bd3d3067792e888267f1df97e130d1865b371820d194b8877c835b15b.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/147c2b8bd3d3067792e888267f1df97e130d1865b371820d194b8877c835b15b.png",
+    "sha256": "147c2b8bd3d3067792e888267f1df97e130d1865b371820d194b8877c835b15b",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2109ef67302a126d21973b9db9b4e01f9a08d4dee0cafe2f8aeb5af518b38b19.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2109ef67302a126d21973b9db9b4e01f9a08d4dee0cafe2f8aeb5af518b38b19.png",
+    "sha256": "2109ef67302a126d21973b9db9b4e01f9a08d4dee0cafe2f8aeb5af518b38b19",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7dbd8b3a758ccd42e3efc01ea8faa7185be12afb22ae5c9c439f624b9b27d589.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7dbd8b3a758ccd42e3efc01ea8faa7185be12afb22ae5c9c439f624b9b27d589.png",
+    "sha256": "7dbd8b3a758ccd42e3efc01ea8faa7185be12afb22ae5c9c439f624b9b27d589",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b971b071673f8e276ff909479819d2e3d67841f5457ae9b668f0f7af5013454a.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b971b071673f8e276ff909479819d2e3d67841f5457ae9b668f0f7af5013454a.png",
+    "sha256": "b971b071673f8e276ff909479819d2e3d67841f5457ae9b668f0f7af5013454a",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\97833f4da9e31d017b6e5aea5d2b813f657e45efd585cac84a0df220a64ef261.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/97833f4da9e31d017b6e5aea5d2b813f657e45efd585cac84a0df220a64ef261.png",
+    "sha256": "97833f4da9e31d017b6e5aea5d2b813f657e45efd585cac84a0df220a64ef261",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\855491f7f53e2d283ebbc67b3ac4e38a324b85261f4e412384be0331d63741ae.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/855491f7f53e2d283ebbc67b3ac4e38a324b85261f4e412384be0331d63741ae.png",
+    "sha256": "855491f7f53e2d283ebbc67b3ac4e38a324b85261f4e412384be0331d63741ae",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\dd738f6d4c83d013481e2ba0a9f17d0dd719a75f9105496b2df5ad99c3d83b83.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/dd738f6d4c83d013481e2ba0a9f17d0dd719a75f9105496b2df5ad99c3d83b83.png",
+    "sha256": "dd738f6d4c83d013481e2ba0a9f17d0dd719a75f9105496b2df5ad99c3d83b83",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a1a86fc2e83dd155efa7178dd7529626194a466fd9402b8a39021a8cb21e63ac.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a1a86fc2e83dd155efa7178dd7529626194a466fd9402b8a39021a8cb21e63ac.png",
+    "sha256": "a1a86fc2e83dd155efa7178dd7529626194a466fd9402b8a39021a8cb21e63ac",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\9a6f0a1c30420ee256c4b93bd7d2d3eb65b9527cca582304b2b8caeeb035c789.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/9a6f0a1c30420ee256c4b93bd7d2d3eb65b9527cca582304b2b8caeeb035c789.png",
+    "sha256": "9a6f0a1c30420ee256c4b93bd7d2d3eb65b9527cca582304b2b8caeeb035c789",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a13c1819a2386a1fafe9680b855c34ee22f8d5b537e7bb06f2e9d8e287de3607.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a13c1819a2386a1fafe9680b855c34ee22f8d5b537e7bb06f2e9d8e287de3607.png",
+    "sha256": "a13c1819a2386a1fafe9680b855c34ee22f8d5b537e7bb06f2e9d8e287de3607",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a0c1ead91a2cc65dda9746a8c099990b951d7306856b689c09c1ac65ec1172fb.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a0c1ead91a2cc65dda9746a8c099990b951d7306856b689c09c1ac65ec1172fb.png",
+    "sha256": "a0c1ead91a2cc65dda9746a8c099990b951d7306856b689c09c1ac65ec1172fb",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\8767fe4297536e7e5ed07cf5f7dd54e5108f55e0cd9380086fa8d311125a4aa0.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/8767fe4297536e7e5ed07cf5f7dd54e5108f55e0cd9380086fa8d311125a4aa0.png",
+    "sha256": "8767fe4297536e7e5ed07cf5f7dd54e5108f55e0cd9380086fa8d311125a4aa0",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ca888affafa94b53412c9d9db503cfe21a065e7ca285b8cda854cf9450b465cb.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ca888affafa94b53412c9d9db503cfe21a065e7ca285b8cda854cf9450b465cb.png",
+    "sha256": "ca888affafa94b53412c9d9db503cfe21a065e7ca285b8cda854cf9450b465cb",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\1fbb4386e56a2f5eefef51b2f4708e3a5a7fb08ea35bae98df8a68bf1abde638.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/1fbb4386e56a2f5eefef51b2f4708e3a5a7fb08ea35bae98df8a68bf1abde638.png",
+    "sha256": "1fbb4386e56a2f5eefef51b2f4708e3a5a7fb08ea35bae98df8a68bf1abde638",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\8d9a59e505f73db32fb45fcab502f58ce86bb648f77f3c7a6709bb6e7df5ca48.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/8d9a59e505f73db32fb45fcab502f58ce86bb648f77f3c7a6709bb6e7df5ca48.png",
+    "sha256": "8d9a59e505f73db32fb45fcab502f58ce86bb648f77f3c7a6709bb6e7df5ca48",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\035a054a94b5c1946f8f5d6faf8f278c11d16ea925661e21e85705b2b064cda6.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/035a054a94b5c1946f8f5d6faf8f278c11d16ea925661e21e85705b2b064cda6.png",
+    "sha256": "035a054a94b5c1946f8f5d6faf8f278c11d16ea925661e21e85705b2b064cda6",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\64e70fb5e298c73383fcac311eebdc382a3b3d614a775fbe1c3ebe37dcc606de.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/64e70fb5e298c73383fcac311eebdc382a3b3d614a775fbe1c3ebe37dcc606de.png",
+    "sha256": "64e70fb5e298c73383fcac311eebdc382a3b3d614a775fbe1c3ebe37dcc606de",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3e63c46627e80f1ae5ad69b39d6b4585b61875233112a752073d05c1e79d962a.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3e63c46627e80f1ae5ad69b39d6b4585b61875233112a752073d05c1e79d962a.png",
+    "sha256": "3e63c46627e80f1ae5ad69b39d6b4585b61875233112a752073d05c1e79d962a",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\c843dc2d8932a379880db23f7fe1190cb52ce961e539e7d92aa6b6c0c0685856.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/c843dc2d8932a379880db23f7fe1190cb52ce961e539e7d92aa6b6c0c0685856.png",
+    "sha256": "c843dc2d8932a379880db23f7fe1190cb52ce961e539e7d92aa6b6c0c0685856",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\f5970c341da991d569e12af821f6ae143f92be4a69a9915821e8135f3de138d3.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/f5970c341da991d569e12af821f6ae143f92be4a69a9915821e8135f3de138d3.png",
+    "sha256": "f5970c341da991d569e12af821f6ae143f92be4a69a9915821e8135f3de138d3",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\efdc88b16311e4816ce15bac6204a49f88a7d7878215996e68e1d42e5459ec76.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/efdc88b16311e4816ce15bac6204a49f88a7d7878215996e68e1d42e5459ec76.png",
+    "sha256": "efdc88b16311e4816ce15bac6204a49f88a7d7878215996e68e1d42e5459ec76",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b4b4595dc0f5a438ae42576b4cbd19ce27da8a3e191404d7c65262b14895cdab.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b4b4595dc0f5a438ae42576b4cbd19ce27da8a3e191404d7c65262b14895cdab.png",
+    "sha256": "b4b4595dc0f5a438ae42576b4cbd19ce27da8a3e191404d7c65262b14895cdab",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2d8bd008e3ab023ead70276a54d062605f6b631b11b1b07a3d8ed0853b23fa85.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2d8bd008e3ab023ead70276a54d062605f6b631b11b1b07a3d8ed0853b23fa85.png",
+    "sha256": "2d8bd008e3ab023ead70276a54d062605f6b631b11b1b07a3d8ed0853b23fa85",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\988cd444344ccf0851b4d59e10bcdee65e6344ffd9affc5c80acdcfcf0964130.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/988cd444344ccf0851b4d59e10bcdee65e6344ffd9affc5c80acdcfcf0964130.png",
+    "sha256": "988cd444344ccf0851b4d59e10bcdee65e6344ffd9affc5c80acdcfcf0964130",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6e32379bb874b80ab2910a029550f7ed9d74fff743a382c1476942c9f275735c.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6e32379bb874b80ab2910a029550f7ed9d74fff743a382c1476942c9f275735c.png",
+    "sha256": "6e32379bb874b80ab2910a029550f7ed9d74fff743a382c1476942c9f275735c",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a5458971428461c403eb8afeec7e94a0fb4482ddfdd4c285eed4d8a30d2905d3.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a5458971428461c403eb8afeec7e94a0fb4482ddfdd4c285eed4d8a30d2905d3.png",
+    "sha256": "a5458971428461c403eb8afeec7e94a0fb4482ddfdd4c285eed4d8a30d2905d3",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\04ae01fa069a443c96b6d3bffabc90bdc6181390e4c3d7a88c681f178845a1bd.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/04ae01fa069a443c96b6d3bffabc90bdc6181390e4c3d7a88c681f178845a1bd.png",
+    "sha256": "04ae01fa069a443c96b6d3bffabc90bdc6181390e4c3d7a88c681f178845a1bd",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\801cbef48473cb1c442da12c4e39410914b4e03dd046861064a53c5726e22313.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/801cbef48473cb1c442da12c4e39410914b4e03dd046861064a53c5726e22313.png",
+    "sha256": "801cbef48473cb1c442da12c4e39410914b4e03dd046861064a53c5726e22313",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e1f06e3d87b5b1cdf66446db7167d8a7c8b7758cf0a7f610f41672ee1c596f02.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e1f06e3d87b5b1cdf66446db7167d8a7c8b7758cf0a7f610f41672ee1c596f02.png",
+    "sha256": "e1f06e3d87b5b1cdf66446db7167d8a7c8b7758cf0a7f610f41672ee1c596f02",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\49424ad76e2f6ce725435d59bcf308fb32c5c85bd2d0da0c1ee24161e39240b5.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/49424ad76e2f6ce725435d59bcf308fb32c5c85bd2d0da0c1ee24161e39240b5.png",
+    "sha256": "49424ad76e2f6ce725435d59bcf308fb32c5c85bd2d0da0c1ee24161e39240b5",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\6586484ddde71e52873528e8f1e064ec61d24ed432661dc2e85034aaf126040a.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/6586484ddde71e52873528e8f1e064ec61d24ed432661dc2e85034aaf126040a.png",
+    "sha256": "6586484ddde71e52873528e8f1e064ec61d24ed432661dc2e85034aaf126040a",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\5310cc2b64466a323806b50bc93b17be7a580705b1cb3a200d2e08a7ee2f65df.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/5310cc2b64466a323806b50bc93b17be7a580705b1cb3a200d2e08a7ee2f65df.png",
+    "sha256": "5310cc2b64466a323806b50bc93b17be7a580705b1cb3a200d2e08a7ee2f65df",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\d9fb721ea83c02617f8f9d277bd8e7f17f775db371fce837f8e870aee9768973.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/d9fb721ea83c02617f8f9d277bd8e7f17f775db371fce837f8e870aee9768973.png",
+    "sha256": "d9fb721ea83c02617f8f9d277bd8e7f17f775db371fce837f8e870aee9768973",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\226dcf6f9a62d55281120c38b1efaf20f7ab439fc1f938bb376eec15d8a2dc97.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/226dcf6f9a62d55281120c38b1efaf20f7ab439fc1f938bb376eec15d8a2dc97.png",
+    "sha256": "226dcf6f9a62d55281120c38b1efaf20f7ab439fc1f938bb376eec15d8a2dc97",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2fb42e70618a707b056cf7c7296a46d3add07c48c101381d5f7972477b091ea9.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2fb42e70618a707b056cf7c7296a46d3add07c48c101381d5f7972477b091ea9.png",
+    "sha256": "2fb42e70618a707b056cf7c7296a46d3add07c48c101381d5f7972477b091ea9",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\566273fceecd1304a7da0a56b4a5b1b6de11210583447740558114e1b7bbb18a.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/566273fceecd1304a7da0a56b4a5b1b6de11210583447740558114e1b7bbb18a.png",
+    "sha256": "566273fceecd1304a7da0a56b4a5b1b6de11210583447740558114e1b7bbb18a",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\8fd1b092cf21a31ac909284535105b2ae50c2dafd0fb544bc8b414723797dc89.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/8fd1b092cf21a31ac909284535105b2ae50c2dafd0fb544bc8b414723797dc89.png",
+    "sha256": "8fd1b092cf21a31ac909284535105b2ae50c2dafd0fb544bc8b414723797dc89",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\ed8d2fc6884d0edf7aa790401dd704caf70d38036c8cfb8487d7d70a35587ca8.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/ed8d2fc6884d0edf7aa790401dd704caf70d38036c8cfb8487d7d70a35587ca8.png",
+    "sha256": "ed8d2fc6884d0edf7aa790401dd704caf70d38036c8cfb8487d7d70a35587ca8",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a8bee9f554359e63ae0568f25824f2e4f856732d49216d8105f38d8b06288fcf.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a8bee9f554359e63ae0568f25824f2e4f856732d49216d8105f38d8b06288fcf.png",
+    "sha256": "a8bee9f554359e63ae0568f25824f2e4f856732d49216d8105f38d8b06288fcf",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\4bea0161069932489dddb3f7723489c50e540eb85da555cbdb36b58292b19142.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/4bea0161069932489dddb3f7723489c50e540eb85da555cbdb36b58292b19142.png",
+    "sha256": "4bea0161069932489dddb3f7723489c50e540eb85da555cbdb36b58292b19142",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\b3be2077b1d0d073b7dcfb75048c7e2af33a1e508d5b3933e14a966f2d6622b9.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/b3be2077b1d0d073b7dcfb75048c7e2af33a1e508d5b3933e14a966f2d6622b9.png",
+    "sha256": "b3be2077b1d0d073b7dcfb75048c7e2af33a1e508d5b3933e14a966f2d6622b9",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\90a47350ed972536cd40bb1cb6601357dc7e74da116207f40f47e77e3da8c6f9.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/90a47350ed972536cd40bb1cb6601357dc7e74da116207f40f47e77e3da8c6f9.png",
+    "sha256": "90a47350ed972536cd40bb1cb6601357dc7e74da116207f40f47e77e3da8c6f9",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e04102758383825389b00b5e2c75fd7fd7bb8abe8eae53f83a36dfe437915611.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e04102758383825389b00b5e2c75fd7fd7bb8abe8eae53f83a36dfe437915611.png",
+    "sha256": "e04102758383825389b00b5e2c75fd7fd7bb8abe8eae53f83a36dfe437915611",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\e12947cea25dcd80345a3176d2228c0003b6c0fc65b4673f45be2e32a9566f2e.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/e12947cea25dcd80345a3176d2228c0003b6c0fc65b4673f45be2e32a9566f2e.png",
+    "sha256": "e12947cea25dcd80345a3176d2228c0003b6c0fc65b4673f45be2e32a9566f2e",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\70c3c30d1817c085eef2eb8c04605cfe7ca1815c85d28abbb004192291e01944.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/70c3c30d1817c085eef2eb8c04605cfe7ca1815c85d28abbb004192291e01944.png",
+    "sha256": "70c3c30d1817c085eef2eb8c04605cfe7ca1815c85d28abbb004192291e01944",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\2a05c4660a320c1e3211f7d35c3cd5bde08c2b06695c5814e2f8490495f64720.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/2a05c4660a320c1e3211f7d35c3cd5bde08c2b06695c5814e2f8490495f64720.png",
+    "sha256": "2a05c4660a320c1e3211f7d35c3cd5bde08c2b06695c5814e2f8490495f64720",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\57e2a091f15109f159bd29a2d2d5c0620bda758083491cc667d16804420dafac.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/57e2a091f15109f159bd29a2d2d5c0620bda758083491cc667d16804420dafac.png",
+    "sha256": "57e2a091f15109f159bd29a2d2d5c0620bda758083491cc667d16804420dafac",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\dbeb8c673fe1156df430612d40fdd24ca1883b2eaa87a8d5fe49f9fb9045649e.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/dbeb8c673fe1156df430612d40fdd24ca1883b2eaa87a8d5fe49f9fb9045649e.png",
+    "sha256": "dbeb8c673fe1156df430612d40fdd24ca1883b2eaa87a8d5fe49f9fb9045649e",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\7eb5efbb4f9c18f6486ce20fb144cba006e836d0929f29060554d745c21583ad.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/7eb5efbb4f9c18f6486ce20fb144cba006e836d0929f29060554d745c21583ad.png",
+    "sha256": "7eb5efbb4f9c18f6486ce20fb144cba006e836d0929f29060554d745c21583ad",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\50719379f8401f7aea34c2ba3432862d661ab5d70a8aa37b8b2772c4ae768d30.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/50719379f8401f7aea34c2ba3432862d661ab5d70a8aa37b8b2772c4ae768d30.png",
+    "sha256": "50719379f8401f7aea34c2ba3432862d661ab5d70a8aa37b8b2772c4ae768d30",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\a24f7b59d4fd5e2de439bd37f8aa1795535118751c2a298b4b70bea860459a98.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/a24f7b59d4fd5e2de439bd37f8aa1795535118751c2a298b4b70bea860459a98.png",
+    "sha256": "a24f7b59d4fd5e2de439bd37f8aa1795535118751c2a298b4b70bea860459a98",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\images\\3222395fb01dc9b103a3b55e0d3610c0b22fd7431b793e56271f5235f1c108f6.png",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/images/3222395fb01dc9b103a3b55e0d3610c0b22fd7431b793e56271f5235f1c108f6.png",
+    "sha256": "3222395fb01dc9b103a3b55e0d3610c0b22fd7431b793e56271f5235f1c108f6",
+    "mime": "image/png"
+  },
+  {
+    "local": "runs\\gemini_product_v4_expanded_review_20261117\\dataset\\train.jsonl",
+    "uri": "gs://labellens-spatial-thinker-512218-b0/product-extraction/20261117-v4-expanded-reviewed399-candidate/train.jsonl",
+    "sha256": "05167fa044993baae22a47f3107cd7e33fca02c885f002c899b3cc155793d475",
+    "mime": "application/jsonl"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "LABELLENS_BASE_MODEL": "gemini-3.5-flash",
+  "LABELLENS_TUNED_MODEL": "projects/1056598944825/locations/us/endpoints/6152796700290318336",
+  "GOOGLE_CLOUD_LOCATION": "global"
+}

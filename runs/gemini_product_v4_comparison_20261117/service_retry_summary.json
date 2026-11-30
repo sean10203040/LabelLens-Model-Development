@@ -1,0 +1,389 @@
+{
+  "base": {
+    "first_attempt": {
+      "examples": 155,
+      "valid_response_rate": 0.8903225806451613,
+      "all_field_accuracy": 0.16129032258064516,
+      "fields": {
+        "product_name": {
+          "correct": 57,
+          "tp": 38,
+          "fp": 78,
+          "fn": 91,
+          "accuracy": 0.36774193548387096,
+          "precision": 0.3275862068965517,
+          "recall": 0.29457364341085274
+        },
+        "brand": {
+          "correct": 94,
+          "tp": 74,
+          "fp": 36,
+          "fn": 43,
+          "accuracy": 0.6064516129032258,
+          "precision": 0.6727272727272727,
+          "recall": 0.6324786324786325
+        },
+        "size": {
+          "correct": 93,
+          "tp": 35,
+          "fp": 44,
+          "fn": 47,
+          "accuracy": 0.6,
+          "precision": 0.4430379746835443,
+          "recall": 0.4268292682926829
+        },
+        "best_by": {
+          "correct": 109,
+          "tp": 5,
+          "fp": 29,
+          "fn": 27,
+          "accuracy": 0.7032258064516129,
+          "precision": 0.14705882352941177,
+          "recall": 0.15625
+        }
+      },
+      "absent_reference_fields": 260,
+      "unsupported_value_rate_on_absent_fields": 0.12307692307692308,
+      "latency_median_ms": 3475.9566000429913,
+      "unknown_product_examples": 26,
+      "false_identification_rate_when_unknown": 0.15384615384615385,
+      "buckets": {
+        "high": {
+          "count": 106,
+          "all_field_accuracy": 0.12264150943396226
+        },
+        "low": {
+          "count": 10,
+          "all_field_accuracy": 0.8
+        },
+        "medium": {
+          "count": 22,
+          "all_field_accuracy": 0.18181818181818182
+        }
+      }
+    },
+    "after_service_retries": {
+      "examples": 155,
+      "valid_response_rate": 0.9612903225806452,
+      "all_field_accuracy": 0.16774193548387098,
+      "fields": {
+        "product_name": {
+          "correct": 59,
+          "tp": 40,
+          "fp": 87,
+          "fn": 89,
+          "accuracy": 0.38064516129032255,
+          "precision": 0.31496062992125984,
+          "recall": 0.31007751937984496
+        },
+        "brand": {
+          "correct": 101,
+          "tp": 79,
+          "fp": 40,
+          "fn": 38,
+          "accuracy": 0.6516129032258065,
+          "precision": 0.6638655462184874,
+          "recall": 0.6752136752136753
+        },
+        "size": {
+          "correct": 102,
+          "tp": 39,
+          "fp": 46,
+          "fn": 43,
+          "accuracy": 0.6580645161290323,
+          "precision": 0.4588235294117647,
+          "recall": 0.47560975609756095
+        },
+        "best_by": {
+          "correct": 118,
+          "tp": 5,
+          "fp": 31,
+          "fn": 27,
+          "accuracy": 0.7612903225806451,
+          "precision": 0.1388888888888889,
+          "recall": 0.15625
+        }
+      },
+      "absent_reference_fields": 260,
+      "unsupported_value_rate_on_absent_fields": 0.1346153846153846,
+      "latency_median_ms": 3674.450100050308,
+      "unknown_product_examples": 26,
+      "false_identification_rate_when_unknown": 0.19230769230769232,
+      "buckets": {
+        "high": {
+          "count": 117,
+          "all_field_accuracy": 0.11965811965811966
+        },
+        "low": {
+          "count": 10,
+          "all_field_accuracy": 0.8
+        },
+        "medium": {
+          "count": 22,
+          "all_field_accuracy": 0.18181818181818182
+        }
+      }
+    },
+    "first_attempt_service_errors": 12,
+    "remaining_service_errors": 0,
+    "additional_model_calls": 12
+  },
+  "tuned287": {
+    "first_attempt": {
+      "examples": 155,
+      "valid_response_rate": 0.6967741935483871,
+      "all_field_accuracy": 0.21935483870967742,
+      "fields": {
+        "product_name": {
+          "correct": 62,
+          "tp": 41,
+          "fp": 41,
+          "fn": 88,
+          "accuracy": 0.4,
+          "precision": 0.5,
+          "recall": 0.3178294573643411
+        },
+        "brand": {
+          "correct": 77,
+          "tp": 52,
+          "fp": 25,
+          "fn": 65,
+          "accuracy": 0.4967741935483871,
+          "precision": 0.6753246753246753,
+          "recall": 0.4444444444444444
+        },
+        "size": {
+          "correct": 89,
+          "tp": 31,
+          "fp": 18,
+          "fn": 51,
+          "accuracy": 0.5741935483870968,
+          "precision": 0.6326530612244898,
+          "recall": 0.3780487804878049
+        },
+        "best_by": {
+          "correct": 89,
+          "tp": 5,
+          "fp": 17,
+          "fn": 27,
+          "accuracy": 0.5741935483870968,
+          "precision": 0.22727272727272727,
+          "recall": 0.15625
+        }
+      },
+      "absent_reference_fields": 260,
+      "unsupported_value_rate_on_absent_fields": 0.08461538461538462,
+      "latency_median_ms": 2381.8368000211194,
+      "unknown_product_examples": 26,
+      "false_identification_rate_when_unknown": 0.07692307692307693,
+      "buckets": {
+        "high": {
+          "count": 72,
+          "all_field_accuracy": 0.2361111111111111
+        },
+        "medium": {
+          "count": 20,
+          "all_field_accuracy": 0.3
+        },
+        "low": {
+          "count": 16,
+          "all_field_accuracy": 0.6875
+        }
+      }
+    },
+    "after_service_retries": {
+      "examples": 155,
+      "valid_response_rate": 0.6967741935483871,
+      "all_field_accuracy": 0.21935483870967742,
+      "fields": {
+        "product_name": {
+          "correct": 62,
+          "tp": 41,
+          "fp": 41,
+          "fn": 88,
+          "accuracy": 0.4,
+          "precision": 0.5,
+          "recall": 0.3178294573643411
+        },
+        "brand": {
+          "correct": 77,
+          "tp": 52,
+          "fp": 25,
+          "fn": 65,
+          "accuracy": 0.4967741935483871,
+          "precision": 0.6753246753246753,
+          "recall": 0.4444444444444444
+        },
+        "size": {
+          "correct": 89,
+          "tp": 31,
+          "fp": 18,
+          "fn": 51,
+          "accuracy": 0.5741935483870968,
+          "precision": 0.6326530612244898,
+          "recall": 0.3780487804878049
+        },
+        "best_by": {
+          "correct": 89,
+          "tp": 5,
+          "fp": 17,
+          "fn": 27,
+          "accuracy": 0.5741935483870968,
+          "precision": 0.22727272727272727,
+          "recall": 0.15625
+        }
+      },
+      "absent_reference_fields": 260,
+      "unsupported_value_rate_on_absent_fields": 0.08461538461538462,
+      "latency_median_ms": 2381.8368000211194,
+      "unknown_product_examples": 26,
+      "false_identification_rate_when_unknown": 0.07692307692307693,
+      "buckets": {
+        "high": {
+          "count": 72,
+          "all_field_accuracy": 0.2361111111111111
+        },
+        "medium": {
+          "count": 20,
+          "all_field_accuracy": 0.3
+        },
+        "low": {
+          "count": 16,
+          "all_field_accuracy": 0.6875
+        }
+      }
+    },
+    "first_attempt_service_errors": 0,
+    "remaining_service_errors": 0,
+    "additional_model_calls": 0
+  },
+  "tuned399": {
+    "first_attempt": {
+      "examples": 155,
+      "valid_response_rate": 0.8903225806451613,
+      "all_field_accuracy": 0.2709677419354839,
+      "fields": {
+        "product_name": {
+          "correct": 73,
+          "tp": 47,
+          "fp": 44,
+          "fn": 82,
+          "accuracy": 0.47096774193548385,
+          "precision": 0.5164835164835165,
+          "recall": 0.3643410852713178
+        },
+        "brand": {
+          "correct": 99,
+          "tp": 66,
+          "fp": 25,
+          "fn": 51,
+          "accuracy": 0.6387096774193548,
+          "precision": 0.7252747252747253,
+          "recall": 0.5641025641025641
+        },
+        "size": {
+          "correct": 119,
+          "tp": 55,
+          "fp": 17,
+          "fn": 27,
+          "accuracy": 0.7677419354838709,
+          "precision": 0.7638888888888888,
+          "recall": 0.6707317073170732
+        },
+        "best_by": {
+          "correct": 113,
+          "tp": 7,
+          "fp": 19,
+          "fn": 25,
+          "accuracy": 0.7290322580645161,
+          "precision": 0.2692307692307692,
+          "recall": 0.21875
+        }
+      },
+      "absent_reference_fields": 260,
+      "unsupported_value_rate_on_absent_fields": 0.04230769230769231,
+      "latency_median_ms": 1810.7804999453947,
+      "unknown_product_examples": 26,
+      "false_identification_rate_when_unknown": 0.0,
+      "buckets": {
+        "high": {
+          "count": 90,
+          "all_field_accuracy": 0.2777777777777778
+        },
+        "low": {
+          "count": 35,
+          "all_field_accuracy": 0.42857142857142855
+        },
+        "medium": {
+          "count": 13,
+          "all_field_accuracy": 0.15384615384615385
+        }
+      }
+    },
+    "after_service_retries": {
+      "examples": 155,
+      "valid_response_rate": 0.8903225806451613,
+      "all_field_accuracy": 0.2709677419354839,
+      "fields": {
+        "product_name": {
+          "correct": 73,
+          "tp": 47,
+          "fp": 44,
+          "fn": 82,
+          "accuracy": 0.47096774193548385,
+          "precision": 0.5164835164835165,
+          "recall": 0.3643410852713178
+        },
+        "brand": {
+          "correct": 99,
+          "tp": 66,
+          "fp": 25,
+          "fn": 51,
+          "accuracy": 0.6387096774193548,
+          "precision": 0.7252747252747253,
+          "recall": 0.5641025641025641
+        },
+        "size": {
+          "correct": 119,
+          "tp": 55,
+          "fp": 17,
+          "fn": 27,
+          "accuracy": 0.7677419354838709,
+          "precision": 0.7638888888888888,
+          "recall": 0.6707317073170732
+        },
+        "best_by": {
+          "correct": 113,
+          "tp": 7,
+          "fp": 19,
+          "fn": 25,
+          "accuracy": 0.7290322580645161,
+          "precision": 0.2692307692307692,
+          "recall": 0.21875
+        }
+      },
+      "absent_reference_fields": 260,
+      "unsupported_value_rate_on_absent_fields": 0.04230769230769231,
+      "latency_median_ms": 1810.7804999453947,
+      "unknown_product_examples": 26,
+      "false_identification_rate_when_unknown": 0.0,
+      "buckets": {
+        "high": {
+          "count": 90,
+          "all_field_accuracy": 0.2777777777777778
+        },
+        "low": {
+          "count": 35,
+          "all_field_accuracy": 0.42857142857142855
+        },
+        "medium": {
+          "count": 13,
+          "all_field_accuracy": 0.15384615384615385
+        }
+      }
+    },
+    "first_attempt_service_errors": 0,
+    "remaining_service_errors": 0,
+    "additional_model_calls": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "projects/1056598944825/locations/us/endpoints/2142341232116891648",
+  "location": "us",
+  "prompt_version": "labellens-evidence-v4-candidate",
+  "instruction_sha256": "e35db44756b292aeb34aeea30b704a2d6e8ffd14a0b0138aee5455eae14980df",
+  "records_sha256": "545847ae7c7521978ebecf5100776f9a3a4b26635cd91eab82b1265b36910f04",
+  "split": "validation",
+  "generation_settings": {
+    "temperature": 0,
+    "max_output_tokens": 1600,
+    "media_resolution": "MEDIA_RESOLUTION_HIGH",
+    "thinking_config": {
+      "thinking_level": "MINIMAL"
+    }
+  }
+}

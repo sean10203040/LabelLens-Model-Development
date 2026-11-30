@@ -1,0 +1,105 @@
+{
+  "archive": "C:\\Users\\seanf\\OneDrive\\Desktop\\CS663 Project 2\\Dataset\\LabelLens Dataset — November 13, 2026-20261113T230228Z-1-001.zip",
+  "nested_archives": [
+    {
+      "name": "LabelLens_Images_held_out_01.zip",
+      "files": 79,
+      "extensions": {
+        ".jpg": 79
+      },
+      "annotation_candidates": []
+    },
+    {
+      "name": "00_LabelLens_Manifests_and_Schema.zip",
+      "files": 20,
+      "extensions": {
+        ".jsonl": 10,
+        ".json": 5,
+        ".txt": 2,
+        ".md": 3
+      },
+      "annotation_candidates": []
+    },
+    {
+      "name": "LabelLens_Images_validation_01.zip",
+      "files": 155,
+      "extensions": {
+        ".jpg": 155
+      },
+      "annotation_candidates": []
+    },
+    {
+      "name": "LabelLens_Images_train_02.zip",
+      "files": 324,
+      "extensions": {
+        ".jpg": 324
+      },
+      "annotation_candidates": []
+    },
+    {
+      "name": "LabelLens_Images_train_03.zip",
+      "files": 305,
+      "extensions": {
+        ".jpg": 93,
+        ".png": 212
+      },
+      "annotation_candidates": []
+    },
+    {
+      "name": "LabelLens_Images_train_01.zip",
+      "files": 443,
+      "extensions": {
+        ".jpg": 443
+      },
+      "annotation_candidates": []
+    }
+  ],
+  "detector_annotation_candidates": [],
+  "test_manifests": {
+    "manifests/held_out.jsonl": {
+      "rows": 86,
+      "images": 79,
+      "fields": [
+        "condition",
+        "id",
+        "image",
+        "image_sha256",
+        "local_retake",
+        "ocr_text",
+        "product_family",
+        "request_id",
+        "stage_failure",
+        "target"
+      ],
+      "target_fields": [
+        "best_by",
+        "brand",
+        "product_name",
+        "size"
+      ]
+    },
+    "manifests/ocr_stress.jsonl": {
+      "rows": 30,
+      "images": 30,
+      "fields": [
+        "condition",
+        "id",
+        "image",
+        "image_sha256",
+        "local_retake",
+        "ocr_text",
+        "product_family",
+        "request_id",
+        "stage_failure",
+        "stress_field",
+        "target"
+      ],
+      "target_fields": [
+        "best_by",
+        "brand",
+        "product_name",
+        "size"
+      ]
+    }
+  }
+}

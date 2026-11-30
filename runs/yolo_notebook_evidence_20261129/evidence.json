@@ -1,0 +1,89 @@
+{
+  "source_notebook": "C:\\Users\\seanf\\Downloads\\LabelLens_Project2_Training.ipynb",
+  "source_notebook_sha256": "58e37a88ed9ec4a1beed821030fa5df6994ba8d1ecfd14a45cfa031527737625",
+  "run_name": "detector_20261109_221929_824895",
+  "epochs_completed": 52,
+  "planned_epochs": 70,
+  "selected_epoch": 32,
+  "early_stopping_patience": 20,
+  "training_elapsed_hours": 0.301,
+  "gpu": "Tesla T4",
+  "class": "product_name",
+  "training_image_size": 640,
+  "training_batch_size": 8,
+  "training_split": 268,
+  "validation_split": 62,
+  "legacy_test_split": 53,
+  "validation_instances": 65,
+  "archive_images": 431,
+  "archive_labels": 443,
+  "orphan_labels": 12,
+  "excluded_training_drawings": 48,
+  "dataset_archive_sha256": "0c452db139896e69896b1e1ef18bb22b04559f178f54783bb61028e10c74e332",
+  "validation_rerun": {
+    "precision_console_rounded": 0.707,
+    "recall_console_rounded": 0.677,
+    "map50": 0.7474335133105519,
+    "map50_95": 0.36237859032704234
+  },
+  "test_evaluated": false,
+  "test_reason": "RUN_LEGACY_TEST=False and the saved test cell has no execution output.",
+  "export": {
+    "completed": true,
+    "format": "LiteRT",
+    "image_size": 320,
+    "notebook_output_path": "/content/labellens_android_export/best.tflite",
+    "console_size_mb": 12.2
+  },
+  "packaged_model": {
+    "path": "app\\src\\main\\assets\\best.tflite",
+    "bytes": 12180344,
+    "sha256": "aefab54aafa58abfab3383ec2ba26f77879973c03e4ec18d50698db1e94bfbd9",
+    "matches_notebook_export_verified": false
+  },
+  "figures": [
+    {
+      "filename": "notebook_figure_01.png",
+      "notebook_cell": 14,
+      "output_index": 1
+    },
+    {
+      "filename": "notebook_figure_02.png",
+      "notebook_cell": 14,
+      "output_index": 2
+    },
+    {
+      "filename": "notebook_figure_03.png",
+      "notebook_cell": 14,
+      "output_index": 3
+    },
+    {
+      "filename": "notebook_figure_04.png",
+      "notebook_cell": 14,
+      "output_index": 4
+    },
+    {
+      "filename": "notebook_figure_05.png",
+      "notebook_cell": 14,
+      "output_index": 5
+    },
+    {
+      "filename": "notebook_figure_06.png",
+      "notebook_cell": 14,
+      "output_index": 6
+    },
+    {
+      "filename": "notebook_figure_07.png",
+      "notebook_cell": 14,
+      "output_index": 7
+    }
+  ],
+  "epoch_metrics_precision": "Derived from rounded saved console rows, not the original results.csv. The embedded results plot preserves the notebook image.",
+  "limitations": [
+    "Original checkpoint/results ZIP not located locally.",
+    "Legacy detector test split was not run and may have historical exposure.",
+    "No completed fresh unseen-product detector test is claimed.",
+    "The notebook export and packaged model lack a verified matching checksum.",
+    "Saved notebook evidence is not a new reproduction of the Colab training run."
+  ]
+}

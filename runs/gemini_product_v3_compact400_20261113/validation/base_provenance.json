@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.5-flash",
+  "location": "global",
+  "prompt_version": "labellens-evidence-v3",
+  "instruction_sha256": "d98106babdaf1b79cc777ef8de45ef987dbd2934825d896c1995dfa67306ab95",
+  "records_sha256": "1b208f476b11865aed600740dcc07c1f68cb2673b0c36e26ca7bd22f44f48fc5",
+  "split": "validation",
+  "generation_settings": {
+    "temperature": 0,
+    "max_output_tokens": 1600,
+    "media_resolution": "MEDIA_RESOLUTION_HIGH",
+    "thinking_config": {
+      "thinking_level": "MINIMAL"
+    }
+  }
+}

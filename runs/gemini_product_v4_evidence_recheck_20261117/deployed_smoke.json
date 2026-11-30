@@ -1,0 +1,176 @@
+{
+  "url": "https://labellens-qa-1056598944825.us-central1.run.app",
+  "revision": "labellens-qa-00005-lqd",
+  "health": {
+    "service": "LabelLens",
+    "prompt_version": "labellens-evidence-v4-candidate",
+    "product_processing_version": "targeted-evidence-recheck-v1",
+    "base_configured": true,
+    "tuned_configured": true,
+    "qa_prompt_configured": true,
+    "qa_tuned_configured": true,
+    "note": "Health does not verify credentials, model access or completed tuning"
+  },
+  "authentication_without_token": 401,
+  "existing_environment_preserved": true,
+  "comparison_ms": 9449.101399979554,
+  "comparison": {
+    "scan_id": "deployed399-smoke",
+    "available": true,
+    "input_sha256": "b7816f556d036c38524ff9749b83a0ac9f66a2e0d4723ee23632c393bd178c1c",
+    "prompt_version": "labellens-evidence-v4-candidate",
+    "inference_requests": 4,
+    "scope": "Same initial images, OCR, prompt and generation settings; same bounded evidence-recheck policy. No reference answers sent. Agreement is not accuracy.",
+    "base": {
+      "status": "ok",
+      "response": {
+        "scan_id": "deployed399-smoke",
+        "model": "gemini-3.5-flash",
+        "model_variant": "base",
+        "prompt_version": "labellens-evidence-v4-candidate",
+        "reading": {
+          "product_name": "pasteurized cream cheese 30% M.F.",
+          "brand": "no name",
+          "key_attributes": {
+            "size": "250 g",
+            "best_by": null
+          },
+          "confidence": "high",
+          "guidance": null,
+          "evidence": {
+            "product_name": {
+              "source": "image",
+              "quote": "pasteurized\ncream cheese\n30% M.F."
+            },
+            "brand": {
+              "source": "ocr",
+              "quote": "no name"
+            },
+            "size": {
+              "source": "image",
+              "quote": "250 g"
+            }
+          }
+        },
+        "evidence_validation": {
+          "processing_version": "targeted-evidence-recheck-v1",
+          "recheck_attempted": true,
+          "rechecked_fields": [
+            "size"
+          ],
+          "removed_fields": []
+        },
+        "inference_requests": 2,
+        "model_location": "global",
+        "generation_settings": {
+          "temperature": 0,
+          "max_output_tokens": 1600,
+          "media_resolution": "MEDIA_RESOLUTION_HIGH",
+          "thinking_config": {
+            "thinking_level": "MINIMAL"
+          }
+        },
+        "calibration": null,
+        "rescan_steps": [
+          {
+            "fields": [
+              "best_by"
+            ],
+            "instruction": "Look for a printed best-by date on the cap, base, seam, or back. Photograph the date together with its heading; a lot code alone is not a best-by date."
+          }
+        ],
+        "backend_ms": 4820.61,
+        "confidence_note": "Reported certainty; only the separate calibration field contains validation measurements"
+      }
+    },
+    "tuned": {
+      "status": "ok",
+      "response": {
+        "scan_id": "deployed399-smoke",
+        "model": "projects/1056598944825/locations/us/endpoints/2142341232116891648",
+        "model_variant": "tuned",
+        "prompt_version": "labellens-evidence-v4-candidate",
+        "reading": {
+          "product_name": "Cream Cheese",
+          "brand": "No Name",
+          "key_attributes": {
+            "size": "250 g",
+            "best_by": null
+          },
+          "confidence": "high",
+          "guidance": null,
+          "evidence": {
+            "product_name": {
+              "source": "ocr",
+              "quote": "cream cheese"
+            },
+            "brand": {
+              "source": "ocr",
+              "quote": "no name"
+            },
+            "size": {
+              "source": "image",
+              "quote": "250 g"
+            }
+          }
+        },
+        "evidence_validation": {
+          "processing_version": "targeted-evidence-recheck-v1",
+          "recheck_attempted": true,
+          "rechecked_fields": [
+            "size"
+          ],
+          "removed_fields": []
+        },
+        "inference_requests": 2,
+        "model_location": "us",
+        "generation_settings": {
+          "temperature": 0,
+          "max_output_tokens": 1600,
+          "media_resolution": "MEDIA_RESOLUTION_HIGH",
+          "thinking_config": {
+            "thinking_level": "MINIMAL"
+          }
+        },
+        "calibration": null,
+        "rescan_steps": [
+          {
+            "fields": [
+              "best_by"
+            ],
+            "instruction": "Look for a printed best-by date on the cap, base, seam, or back. Photograph the date together with its heading; a lot code alone is not a best-by date."
+          }
+        ],
+        "backend_ms": 4190.94,
+        "confidence_note": "Reported certainty; only the separate calibration field contains validation measurements"
+      }
+    },
+    "agreement": {
+      "fields_equal": {
+        "product_name": false,
+        "brand": true,
+        "size": true,
+        "best_by": true
+      },
+      "equal_fields": 3,
+      "total_fields": 4,
+      "note": "Agreement only, including shared missing values. Correctness requires a human-reviewed reference."
+    }
+  },
+  "qa": {
+    "scan_id": "qa-preservation-smoke",
+    "question": "what flavor is this?",
+    "model": "projects/1056598944825/locations/us/endpoints/1423735616574586880",
+    "model_variant": "tuned",
+    "model_location": "us",
+    "prompt_version": "labellens-existing-qa-v1",
+    "prompt_sha256": "05c0fb3dc72069070859e496730278de4ec16cdcc2c1967f62f470dca9f3a50b",
+    "input_mode": "single_image_question",
+    "qa": {
+      "answer": "salmon with basil",
+      "answerable": true
+    },
+    "guidance": null,
+    "backend_ms": 5814.84
+  }
+}

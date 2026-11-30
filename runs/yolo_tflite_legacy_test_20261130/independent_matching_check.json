@@ -1,0 +1,7 @@
+{
+  "scorer": "COCOeval at IoU 0.50, score >=0.25, maxDets20",
+  "tp": 20,
+  "fp": 7,
+  "fn": 44,
+  "matches_local_fixed_threshold_counts": true
+}
