@@ -2,6 +2,8 @@
 
 Repository 2 for model training, Gemini fine-tuning, data preparation, and evaluation.
 
+- **Demonstration video:** https://youtu.be/J9z6X9FVjBY
+- **Final presentation:** https://github.com/sean10203040/Cs663Project2/blob/main/docs/LabelLens_Project2_Final_Presentation.pptx
 - **Application / backend repository:** https://github.com/sean10203040/Cs663Project2
 - **Documentation report:** [LabelLens_Project2_Report.pdf](reports/LabelLens_Project2_Report.pdf)
 - **Original student Drive project folder:** https://drive.google.com/drive/u/1/folders/1aDG-5gREDsrugp5lgaCS4MANB8DqN6J3
@@ -63,7 +65,7 @@ Read [REPRODUCING.md](docs/REPRODUCING.md) and [DATA_AND_ARTIFACTS.md](docs/DATA
 
 Historical local/GCS paths are preserved in provenance files. Restore external inputs to the documented run layout, or pass the relevant CLI paths. Selected metadata/figures are committed, while large images and raw tensors are omitted; original full-run hash manifests therefore describe source artifacts, including some files obtained separately.
 
-The required narrated demonstration of the real camera app, fresh-product testing, physical-phone timing, and the P1/P2/P3 OCR measurements are separate from the archived model evaluation. No new results for those are claimed by creating this repository.
+The demonstration video is linked above. Fresh-product testing, physical-phone timing, and the P1/P2/P3 OCR measurements are separate from the archived model evaluation; standardized results for those remain unreported.
 
 ## Recovered original Drive evidence
 

@@ -20,8 +20,8 @@
       "sha256": "9f4d478b6cbac48f00cb9919e407ab9f3e85fc176a340a58521269e3c119e2ca"
     },
     "README.md": {
-      "bytes": 6230,
-      "sha256": "c14cd9c18a8ae7c47804b1222287a0592e81c89ea46846d316dfc012eb62ecc1"
+      "bytes": 6383,
+      "sha256": "466361a285a2597e317c6c855e3e279c635d02b910260da74409dca626b981a4"
     },
     "archive/drive_detector_snapshot/LabelLens_Project2_Training.ipynb": {
       "bytes": 1398070,
@@ -388,8 +388,8 @@
       "sha256": "b1b38b4f432693045982d7d407333e550aac2299121a443ce575f9e40fa447a6"
     },
     "reports/LabelLens_Project2_Report.pdf": {
-      "bytes": 2872229,
-      "sha256": "3a41123868ff065bb5b5d3939f1810739a65843ff6d5e62dacc1686798875caf"
+      "bytes": 2872537,
+      "sha256": "2b6eafb2430158b540b5389d2721c006b7edfe4109a4c621c0a198f2363c0212"
     },
     "requirements-training.txt": {
       "bytes": 113,
